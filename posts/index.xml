@@ -3,7 +3,18 @@
         <title>All Posts - Säkerhetspodcasten</title>
         <link>https://sakerhetspodcasten.se/posts/</link>
         <description>All Posts | Säkerhetspodcasten</description>
-        <generator>Hugo -- gohugo.io</generator><language>en-us</language><lastBuildDate>Mon, 23 Nov 2026 12:50:00 &#43;0000</lastBuildDate><atom:link href="https://sakerhetspodcasten.se/posts/" rel="self" type="application/rss+xml" /><item>
+        <generator>Hugo -- gohugo.io</generator><language>en-us</language><lastBuildDate>Mon, 30 Nov 2026 16:02:00 &#43;0000</lastBuildDate><atom:link href="https://sakerhetspodcasten.se/posts/" rel="self" type="application/rss+xml" /><item>
+    <title>Säkerhetspodcasten #313 - Ostrukturerat V.49</title>
+    <link>https://sakerhetspodcasten.se/posts/sakerhetspodcasten_313_ostrukturerat_v_49/</link>
+    <pubDate>Mon, 30 Nov 2026 16:02:00 &#43;0000</pubDate>
+    <author>Author</author>
+    <guid>https://sakerhetspodcasten.se/posts/sakerhetspodcasten_313_ostrukturerat_v_49/</guid>
+    <description><![CDATA[Hacka SSH genom att dunka huvudet i tangentbordet! Java4Shell, NGINX2Root - fler coola hack. England patchade sina frysar! A2UI - Agentiska UIs. Extremt cool CI/CD attack mot OpenAI Codex! Hur en CA råkade välja privata nyckeln fyra. Allt är sönder i USA!
+Lyssna mp3, längd: 54:54 SSHole: 257 tecken ftw! Dunka huvudet i tangentbordet några gånger, tryck sen på enter.
+Så kommer man in i sårbara konfigurationer av:
+OpenSSH musl libc (t.]]></description>
+</item>
+<item>
     <title>Säkerhetspodcasten #312 - Vulnpocalypse Now</title>
     <link>https://sakerhetspodcasten.se/posts/sakerhetspodcasten_312_vulnpocalypse_now/</link>
     <pubDate>Mon, 23 Nov 2026 12:50:00 &#43;0000</pubDate>
@@ -93,15 +104,6 @@ mp3, längd: 01:04:24 Microsoft&rsquo;s Nighmare Eclipse drama Nighmare Eclipse 
     <description><![CDATA[Knepiga och roliga attacker! Copy.Fail, En Liten Stor Git, Tunnelvision, Phreaking, RollJam, Hacka MEMS, Ljud från Bild, Coldboot attacker, Rowhammer. Alla i podden har några attacker i åtanke som vi kan förklara i ganska enkla ord, trotts att den ny och hjärnböjande när den kom!
 Inspirerat av gamla Säkerhetspodcasten #3 - Udda Attackvektorer men nyare, mer aktuellt, och lite flummigare! Allt konstigt är öppet för bussiness:
 udda attackvektorer, konstiga exploitprimitiver, pinsamt att vi och ingen annan såg hotbilden!]]></description>
-</item>
-<item>
-    <title>Säkerhetspodcasten #303 - Ostrukturerat V.22</title>
-    <link>https://sakerhetspodcasten.se/posts/sakerhetspodcasten_303_ostrukturerat_v_22/</link>
-    <pubDate>Mon, 25 May 2026 09:16:00 &#43;0000</pubDate>
-    <author>Author</author>
-    <guid>https://sakerhetspodcasten.se/posts/sakerhetspodcasten_303_ostrukturerat_v_22/</guid>
-    <description><![CDATA[Enhetsbundna sessioner, Reproducerbara byggen, Supply Chain Hell, Windows Bitlocker hackat i &ldquo;Yellowkey&rdquo;, CISA läckte sina hemligheter, CPanel autentisering bypass, AI-slop rapporter, Curl fått en Mythos rapport, Linux Copy Fail, Linux Dirty Frag!
-Lyssna mp3, längd: 01:04:12 Plugs hack.gbgay.com Säkerhetsevent för Queers / LGBTQ+, 30:e Maj 2026, Regnbågshuset Göteborg. OWASP Gotheburg: Unofficial Security Fest Pre-Party 27:e Maj 2026, Assured, Götenorg. Feedback: Bybit hacket Johan Lindberg, Säkerhet, Ethereum Foundation hörde av sig, med återkoppling till Säkerhetspodcasten #299 - Rollspel]]></description>
 </item>
 </channel>
 </rss>

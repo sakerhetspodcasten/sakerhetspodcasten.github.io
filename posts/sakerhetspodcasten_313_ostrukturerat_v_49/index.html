@@ -1,0 +1,3500 @@
+<!DOCTYPE html>
+<html lang="en-us">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="robots" content="noodp" />
+        <title>Säkerhetspodcasten #313 - Ostrukturerat V.49 - Säkerhetspodcasten</title><meta name="Description" content="Säkerhetspodcasten - Sveriges första? podcast om IT-säkerhet"><meta property="og:title" content="Säkerhetspodcasten #313 - Ostrukturerat V.49" />
+<meta property="og:description" content="Hacka SSH genom att dunka huvudet i tangentbordet! Java4Shell, NGINX2Root - fler coola hack. England patchade sina frysar! A2UI - Agentiska UIs. Extremt cool CI/CD attack mot OpenAI Codex! Hur en CA råkade välja privata nyckeln fyra. Allt är sönder i USA!
+Lyssna mp3, längd: 54:54 SSHole: 257 tecken ftw! Dunka huvudet i tangentbordet några gånger, tryck sen på enter.
+Så kommer man in i sårbara konfigurationer av:
+OpenSSH musl libc (t." />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://sakerhetspodcasten.se/posts/sakerhetspodcasten_313_ostrukturerat_v_49/" /><meta property="article:section" content="posts" />
+<meta property="article:published_time" content="2026-11-30T16:02:00+00:00" />
+<meta property="article:modified_time" content="2026-11-30T16:02:00+00:00" /><meta property="og:site_name" content="Säkerhetspodcasten" />
+<meta name="twitter:card" content="summary"/>
+<meta name="twitter:title" content="Säkerhetspodcasten #313 - Ostrukturerat V.49"/>
+<meta name="twitter:description" content="Hacka SSH genom att dunka huvudet i tangentbordet! Java4Shell, NGINX2Root - fler coola hack. England patchade sina frysar! A2UI - Agentiska UIs. Extremt cool CI/CD attack mot OpenAI Codex! Hur en CA råkade välja privata nyckeln fyra. Allt är sönder i USA!
+Lyssna mp3, längd: 54:54 SSHole: 257 tecken ftw! Dunka huvudet i tangentbordet några gånger, tryck sen på enter.
+Så kommer man in i sårbara konfigurationer av:
+OpenSSH musl libc (t."/>
+<meta name="application-name" content="Säkerhetspodcasten">
+<meta name="apple-mobile-web-app-title" content="Säkerhetspodcasten"><meta name="theme-color" content="#ffffff"><meta name="msapplication-TileColor" content="#da532c"><link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" />
+        <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+        <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5"><link rel="manifest" href="/site.webmanifest"><link rel="canonical" href="https://sakerhetspodcasten.se/posts/sakerhetspodcasten_313_ostrukturerat_v_49/" /><link rel="prev" href="https://sakerhetspodcasten.se/posts/sakerhetspodcasten_312_vulnpocalypse_now/" /><link rel="stylesheet" href="/css/style.min.css"><link rel="preload" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.1.1/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+        <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.1.1/css/all.min.css"></noscript><link rel="preload" href="https://cdn.jsdelivr.net/npm/animate.css@4.1.1/animate.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+        <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/animate.css@4.1.1/animate.min.css"></noscript><script type="application/ld+json">
+    {
+        "@context": "http://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Säkerhetspodcasten #313 - Ostrukturerat V.49",
+        "inLanguage": "en-us",
+        "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https:\/\/sakerhetspodcasten.se\/posts\/sakerhetspodcasten_313_ostrukturerat_v_49\/"
+        },"genre": "posts","keywords": "ostrukturerat","wordcount":  15641 ,
+        "url": "https:\/\/sakerhetspodcasten.se\/posts\/sakerhetspodcasten_313_ostrukturerat_v_49\/","datePublished": "2026-11-30T16:02:00+00:00","dateModified": "2026-11-30T16:02:00+00:00","publisher": {
+            "@type": "Organization",
+            "name": ""},"author": {
+                "@type": "Person",
+                "name": "Author"
+            },"description": ""
+    }
+    </script></head>
+    <body data-header-desktop="fixed" data-header-mobile="auto"><script type="text/javascript">(window.localStorage && localStorage.getItem('theme') ? localStorage.getItem('theme') === 'dark' : ('light' === 'auto' ? window.matchMedia('(prefers-color-scheme: dark)').matches : 'light' === 'dark')) && document.body.setAttribute('theme', 'dark');</script>
+
+        <div id="mask"></div><div class="wrapper"><header class="desktop" id="header-desktop">
+    <div class="header-wrapper">
+        <div class="header-title">
+            <a href="/" title="Säkerhetspodcasten">Säkerhetspodcasten</a>
+        </div>
+        <div class="menu">
+            <div class="menu-inner"><a class="menu-item" href="/posts/"> Pods </a><a class="menu-item" href="/pages/lyssna" title="Lyssna"> Lyssna! </a><a class="menu-item" href="/pages/kontakt" title="kontakt"> Kontakt </a><a class="menu-item" href="/pages/panelen" title="panelen"> Panelen </a><a class="menu-item" href="/pages/supportersida-2" title="supporters"> Supporters </a><span class="menu-item delimiter"></span><a href="javascript:void(0);" class="menu-item theme-switch" title="Switch Theme">
+                    <i class="fas fa-adjust fa-fw" aria-hidden="true"></i>
+                </a></div>
+        </div>
+    </div>
+</header><header class="mobile" id="header-mobile">
+    <div class="header-container">
+        <div class="header-wrapper">
+            <div class="header-title">
+                <a href="/" title="Säkerhetspodcasten">Säkerhetspodcasten</a>
+            </div>
+            <div class="menu-toggle" id="menu-toggle-mobile">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+        <div class="menu" id="menu-mobile"><a class="menu-item" href="/posts/" title="">Pods</a><a class="menu-item" href="/pages/lyssna" title="Lyssna">Lyssna!</a><a class="menu-item" href="/pages/kontakt" title="kontakt">Kontakt</a><a class="menu-item" href="/pages/panelen" title="panelen">Panelen</a><a class="menu-item" href="/pages/supportersida-2" title="supporters">Supporters</a><a href="javascript:void(0);" class="menu-item theme-switch" title="Switch Theme">
+                <i class="fas fa-adjust fa-fw" aria-hidden="true"></i>
+            </a></div>
+    </div>
+</header><main class="main">
+                <div class="container"><div class="toc" id="toc-auto">
+            <h2 class="toc-title">Contents</h2>
+            <div class="toc-content" id="toc-content-auto"></div>
+        </div><article class="page single"><h1 class="single-title animate__animated animate__flipInX">Säkerhetspodcasten #313 - Ostrukturerat V.49</h1><div class="post-meta">
+            <div class="post-meta-line"><span class="post-author"><a href="/" title="Author" rel="author" class="author"><i class="fas fa-user-circle fa-fw" aria-hidden="true"></i>Author</a></span></div>
+            <div class="post-meta-line"><i class="far fa-calendar-alt fa-fw" aria-hidden="true"></i>&nbsp;<time datetime="2026-11-30">2026-11-30</time>&nbsp;<i class="fas fa-pencil-alt fa-fw" aria-hidden="true"></i>&nbsp;15641 words&nbsp;
+                <i class="far fa-clock fa-fw" aria-hidden="true"></i>&nbsp;74 minutes&nbsp;</div>
+        </div><div class="details toc" id="toc-static"  data-kept="">
+                <div class="details-summary toc-title">
+                    <span>Contents</span>
+                    <span><i class="details-icon fas fa-angle-right" aria-hidden="true"></i></span>
+                </div>
+                <div class="details-content toc-content" id="toc-content-static"><nav id="TableOfContents">
+  <ul>
+    <li><a href="#lyssna">Lyssna</a></li>
+    <li><a href="#sshole-257-tecken-ftw">SSHole: 257 tecken ftw!</a></li>
+    <li><a href="#java4shell">Java4Shell</a></li>
+    <li><a href="#nginx2root">NGINX2Root</a></li>
+    <li><a href="#england-patchade">England Patchade!</a></li>
+    <li><a href="#a2ui">A2UI</a></li>
+    <li><a href="#cicd-attack-mot-openai-codex">CI/CD attack mot OpenAI Codex</a></li>
+    <li><a href="#emudhra-ca-skandalen-förklarad">eMudhra CA skandalen förklarad</a></li>
+    <li><a href="#allt-är-sönder">Allt är sönder</a></li>
+    <li><a href="#ai-transkribering">AI transkribering</a></li>
+  </ul>
+</nav></div>
+            </div><div class="content" id="content"><p>Hacka SSH genom att dunka huvudet i tangentbordet!
+Java4Shell, NGINX2Root - fler coola hack.
+England patchade sina frysar!
+A2UI - Agentiska UIs.
+Extremt cool CI/CD attack mot OpenAI Codex!
+Hur en CA råkade välja privata nyckeln fyra.
+Allt är sönder i USA!</p>
+<h2 id="lyssna">Lyssna</h2>
+<ul>
+<li><a href="https://traffic.libsyn.com/secure/sakerhetspodcasten/2026-11-25_Sakerhetspodcasten.mp3?dest-id=117848" target="_blank" rel="noopener noreffer ">mp3</a>, längd: 54:54</li>
+</ul>
+<h2 id="sshole-257-tecken-ftw">SSHole: 257 tecken ftw!</h2>
+<p>Dunka huvudet i tangentbordet några gånger, tryck sen på enter.</p>
+<p>Så kommer man in i sårbara konfigurationer av:</p>
+<ul>
+<li>OpenSSH</li>
+<li>musl libc (t.ex. Alpine Linux, OpenWrt, Buildroot, Yocto)</li>
+<li><code>UsePAM no</code></li>
+<li><code>PasswordAuthentication yes</code></li>
+<li>Ett konto med lösenordshash <code>*</code> (dvs avstängt)</li>
+<li>Ett konto med lösenordshash av typen &lsquo;$5$<code>eller</code>$6$` (SHA-256, SHA-512)</li>
+</ul>
+<p>Länkar:</p>
+<ul>
+<li><a href="https://sshhole.com/" target="_blank" rel="noopener noreffer ">*sshole · sshhole.com</a></li>
+<li><a href="https://www.youtube.com/watch?v=B3_Ftfhkzz0&amp;is=n4BaUuDJRBC8-gLO" target="_blank" rel="noopener noreffer ">YouTube/ The PrimeTime: well this is bad</a> <code>video</code></li>
+</ul>
+<h2 id="java4shell">Java4Shell</h2>
+<p>X86-64 processorer (AMD, Intel) med <code>AVX-512</code> (SIMD) stöd exponerade en snabbare och sårbar Base64Decode.
+Minnesöverskrivningar i Java!</p>
+<p>Länkar:</p>
+<ul>
+<li><a href="https://calif.io/java4shell" target="_blank" rel="noopener noreffer ">Java4Shell: Write once, RCE everywhere</a></li>
+<li><a href="https://www.youtube.com/watch?v=PPalSXadg5k" target="_blank" rel="noopener noreffer ">YouTube/ SavvyNik: Java4Shell Is Worse Than You Think (GOV Issues Urgent Warning)</a> <code>video</code></li>
+</ul>
+<h2 id="nginx2root">NGINX2Root</h2>
+<p>En bunt sårbarheter och i Linux, från NGINX till Root!</p>
+<p>Länkar:</p>
+<ul>
+<li><a href="https://nginx2root.com/" target="_blank" rel="noopener noreffer ">NGINX2Root by Xint — From nginx visitor to root of the server host</a></li>
+</ul>
+<h2 id="england-patchade">England Patchade!</h2>
+<p>England fixade sina frysar&hellip;</p>
+<p>Länkar:</p>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=RvpOzs6M3xM" target="_blank" rel="noopener noreffer ">YouTube: The secret UK operation we couldn&rsquo;t tell you about - until now | BBC News</a> <code>video</code></li>
+</ul>
+<h2 id="a2ui">A2UI</h2>
+<p>Skall bli tydligare för agenter hur man pratar med UI.</p>
+<p>Mindre Cross Site Scripting (XSS) och fulfixar så som &ldquo;skydda dig med CSP&rdquo; i framtida agentiska UIs&hellip;</p>
+<p>Länkar:</p>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=qFAbevIeJN0" target="_blank" rel="noopener noreffer ">YouTube/ Better Stack: Google Just Killed the Chatbot Reply (A2UI)</a> <code>video</code></li>
+</ul>
+<h2 id="cicd-attack-mot-openai-codex">CI/CD attack mot OpenAI Codex</h2>
+<p>Denna har nog allt du kan drömma om:</p>
+<ul>
+<li>Osäkert GitHub Actions-flöde</li>
+<li>Prompt injection och kodexekvering i sandlådan</li>
+<li>Gå förbi sandlådans begränsningar</li>
+<li>Debug-filer (pipes) i /tmp</li>
+<li>Välja rätt process (highest PID)</li>
+<li>Ansluta och göra handskakning enligt CoreCLR-protokollet</li>
+<li>Hitta CoreCLR och libc i minnet</li>
+<li>Slå upp __environ via GNU-hashtabellen</li>
+<li>Läsa ut hemliga tokens</li>
+<li>Cache poisoning, npm-paket</li>
+</ul>
+<p>Länkar:</p>
+<ul>
+<li><a href="https://depi.security/blog/20261111-backdooring-codex/" target="_blank" rel="noopener noreffer ">Depi/ Worty | Madder: Backdooring the next release of Codex through GitHub Action pipeline exploit chaining - A prompt injection in OpenAI Codex&rsquo;s issue-labeler workflow chained through a CLR sandbox escape and GitHub cache poisoning toward backdooring the Codex npm package.</a></li>
+</ul>
+<h2 id="emudhra-ca-skandalen-förklarad">eMudhra CA skandalen förklarad</h2>
+<p>Hur man skapade massa sårbara CA-nycklar med privata nycklar så som siffran fyra:</p>
+<ul>
+<li>slog de av en massa HSM säkerhetsprocesser.</li>
+<li>processerade sin privata nyckel i egenhackad pythonkod.</li>
+<li>kopierade <strong>alla bytes</strong> i sin privata nyckeln till <strong>end enda byta</strong> i en kopia av den.</li>
+<li>förstod inte varför privat nyckel och publik nyckel inte längre passade ihop.</li>
+<li>skapade om ny publik nyckel från sin felaktigt kopierade privata nyckel.</li>
+<li>publicerade CA cert med sin &ldquo;trasiga&rdquo; publika nyckel.</li>
+</ul>
+<p>Fantastiskt!</p>
+<p>Så HSM:erna var nog aldrig defekta, däremot nycklarna inte konfigurerade för säker operation, export tillåten&hellip;</p>
+<p>Länkar:</p>
+<ul>
+<li><a href="https://bugzilla.mozilla.org/show_bug.cgi?id=2083449" target="_blank" rel="noopener noreffer ">2083449 - eMudhra: Private key compromise of Intermediate Certificates</a></li>
+<li><a href="https://www.youtube.com/watch?v=udSRTqJ233Q" target="_blank" rel="noopener noreffer ">YouTube/ Eric Parker: How the DUMBEST SSL Fail happened</a> <code>video</code></li>
+</ul>
+<h2 id="allt-är-sönder">Allt är sönder</h2>
+<p>Allt gick sönder i USA:</p>
+<ul>
+<li>Flygbolag hade två olika större driftstörningar.</li>
+<li>FAA (Amerikanska flyg myndigheten) hade oberoende &ldquo;router krash&rdquo; som sänkte hela flyget, &ldquo;complete ground stop&rdquo;).
+Senaste uppdaterade texten är:
+&ldquo;<em>The FAA’s legacy equipment became unstable when data began flooding the FAA FTI network, at a rate of 1,000 connection attempts every 4 to 5 seconds. This disrupted the system and created instability with aircraft communications and radar feeds.</em>&rdquo;</li>
+<li>CIA &ldquo;unclassified&rdquo; nätverk hackat</li>
+<li>NSA nätverk gick ner</li>
+<li>Microsoft Outlook, Messenger med mera gick ner</li>
+<li>Bankväsendet krashade: Wells Fargo, Capital One, Truist, Zelle, JPMorgan Chase, Bank of America, U.S. Bank&hellip;</li>
+</ul>
+<p>Länkar:</p>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=iXGZqaF9i68" target="_blank" rel="noopener noreffer ">YouTube/ blancolirio: FAA Ground Stop! Friday the 13th Edition</a> <code>video</code></li>
+<li><a href="https://www.youtube.com/watch?v=0L-2vAaurZI" target="_blank" rel="noopener noreffer ">YouTube/ PGTECH: The line that took down 80% of Microsoft.</a> <code>video</code></li>
+<li><a href="https://www.youtube.com/watch?v=Bz2zhDqywIw" target="_blank" rel="noopener noreffer ">YouTube/ Combat Veteran News: BREAKING - FAA Grounds ALL Flights!</a> <code>video</code></li>
+<li><a href="https://www.youtube.com/watch?v=Os_bjeDA6VU" target="_blank" rel="noopener noreffer ">YouTube/ blancolirio: FAA Modernization UPDATE! 16 Nov 2026</a> <code>video</code></li>
+<li><a href="https://www.youtube.com/watch?v=2tng58e3b2E" target="_blank" rel="noopener noreffer ">YouTube: What brought all US air traffic to a standstill? | BBC News</a> <code>video</code></li>
+<li><a href="https://www.youtube.com/watch?v=CHg1mnGloT8" target="_blank" rel="noopener noreffer ">YouTube/ CNN: CIA system hacked in latest major data breach</a> <code>video</code></li>
+<li><a href="https://www.bbc.com/news/articles/cqvg2mg8g0pyo" target="_blank" rel="noopener noreffer ">BBC News/ Ana Faguy: US National Security Agency&rsquo;s classified internal network reportedly goes offline - The National Security Agency says a &ldquo;temporary degradation&rdquo; affected some internal systems but that &ldquo;mission-critical capabilities&rdquo; were not affected.</a></li>
+<li><a href="https://www.cbsnews.com/news/banks-online-service-outages-jpmorgan-chase-bank-of-america-wells-fargo/" target="_blank" rel="noopener noreffer ">CBS News/ Megan  Cerullo: Widespread service outages at major U.S. banks appear to be over - Customers at JPMorgan Chase, Bank of America and other major financial institutions reported difficulty accessing their accounts.</a></li>
+</ul>
+<p><strong>Markwayne Mullin For President</strong>.
+Chefen för DHS (Försvaret av Hemlandet) är en komplett rockstar som är helt rätt person att lugna ner oss när det stormar.</p>
+<p>Länkar:</p>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=iAEaM8j27gA" target="_blank" rel="noopener noreffer ">YouTube/ CBS News: From 2023 - Sen. Markwayne Mullin challenges Teamsters president to fight during hearing</a> <code>video</code></li>
+<li><a href="https://www.youtube.com/shorts/lKWsJYesCqg" target="_blank" rel="noopener noreffer ">YouTube/ The Daily Show: Okay! Markwayne Mullin looked into the outages, and a guy said a thing to him that kinda made sense</a></li>
+<li><a href="https://www.youtube.com/watch?v=kARzQaBvcGw" target="_blank" rel="noopener noreffer ">YouTube/ MS NOW: &lsquo;Buffoon!’ DHS Secretary Mullin taking HEAT</a> <code>video</code></li>
+<li><a href="https://www.youtube.com/watch?v=VYWkLdl4WW8" target="_blank" rel="noopener noreffer ">YouTube/ News 3 Las Vegas: Transportation Secretary Sean Duffy and Homeland Security Secretary Markwayne Mullin</a> <code>video</code></li>
+<li><a href="https://www.youtube.com/shorts/-4DmVkkIymA" target="_blank" rel="noopener noreffer ">YouTube/ The White House: DHS Secretary Markwayne Mullin Speaks on FAA Ground Stop - &ldquo;Everybody is safe&rdquo;</a></li>
+<li><a href="https://www.youtube.com/watch?v=k2LMTP0le0c" target="_blank" rel="noopener noreffer ">YouTube/ Fox News: ‘The homeland is SECURE’ - Mullin urges Americans to &lsquo;breathe&rsquo; amid tech disruptions</a> <code>video</code></li>
+</ul>
+<h2 id="ai-transkribering">AI transkribering</h2>
+<p><em>AI försöker förstå oss&hellip; Ha överseende med galna feltranskriberingar.</em></p>
+<p><code>1 00:00:00,360 --&gt; 00:00:14,160</code>
+Hej och välkommen till Säkerhetspodcasten. Jag som pratar heter Rickard Bordfors och med mig har jag Peter Magnusson, den ofarligaste av de ofarliga, Mattias Gidhage och Jesper Larsson.</p>
+<p><code>2 00:00:14,280 --&gt; 00:00:15,000</code>
+Jajamän!</p>
+<p><code>3 00:00:15,280 --&gt; 00:00:21,700</code>
+Härligt! Johan lyser med sin frånvaro och han har bättre saker för sig än att hänga med oss.</p>
+<p><code>4 00:00:21,700 --&gt; 00:00:44,100</code>
+Det är idag den 25 november anno 2026 och den här inspelningen är sponsrad av Ashward som du kan läsa mer om på ashward.se, Bordfors som du kan läsa mer om på bordfors.se och 0x4a som du kan läsa mer om på 0x4a.se.</p>
+<p><code>5 00:00:45,880 --&gt; 00:00:50,500</code>
+Det här är ett så kallat ostrukturerat avsnitt.</p>
+<p><code>6 00:00:50,500 --&gt; 00:00:51,680</code>
+Vad brukar vi göra på?</p>
+<p><code>7 00:00:51,700 --&gt; 00:01:13,740</code>
+Vi pratar lite om nyheter och annat sånt där men jag tänkte innan vi drar igång så skulle jag vilja framföra en hälsning till podden från Carl-Emil Micke som jag träffade här för några dagar sedan och han framförde att han tyckte att vår podd var kanske Sveriges bästa.</p>
+<p><code>8 00:01:15,380 --&gt; 00:01:17,640</code>
+Har du ju säkert rätt på en segel eller?</p>
+<p><code>9 00:01:18,420 --&gt; 00:01:19,020</code>
+Hatten av.</p>
+<p><code>10 00:01:19,980 --&gt; 00:01:21,640</code>
+Nej men som sagt, jag sa det, vi får&hellip;</p>
+<p><code>11 00:01:21,700 --&gt; 00:01:28,780</code>
+Vi får plocka hit Carl-Emil och Peter kanske så de får se hur det är i Göteborg.</p>
+<p><code>12 00:01:28,820 --&gt; 00:01:30,080</code>
+Hur man poddar på det.</p>
+<p><code>13 00:01:30,580 --&gt; 00:01:39,220</code>
+Så här, ta bort den här fina ordningen och tydligheten och strukturen och inspirera sig av det kaoset som är i våran podcast.</p>
+<p><code>14 00:01:39,300 --&gt; 00:01:47,120</code>
+Ja, eller någonting. De har ju en väldigt polerad podd som är&hellip;</p>
+<p><code>15 00:01:47,120 --&gt; 00:01:50,900</code>
+De är superbra och erbjuder ett väldigt bra komplement.</p>
+<p><code>16 00:01:51,700 --&gt; 00:01:58,820</code>
+Strukturerade. De filmar och sänder på Youtube och grejer så att ja, de&hellip;</p>
+<p><code>17 00:01:58,820 --&gt; 00:01:59,640</code>
+Vänta, vi ska öppna den.</p>
+<p><code>18 00:01:59,640 --&gt; 00:02:05,660</code>
+Och de hinner ta det lugnt och förbereda sig och presentera en fungerande version av mänskligheten.</p>
+<p><code>19 00:02:05,820 --&gt; 00:02:05,940</code>
+Ja.</p>
+<p><code>20 00:02:07,780 --&gt; 00:02:10,020</code>
+Vi har en slackkanal där anarki råder.</p>
+<p><code>21 00:02:10,980 --&gt; 00:02:12,940</code>
+Vi är inte lika strukturerade.</p>
+<p><code>22 00:02:14,420 --&gt; 00:02:14,900</code>
+Men&hellip;</p>
+<p><code>23 00:02:14,900 --&gt; 00:02:15,720</code>
+Vi är bra på andra grejer.</p>
+<p><code>24 00:02:15,980 --&gt; 00:02:16,980</code>
+Ja, precis.</p>
+<p><code>25 00:02:17,380 --&gt; 00:02:18,400</code>
+Vi är söta när vi sover.</p>
+<p><code>26 00:02:19,780 --&gt; 00:02:20,820</code>
+Ibland i alla fall.</p>
+<p><code>27 00:02:21,700 --&gt; 00:02:23,740</code>
+Min fru håller nog inte med.</p>
+<p><code>28 00:02:23,880 --&gt; 00:02:25,260</code>
+Om jag får ha min bettskena.</p>
+<p><code>29 00:02:28,600 --&gt; 00:02:29,040</code>
+Ja.</p>
+<p><code>30 00:02:29,900 --&gt; 00:02:31,740</code>
+Det här är alltså ett ostrukturerat avsnitt.</p>
+<p><code>31 00:02:32,020 --&gt; 00:02:32,860</code>
+Ja, precis.</p>
+<p><code>32 00:02:33,460 --&gt; 00:02:35,100</code>
+Och nu sitter jag med&hellip;</p>
+<p><code>33 00:02:35,100 --&gt; 00:02:35,420</code>
+Vi har inga plags.</p>
+<p><code>34 00:02:35,640 --&gt; 00:02:37,300</code>
+Nej, vi har inga plags, tyvärr.</p>
+<p><code>35 00:02:37,300 --&gt; 00:02:41,760</code>
+Och vi har ingenting att prata om heller, för det har ju inte hänt någonting i säkerhetsvärlden det senaste&hellip;</p>
+<p><code>36 00:02:41,760 --&gt; 00:02:43,740</code>
+Nej, det har varit helt lugnt de senaste månaderna.</p>
+<p><code>37 00:02:43,760 --&gt; 00:02:44,720</code>
+Så, har du för ett hej?</p>
+<p><code>38 00:02:44,880 --&gt; 00:02:45,040</code>
+Ja.</p>
+<p><code>39 00:02:46,780 --&gt; 00:02:48,820</code>
+Det hade varit kul om det bara slutade, men det gör det inte.</p>
+<p><code>40 00:02:48,980 --&gt; 00:02:51,420</code>
+Men jag tror att någon grej hände ändå.</p>
+<p><code>41 00:02:51,540 --&gt; 00:02:51,660</code>
+Varför?</p>
+<p><code>42 00:02:51,700 --&gt; 00:02:53,700</code>
+För jag har minnet att det kommer en nyhet som heter&hellip;</p>
+<p><code>43 00:02:54,900 --&gt; 00:02:56,000</code>
+SSH Hole.</p>
+<p><code>44 00:02:57,160 --&gt; 00:02:57,660</code>
+Just det.</p>
+<p><code>45 00:02:57,780 --&gt; 00:02:59,720</code>
+You&rsquo;ve been hacked by an&hellip;</p>
+<p><code>46 00:02:59,720 --&gt; 00:03:00,820</code>
+Asshole.</p>
+<p><code>47 00:03:02,320 --&gt; 00:03:02,800</code>
+Starhole.</p>
+<p><code>48 00:03:03,400 --&gt; 00:03:05,000</code>
+Den var ju riktigt rolig.</p>
+<p><code>49 00:03:05,180 --&gt; 00:03:07,140</code>
+Ja, för hack är ju&hellip;</p>
+<p><code>50 00:03:07,140 --&gt; 00:03:09,660</code>
+De är ju så svåra och komplicerade nu för tiden.</p>
+<p><code>51 00:03:09,980 --&gt; 00:03:10,160</code>
+Eller?</p>
+<p><code>52 00:03:10,340 --&gt; 00:03:13,280</code>
+Man behöver ju alla de här konstiga minnesbarn.</p>
+<p><code>53 00:03:13,420 --&gt; 00:03:15,580</code>
+Ja, just det. Jag tänkte säga hur fan var det detta gick till.</p>
+<p><code>54 00:03:15,720 --&gt; 00:03:16,440</code>
+Men det var så det gick till.</p>
+<p><code>55 00:03:16,960 --&gt; 00:03:20,640</code>
+Det var ju Alpine framförallt som den drabbade, va?</p>
+<p><code>56 00:03:20,640 --&gt; 00:03:20,680</code>
+Ja.</p>
+<p><code>57 00:03:21,700 --&gt; 00:03:25,260</code>
+Jag kallade dem för mysselinux.</p>
+<p><code>58 00:03:26,080 --&gt; 00:03:27,660</code>
+Jag kommer inte ihåg vem det var jag använde i diskussionen.</p>
+<p><code>59 00:03:27,660 --&gt; 00:03:28,820</code>
+Du kallade det för vad?</p>
+<p><code>60 00:03:29,220 --&gt; 00:03:31,900</code>
+Nej, men det är ju alla som är baserade på myssel.</p>
+<p><code>61 00:03:32,200 --&gt; 00:03:33,560</code>
+Just det. Musl.</p>
+<p><code>62 00:03:34,560 --&gt; 00:03:35,660</code>
+M-U-S-L.</p>
+<p><code>63 00:03:36,280 --&gt; 00:03:39,160</code>
+Jaha. Så vi hamnade i diskussion, jag och någon.</p>
+<p><code>64 00:03:39,220 --&gt; 00:03:39,980</code>
+Jag kommer inte ihåg vem det var.</p>
+<p><code>65 00:03:40,440 --&gt; 00:03:44,300</code>
+Om det skulle betalas mussel eller mysli eller så.</p>
+<p><code>66 00:03:44,800 --&gt; 00:03:45,580</code>
+Jag tänkte det.</p>
+<p><code>67 00:03:45,880 --&gt; 00:03:47,400</code>
+Det är typ mysli.</p>
+<p><code>68 00:03:47,540 --&gt; 00:03:48,060</code>
+Det går att komma ihåg.</p>
+<p><code>69 00:03:48,060 --&gt; 00:03:48,820</code>
+Musli, ja.</p>
+<p><code>70 00:03:50,580 --&gt; 00:03:51,500</code>
+Ja, vänta.</p>
+<p><code>71 00:03:51,500 --&gt; 00:03:52,620</code>
+Vad är det egentligen?</p>
+<p><code>72 00:03:52,740 --&gt; 00:03:53,800</code>
+Jo, men det var ju&hellip;</p>
+<p><code>73 00:03:53,800 --&gt; 00:03:54,840</code>
+Det är en Linux-version.</p>
+<p><code>74 00:03:54,840 --&gt; 00:03:57,980</code>
+Jo, men är det musl?</p>
+<p><code>75 00:03:58,180 --&gt; 00:03:59,940</code>
+Eller vad är det på riktigt?</p>
+<p><code>76 00:04:00,720 --&gt; 00:04:03,460</code>
+Det är nog beyond vad vi har gjort research på.</p>
+<p><code>77 00:04:03,460 --&gt; 00:04:05,120</code>
+Ja, men&hellip;</p>
+<p><code>78 00:04:05,120 --&gt; 00:04:06,360</code>
+Vi lämnar det åt lyssnarna.</p>
+<p><code>79 00:04:06,360 --&gt; 00:04:12,660</code>
+En av grejerna bakom att det var svårbart för det här</p>
+<p><code>80 00:04:12,660 --&gt; 00:04:20,840</code>
+är ju att du inte kör GLIB-C utan att du kör den mysli-baserade C-basen.</p>
+<p><code>81 00:04:21,500 --&gt; 00:04:22,500</code>
+Ja.</p>
+<p><code>82 00:04:22,500 --&gt; 00:04:23,500</code>
+Ja, men det är ju&hellip;</p>
+<p><code>83 00:04:23,500 --&gt; 00:04:23,540</code>
+Ja, men det är ju&hellip;</p>
+<p><code>84 00:04:23,540 --&gt; 00:04:23,620</code>
+Ja, men det är ju&hellip;</p>
+<p><code>85 00:04:23,620 --&gt; 00:04:23,740</code>
+Ja, men det är ju&hellip;</p>
+<p><code>86 00:04:23,740 --&gt; 00:04:24,360</code>
+Vilket då?</p>
+<p><code>87 00:04:24,440 --&gt; 00:04:31,800</code>
+Alpine är den mest kända distron, men det är även någon av distrorna som används när man bygger dockor.</p>
+<p><code>88 00:04:31,920 --&gt; 00:04:34,100</code>
+Det var någon för när man bygger en bed.</p>
+<p><code>89 00:04:34,460 --&gt; 00:04:35,940</code>
+Det var&hellip;</p>
+<p><code>90 00:04:35,940 --&gt; 00:04:40,600</code>
+Alpine är ett ganska ändå väletablerat image att göra så där.</p>
+<p><code>91 00:04:40,740 --&gt; 00:04:44,400</code>
+Men det är ju containers och embedder det primärt träffade.</p>
+<p><code>92 00:04:44,560 --&gt; 00:04:48,980</code>
+Ganska få stora välkända desktop-operativsystem.</p>
+<p><code>93 00:04:48,980 --&gt; 00:04:49,040</code>
+Ja.</p>
+<p><code>94 00:04:50,420 --&gt; 00:04:50,940</code>
+Ja.</p>
+<p><code>95 00:04:50,940 --&gt; 00:04:50,960</code>
+Ja.</p>
+<p><code>96 00:04:50,960 --&gt; 00:04:50,980</code>
+Ja.</p>
+<p><code>97 00:04:50,980 --&gt; 00:04:51,040</code>
+Ja.</p>
+<p><code>98 00:04:51,040 --&gt; 00:04:51,100</code>
+Ja.</p>
+<p><code>99 00:04:51,100 --&gt; 00:04:51,120</code>
+Ja.</p>
+<p><code>100 00:04:51,120 --&gt; 00:04:51,180</code>
+Ja.</p>
+<p><code>101 00:04:51,180 --&gt; 00:04:51,200</code>
+Ja.</p>
+<p><code>102 00:04:51,200 --&gt; 00:04:51,220</code>
+Ja.</p>
+<p><code>103 00:04:51,220 --&gt; 00:04:51,240</code>
+Ja.</p>
+<p><code>104 00:04:51,240 --&gt; 00:04:51,300</code>
+Ja.</p>
+<p><code>105 00:04:51,500 --&gt; 00:04:51,540</code>
+Ja.</p>
+<p><code>106 00:04:51,540 --&gt; 00:04:51,600</code>
+Ja.</p>
+<p><code>107 00:04:51,600 --&gt; 00:04:51,620</code>
+Ja.</p>
+<p><code>108 00:04:51,620 --&gt; 00:04:51,680</code>
+Ja.</p>
+<p><code>109 00:04:51,680 --&gt; 00:04:51,700</code>
+Ja.</p>
+<p><code>110 00:04:51,700 --&gt; 00:04:51,880</code>
+Ja.</p>
+<p><code>111 00:04:51,880 --&gt; 00:04:51,900</code>
+Ja.</p>
+<p><code>112 00:04:51,900 --&gt; 00:04:52,260</code>
+Ja.</p>
+<p><code>113 00:04:52,260 --&gt; 00:04:52,300</code>
+Ja.</p>
+<p><code>114 00:04:52,300 --&gt; 00:04:52,320</code>
+Ja.</p>
+<p><code>115 00:04:52,320 --&gt; 00:04:52,340</code>
+Ja.</p>
+<p><code>116 00:04:52,340 --&gt; 00:04:52,360</code>
+Ja.</p>
+<p><code>117 00:04:52,360 --&gt; 00:04:52,400</code>
+Ja.</p>
+<p><code>118 00:04:52,400 --&gt; 00:04:52,460</code>
+Ja.</p>
+<p><code>119 00:04:52,460 --&gt; 00:04:52,480</code>
+Ja.</p>
+<p><code>120 00:04:52,480 --&gt; 00:04:52,740</code>
+Ja.</p>
+<p><code>121 00:04:52,740 --&gt; 00:04:52,880</code>
+Ja.</p>
+<p><code>122 00:04:52,880 --&gt; 00:04:52,900</code>
+Ja.</p>
+<p><code>123 00:04:52,900 --&gt; 00:04:52,960</code>
+Ja.</p>
+<p><code>124 00:04:52,960 --&gt; 00:04:52,980</code>
+Ja.</p>
+<p><code>125 00:04:52,980 --&gt; 00:04:53,000</code>
+Ja.</p>
+<p><code>126 00:04:53,000 --&gt; 00:04:53,020</code>
+Ja.</p>
+<p><code>127 00:04:53,020 --&gt; 00:04:53,060</code>
+Ja.</p>
+<p><code>128 00:04:53,060 --&gt; 00:04:53,160</code>
+Ja.</p>
+<p><code>129 00:04:53,160 --&gt; 00:04:53,220</code>
+Ja.</p>
+<p><code>130 00:04:54,620 --&gt; 00:04:58,340</code>
+Så frågan är hur många som var berörda och så där.</p>
+<p><code>131 00:04:58,620 --&gt; 00:05:03,360</code>
+Men 257 tecken så kom du in.</p>
+<p><code>132 00:05:03,680 --&gt; 00:05:03,740</code>
+Mm.</p>
+<p><code>133 00:05:04,540 --&gt; 00:05:05,900</code>
+Open VR är jag drabbad.</p>
+<p><code>134 00:05:06,240 --&gt; 00:05:06,520</code>
+Ja.</p>
+<p><code>135 00:05:06,580 --&gt; 00:05:08,020</code>
+Det är du ganska mycket&hellip;</p>
+<p><code>136 00:05:08,020 --&gt; 00:05:08,940</code>
+Ja.</p>
+<p><code>137 00:05:08,940 --&gt; 00:05:08,960</code>
+Ja.</p>
+<p><code>138 00:05:08,960 --&gt; 00:05:09,320</code>
+Ja.</p>
+<p><code>139 00:05:09,320 --&gt; 00:05:11,440</code>
+Frågan är var inte det till och med så här busybox-grejer?</p>
+<p><code>140 00:05:11,540 --&gt; 00:05:12,240</code>
+Ja, jag tänker det.</p>
+<p><code>141 00:05:12,240 --&gt; 00:05:12,260</code>
+Ja.</p>
+<p><code>142 00:05:12,260 --&gt; 00:05:12,280</code>
+Ja.</p>
+<p><code>143 00:05:12,280 --&gt; 00:05:12,300</code>
+Ja.</p>
+<p><code>144 00:05:12,300 --&gt; 00:05:12,320</code>
+Ja.</p>
+<p><code>145 00:05:12,320 --&gt; 00:05:12,340</code>
+Ja.</p>
+<p><code>146 00:05:12,340 --&gt; 00:05:12,400</code>
+Ja.</p>
+<p><code>147 00:05:12,400 --&gt; 00:05:15,760</code>
+Men förkraven</p>
+<p><code>148 00:05:15,760 --&gt; 00:05:17,260</code>
+att du skulle vara sårbar var ju</p>
+<p><code>149 00:05:17,260 --&gt; 00:05:19,260</code>
+att du hade</p>
+<p><code>150 00:05:19,260 --&gt; 00:05:21,460</code>
+en</p>
+<p><code>151 00:05:21,460 --&gt; 00:05:22,460</code>
+myslig bas då.</p>
+<p><code>152 00:05:23,400 --&gt; 00:05:25,080</code>
+Du hade&hellip;</p>
+<p><code>153 00:05:25,080 --&gt; 00:05:27,180</code>
+Fan vad jag inte kommer sluta höra det här nu.</p>
+<p><code>154 00:05:28,400 --&gt; 00:05:29,560</code>
+Du behövde</p>
+<p><code>155 00:05:29,560 --&gt; 00:05:31,340</code>
+ha att rot skulle</p>
+<p><code>156 00:05:31,340 --&gt; 00:05:32,980</code>
+ha lösenordet</p>
+<p><code>157 00:05:32,980 --&gt; 00:05:34,380</code>
+stjärna, strix.</p>
+<p><code>158 00:05:35,960 --&gt; 00:05:37,320</code>
+Vilket inte är superomåligt i och för sig.</p>
+<p><code>159 00:05:37,320 --&gt; 00:05:39,400</code>
+Nej, det var ju det som var grejen.</p>
+<p><code>160 00:05:40,200 --&gt; 00:05:41,200</code>
+Det fanns en</p>
+<p><code>161 00:05:41,200 --&gt; 00:05:43,240</code>
+fin infographic om hur</p>
+<p><code>162 00:05:43,240 --&gt; 00:05:45,340</code>
+det här har gått till. Och så behövde du</p>
+<p><code>163 00:05:45,340 --&gt; 00:05:47,220</code>
+en&hellip; Du behövde</p>
+<p><code>164 00:05:47,220 --&gt; 00:05:49,520</code>
+en användare</p>
+<p><code>165 00:05:49,520 --&gt; 00:05:51,240</code>
+som&hellip; Var det så att den behövde</p>
+<p><code>166 00:05:51,240 --&gt; 00:05:53,040</code>
+ha ett 28 och 56</p>
+<p><code>167 00:05:53,040 --&gt; 00:05:55,060</code>
+lösenord? Nu behöver du i varje fall ha en</p>
+<p><code>168 00:05:55,060 --&gt; 00:05:57,160</code>
+användare i din distro också. Ja, du kunde inte</p>
+<p><code>169 00:05:57,160 --&gt; 00:05:59,320</code>
+vara z-baserad bara utan du måste</p>
+<p><code>170 00:05:59,320 --&gt; 00:06:01,080</code>
+ha haft en userpass&hellip;</p>
+<p><code>171 00:06:01,080 --&gt; 00:06:03,220</code>
+Precis. Userpass måste vara</p>
+<p><code>172 00:06:03,220 --&gt; 00:06:05,400</code>
+påslaget. Ja, det måste vara påslaget</p>
+<p><code>173 00:06:05,400 --&gt; 00:06:06,720</code>
+i din open SSO också.</p>
+<p><code>174 00:06:07,400 --&gt; 00:06:09,420</code>
+Vilket alltså tydligen då är en helbunt</p>
+<p><code>175 00:06:09,420 --&gt; 00:06:10,660</code>
+grej att ändå matcha in.</p>
+<p><code>176 00:06:10,660 --&gt; 00:06:12,680</code>
+Det var ju någon population av internet</p>
+<p><code>177 00:06:12,680 --&gt; 00:06:13,100</code>
+här då.</p>
+<p><code>178 00:06:14,860 --&gt; 00:06:16,500</code>
+Och det är fantastiskt</p>
+<p><code>179 00:06:16,500 --&gt; 00:06:18,180</code>
+när man testar den här, för det är ju bara</p>
+<p><code>180 00:06:18,180 --&gt; 00:06:20,400</code>
+sätt</p>
+<p><code>181 00:06:20,400 --&gt; 00:06:22,440</code>
+foten på space en stund</p>
+<p><code>182 00:06:22,440 --&gt; 00:06:24,200</code>
+och sen lättar det ett poenter.</p>
+<p><code>183 00:06:24,580 --&gt; 00:06:25,640</code>
+Foten också?</p>
+<p><code>184 00:06:27,000 --&gt; 00:06:27,800</code>
+257?</p>
+<p><code>185 00:06:28,460 --&gt; 00:06:30,420</code>
+Var tvungen att vara mer än 256 bytes va?</p>
+<p><code>186 00:06:30,520 --&gt; 00:06:33,140</code>
+Ja, grejen var att det var crypt-funktionen</p>
+<p><code>187 00:06:33,140 --&gt; 00:06:34,840</code>
+som&hellip;</p>
+<p><code>188 00:06:34,840 --&gt; 00:06:36,720</code>
+När det som den skulle</p>
+<p><code>189 00:06:36,720 --&gt; 00:06:38,580</code>
+köra crypt på</p>
+<p><code>190 00:06:38,580 --&gt; 00:06:40,320</code>
+var längre än</p>
+<p><code>191 00:06:40,660 --&gt; 00:06:42,400</code>
+256 tecken så</p>
+<p><code>192 00:06:42,400 --&gt; 00:06:44,900</code>
+skickade den förr</p>
+<p><code>193 00:06:44,900 --&gt; 00:06:46,780</code>
+i världen ett null, det vill säga</p>
+<p><code>194 00:06:46,780 --&gt; 00:06:48,300</code>
+då kraschar skit.</p>
+<p><code>195 00:06:48,820 --&gt; 00:06:50,380</code>
+Så då kommer vi på att, nej men</p>
+<p><code>196 00:06:50,380 --&gt; 00:06:52,180</code>
+vi skickar stjärna.</p>
+<p><code>197 00:06:52,860 --&gt; 00:06:54,740</code>
+Det är bättre, för det</p>
+<p><code>198 00:06:54,740 --&gt; 00:06:56,600</code>
+kommer aldrig att matcha mot en hash.</p>
+<p><code>199 00:06:56,860 --&gt; 00:06:58,160</code>
+Så det är liksom en serie</p>
+<p><code>200 00:06:58,160 --&gt; 00:07:00,600</code>
+ändringar som har skett över tid, men</p>
+<p><code>201 00:07:00,600 --&gt; 00:07:02,620</code>
+i slutet slutar det med</p>
+<p><code>202 00:07:02,620 --&gt; 00:07:04,560</code>
+att i vissa fall</p>
+<p><code>203 00:07:04,560 --&gt; 00:07:05,940</code>
+så blir</p>
+<p><code>204 00:07:05,940 --&gt; 00:07:08,640</code>
+förutkomma in, ja</p>
+<p><code>205 00:07:08,640 --&gt; 00:07:10,480</code>
+om stjärna är lika med stjärna.</p>
+<p><code>206 00:07:10,660 --&gt; 00:07:12,500</code>
+Och stjärna är lika med stjärna.</p>
+<p><code>207 00:07:12,700 --&gt; 00:07:14,420</code>
+Alltså, the state of regex</p>
+<p><code>208 00:07:14,420 --&gt; 00:07:16,040</code>
+betjänar till allt ont, det är sant.</p>
+<p><code>209 00:07:17,040 --&gt; 00:07:18,840</code>
+Inga regex var inblandade.</p>
+<p><code>210 00:07:19,380 --&gt; 00:07:20,460</code>
+Det här var såhär</p>
+<p><code>211 00:07:20,460 --&gt; 00:07:22,820</code>
+en skydd</p>
+<p><code>212 00:07:22,820 --&gt; 00:07:24,220</code>
+mot typ</p>
+<p><code>213 00:07:24,220 --&gt; 00:07:26,640</code>
+inte regex</p>
+<p><code>214 00:07:26,640 --&gt; 00:07:28,480</code>
+men andra sådana här långa tecken</p>
+<p><code>215 00:07:28,480 --&gt; 00:07:29,040</code>
+grejer.</p>
+<p><code>216 00:07:30,180 --&gt; 00:07:32,300</code>
+Det fanns en denial of service attack</p>
+<p><code>217 00:07:32,300 --&gt; 00:07:34,380</code>
+i och med att vi har sån här långsam</p>
+<p><code>218 00:07:34,380 --&gt; 00:07:36,320</code>
+processering av lösenord för att stoppa</p>
+<p><code>219 00:07:36,320 --&gt; 00:07:38,100</code>
+brute force, så var det</p>
+<p><code>220 00:07:38,100 --&gt; 00:07:40,060</code>
+folk började väl skjuta in en</p>
+<p><code>221 00:07:40,060 --&gt; 00:07:42,260</code>
+mängd lösenord</p>
+<p><code>222 00:07:42,260 --&gt; 00:07:43,640</code>
+och så sen var sövra borta.</p>
+<p><code>223 00:07:44,460 --&gt; 00:07:46,100</code>
+Så det var ju en del av att säkra</p>
+<p><code>224 00:07:46,100 --&gt; 00:07:47,880</code>
+mot andra, mot</p>
+<p><code>225 00:07:47,880 --&gt; 00:07:49,600</code>
+denial of service attacker som man då</p>
+<p><code>226 00:07:49,600 --&gt; 00:07:51,920</code>
+lyckades göra en gratis inloggning på rot.</p>
+<p><code>227 00:07:52,500 --&gt; 00:07:53,140</code>
+Dödsmäktigt.</p>
+<p><code>228 00:07:54,200 --&gt; 00:07:56,180</code>
+Så den här var ju rätt speciell.</p>
+<p><code>229 00:07:56,860 --&gt; 00:07:58,240</code>
+Jag pockade ju den här</p>
+<p><code>230 00:07:58,240 --&gt; 00:07:59,800</code>
+och jag började försöka pocka den på Alpine.</p>
+<p><code>231 00:08:00,700 --&gt; 00:08:02,020</code>
+Jag stötte på patrull</p>
+<p><code>232 00:08:02,020 --&gt; 00:08:03,280</code>
+där och så</p>
+<p><code>233 00:08:03,280 --&gt; 00:08:05,740</code>
+pockade den på någon annan som heter</p>
+<p><code>234 00:08:05,740 --&gt; 00:08:06,960</code>
+Jokta istället.</p>
+<p><code>235 00:08:09,180 --&gt; 00:08:09,860</code>
+Ehm&hellip;</p>
+<p><code>236 00:08:10,060 --&gt; 00:08:11,540</code>
+Och&hellip;</p>
+<p><code>237 00:08:11,540 --&gt; 00:08:13,580</code>
+Jag fick ju&hellip;</p>
+<p><code>238 00:08:13,580 --&gt; 00:08:15,900</code>
+Jag blev ju lurad av den outputen</p>
+<p><code>239 00:08:15,900 --&gt; 00:08:17,720</code>
+jag fick från min AI och det är ju</p>
+<p><code>240 00:08:17,720 --&gt; 00:08:20,360</code>
+en sån här spännande fråga. Hur mycket är det</p>
+<p><code>241 00:08:20,360 --&gt; 00:08:21,820</code>
+att AI</p>
+<p><code>242 00:08:21,820 --&gt; 00:08:23,920</code>
+besannar ens egna</p>
+<p><code>243 00:08:23,920 --&gt; 00:08:25,800</code>
+instruktioner eller liksom så här</p>
+<p><code>244 00:08:25,800 --&gt; 00:08:27,820</code>
+är det att man läser AI-svar</p>
+<p><code>245 00:08:27,820 --&gt; 00:08:29,700</code>
+dåligt eller är det att den speglar</p>
+<p><code>246 00:08:29,700 --&gt; 00:08:31,360</code>
+för mycket det man säger? För</p>
+<p><code>247 00:08:31,360 --&gt; 00:08:33,900</code>
+jag kunde ju inte pocka den här</p>
+<p><code>248 00:08:33,900 --&gt; 00:08:34,780</code>
+på Alpine.</p>
+<p><code>249 00:08:35,780 --&gt; 00:08:38,020</code>
+Och det som jag kände är</p>
+<p><code>250 00:08:38,020 --&gt; 00:08:39,980</code>
+att förr i tiden när man gjorde allting</p>
+<p><code>251 00:08:39,980 --&gt; 00:08:41,760</code>
+själv så var man jävligt säker på</p>
+<p><code>252 00:08:41,760 --&gt; 00:08:43,940</code>
+detaljerna när man hade</p>
+<p><code>253 00:08:43,940 --&gt; 00:08:45,860</code>
+gjort det. Men nu när man sitter</p>
+<p><code>254 00:08:45,860 --&gt; 00:08:47,960</code>
+lite mer med arrangerande och bara ber</p>
+<p><code>255 00:08:47,960 --&gt; 00:08:49,340</code>
+någon göra det åt den</p>
+<p><code>256 00:08:49,340 --&gt; 00:08:51,920</code>
+så är det lätt att tro att</p>
+<p><code>257 00:08:51,920 --&gt; 00:08:53,980</code>
+man har lika mycket koll på detaljerna</p>
+<p><code>258 00:08:53,980 --&gt; 00:08:54,720</code>
+som man hade innan.</p>
+<p><code>259 00:08:55,940 --&gt; 00:08:57,820</code>
+Men jag fick ju en sanity check där</p>
+<p><code>260 00:08:57,820 --&gt; 00:08:59,320</code>
+och Mattias har ju frågat sig att</p>
+<p><code>261 00:08:59,320 --&gt; 00:09:02,000</code>
+kan det verkligen vara så att de har fel eller är det inte du som har fel</p>
+<p><code>262 00:09:02,000 --&gt; 00:09:03,840</code>
+eller någonting dyrligt var feedbacken</p>
+<p><code>263 00:09:03,840 --&gt; 00:09:04,840</code>
+i vad han slackade.</p>
+<p><code>264 00:09:05,740 --&gt; 00:09:07,780</code>
+Ja, och det är ju faktiskt</p>
+<p><code>265 00:09:07,780 --&gt; 00:09:09,320</code>
+mer sannolikt att jag har fel.</p>
+<p><code>266 00:09:09,980 --&gt; 00:09:12,460</code>
+Och</p>
+<p><code>267 00:09:12,460 --&gt; 00:09:14,320</code>
+den enkla förklaringen till att jag inte kunde</p>
+<p><code>268 00:09:14,320 --&gt; 00:09:16,020</code>
+pocka det på Alpine var ju helt enkelt att</p>
+<p><code>269 00:09:16,020 --&gt; 00:09:18,240</code>
+Alpine har ju dödat alla referenser till</p>
+<p><code>270 00:09:18,240 --&gt; 00:09:19,560</code>
+den gamla sårbara versionen.</p>
+<p><code>271 00:09:20,160 --&gt; 00:09:21,680</code>
+Så att om du försöker pocka den</p>
+<p><code>272 00:09:21,680 --&gt; 00:09:23,980</code>
+efter att CVN har droppat</p>
+<p><code>273 00:09:23,980 --&gt; 00:09:25,940</code>
+då måste du ju plocka hem sårskoden.</p>
+<p><code>274 00:09:26,660 --&gt; 00:09:28,140</code>
+Och det var även därför det var så lätt att pocka</p>
+<p><code>275 00:09:28,140 --&gt; 00:09:30,240</code>
+på Jokta för att där plockade jag</p>
+<p><code>276 00:09:31,540 --&gt; 00:09:32,220</code>
+från en sårskod</p>
+<p><code>277 00:09:32,220 --&gt; 00:09:33,980</code>
+från början. Så hade jag bara</p>
+<p><code>278 00:09:33,980 --&gt; 00:09:36,260</code>
+pockat på samma sätt på Alpine och Jokta</p>
+<p><code>279 00:09:36,260 --&gt; 00:09:37,740</code>
+så hade jag ju märkt direkt att</p>
+<p><code>280 00:09:37,740 --&gt; 00:09:39,620</code>
+det här är sårbart på Alpine också.</p>
+<p><code>281 00:09:39,980 --&gt; 00:09:41,580</code>
+Men var det mest du gjorde</p>
+<p><code>282 00:09:41,580 --&gt; 00:09:43,980</code>
+för skojskul eller var det</p>
+<p><code>283 00:09:43,980 --&gt; 00:09:45,640</code>
+så att ni hade, att du</p>
+<p><code>284 00:09:45,640 --&gt; 00:09:47,860</code>
+satt i en miljö där det eventuellt fanns problem?</p>
+<p><code>285 00:09:48,900 --&gt; 00:09:50,480</code>
+Nej, alltså sjukt osannolikt.</p>
+<p><code>286 00:09:51,760 --&gt; 00:09:52,320</code>
+Utan</p>
+<p><code>287 00:09:52,320 --&gt; 00:09:53,960</code>
+nej men</p>
+<p><code>288 00:09:53,960 --&gt; 00:09:55,300</code>
+jag ville mest</p>
+<p><code>289 00:09:55,300 --&gt; 00:09:57,820</code>
+nej men den var ju så</p>
+<p><code>290 00:09:57,820 --&gt; 00:09:58,620</code>
+fantastiskt.</p>
+<p><code>291 00:09:59,880 --&gt; 00:10:02,060</code>
+Ni säger ju mig att vi under lång</p>
+<p><code>292 00:10:02,060 --&gt; 00:10:04,240</code>
+tid har haft massa SSO-maskiner</p>
+<p><code>293 00:10:04,240 --&gt; 00:10:05,900</code>
+eller en viss mängd</p>
+<p><code>294 00:10:05,900 --&gt; 00:10:08,000</code>
+av SSO-maskiner där du bara kommer</p>
+<p><code>295 00:10:08,000 --&gt; 00:10:09,960</code>
+in och om bara någon någon gång</p>
+<p><code>296 00:10:09,980 --&gt; 00:10:12,280</code>
+har testat att bara smärsa</p>
+<p><code>297 00:10:12,280 --&gt; 00:10:16,240</code>
+ansiktet rätt nere i tangentbord</p>
+<p><code>298 00:10:16,240 --&gt; 00:10:18,020</code>
+och så är du inne liksom.</p>
+<p><code>299 00:10:18,500 --&gt; 00:10:19,820</code>
+Tänk vad förvånande de skulle bli.</p>
+<p><code>300 00:10:20,820 --&gt; 00:10:21,060</code>
+What?</p>
+<p><code>301 00:10:21,060 --&gt; 00:10:21,460</code>
+What?</p>
+<p><code>302 00:10:21,840 --&gt; 00:10:25,200</code>
+Jag tänker det var ju beskrivet</p>
+<p><code>303 00:10:25,200 --&gt; 00:10:26,640</code>
+så i alla fall i den här</p>
+<p><code>304 00:10:26,640 --&gt; 00:10:28,940</code>
+ganska humoristiska write-upen</p>
+<p><code>305 00:10:28,940 --&gt; 00:10:30,180</code>
+att han som</p>
+<p><code>306 00:10:30,180 --&gt; 00:10:32,780</code>
+hittade den här just hade satt</p>
+<p><code>307 00:10:32,780 --&gt; 00:10:34,980</code>
+en hård med AI-agenter</p>
+<p><code>308 00:10:34,980 --&gt; 00:10:36,300</code>
+på FASA</p>
+<p><code>309 00:10:36,300 --&gt; 00:10:39,060</code>
+SSH-inloggning</p>
+<p><code>310 00:10:39,060 --&gt; 00:10:39,780</code>
+och</p>
+<p><code>311 00:10:39,980 --&gt; 00:10:42,640</code>
+i olika kombinationer</p>
+<p><code>312 00:10:42,640 --&gt; 00:10:43,100</code>
+och så här.</p>
+<p><code>313 00:10:43,700 --&gt; 00:10:44,740</code>
+Och plötsligt så bara</p>
+<p><code>314 00:10:44,740 --&gt; 00:10:47,380</code>
+plopp, bara inloggad.</p>
+<p><code>315 00:10:47,460 --&gt; 00:10:48,420</code>
+Wait, wait, what?</p>
+<p><code>316 00:10:50,160 --&gt; 00:10:52,360</code>
+Ja, bara inloggad.</p>
+<p><code>317 00:10:52,440 --&gt; 00:10:53,860</code>
+Inte liksom att det blir någon</p>
+<p><code>318 00:10:53,860 --&gt; 00:10:55,920</code>
+krasch som vi kanske kan utnyttja</p>
+<p><code>319 00:10:55,920 --&gt; 00:10:56,880</code>
+utan plötsligt bara</p>
+<p><code>320 00:10:56,880 --&gt; 00:10:59,120</code>
+you&rsquo;re in and you&rsquo;re root.</p>
+<p><code>321 00:10:59,760 --&gt; 00:11:00,320</code>
+Upps.</p>
+<p><code>322 00:11:01,160 --&gt; 00:11:01,720</code>
+Mantackar.</p>
+<p><code>323 00:11:02,860 --&gt; 00:11:03,420</code>
+Tvåbackaläsk.</p>
+<p><code>324 00:11:03,420 --&gt; 00:11:03,980</code>
+Ja, trevligt.</p>
+<p><code>325 00:11:05,940 --&gt; 00:11:07,220</code>
+Och där kan man ju</p>
+<p><code>326 00:11:07,220 --&gt; 00:11:09,340</code>
+liksom föreställa sig</p>
+<p><code>327 00:11:09,340 --&gt; 00:11:09,800</code>
+liksom så här.</p>
+<p><code>328 00:11:09,980 --&gt; 00:11:11,860</code>
+Men vänta, det här</p>
+<p><code>329 00:11:11,860 --&gt; 00:11:13,440</code>
+måste jag testa igen.</p>
+<p><code>330 00:11:14,500 --&gt; 00:11:16,120</code>
+Och det här är ju konstigt</p>
+<p><code>331 00:11:16,120 --&gt; 00:11:18,460</code>
+just för typ buffer-OFLO-tester</p>
+<p><code>332 00:11:18,460 --&gt; 00:11:20,100</code>
+och sånt borde jag plockat det här</p>
+<p><code>333 00:11:20,100 --&gt; 00:11:21,560</code>
+för länge sedan. Det är just det här.</p>
+<p><code>334 00:11:22,000 --&gt; 00:11:24,060</code>
+Det är lite konstigt att det dröjde till AI</p>
+<p><code>335 00:11:24,060 --&gt; 00:11:24,940</code>
+för att hitta den här.</p>
+<p><code>336 00:11:25,520 --&gt; 00:11:27,400</code>
+Ja, fast</p>
+<p><code>337 00:11:27,400 --&gt; 00:11:29,600</code>
+samtidigt så är det ju</p>
+<p><code>338 00:11:29,600 --&gt; 00:11:31,780</code>
+flera förändringar som har skett</p>
+<p><code>339 00:11:31,780 --&gt; 00:11:33,400</code>
+i olika komponenter och</p>
+<p><code>340 00:11:33,400 --&gt; 00:11:35,460</code>
+som vi sa tidigare så är det ju</p>
+<p><code>341 00:11:35,460 --&gt; 00:11:37,620</code>
+det här var ju någonting som gjordes för att</p>
+<p><code>342 00:11:37,620 --&gt; 00:11:39,580</code>
+minska denial of service.</p>
+<p><code>343 00:11:39,980 --&gt; 00:11:43,980</code>
+Ja, men</p>
+<p><code>344 00:11:43,980 --&gt; 00:11:46,000</code>
+men det var väl ändå en bunt år</p>
+<p><code>345 00:11:46,000 --&gt; 00:11:46,880</code>
+och det har varit så här.</p>
+<p><code>346 00:11:47,300 --&gt; 00:11:50,220</code>
+Ja, men jag kan ju se</p>
+<p><code>347 00:11:50,220 --&gt; 00:11:51,660</code>
+att till och med i manuella</p>
+<p><code>348 00:11:51,660 --&gt; 00:11:54,100</code>
+missbrukstestfall så skulle</p>
+<p><code>349 00:11:54,100 --&gt; 00:11:55,460</code>
+en sån här grej kunna finnas med liksom.</p>
+<p><code>350 00:11:56,200 --&gt; 00:11:57,640</code>
+Jo, men alltså jag har ju haft trasigt</p>
+<p><code>351 00:11:57,640 --&gt; 00:12:00,080</code>
+att det är en som bara smärsar tecken emellanåt.</p>
+<p><code>352 00:12:00,320 --&gt; 00:12:01,400</code>
+Liksom det är ju</p>
+<p><code>353 00:12:01,400 --&gt; 00:12:04,020</code>
+det är konstigt att</p>
+<p><code>354 00:12:04,020 --&gt; 00:12:05,040</code>
+så här, alltså så här</p>
+<p><code>355 00:12:05,040 --&gt; 00:12:07,980</code>
+när man hittar fantastiska grejer</p>
+<p><code>356 00:12:07,980 --&gt; 00:12:09,060</code>
+så här liksom.</p>
+<p><code>357 00:12:09,980 --&gt; 00:12:12,040</code>
+Eller det är långsökta så här. Så tänker man</p>
+<p><code>358 00:12:12,040 --&gt; 00:12:13,740</code>
+ja, men det är väl klart att ingen människa har orkat</p>
+<p><code>359 00:12:13,740 --&gt; 00:12:15,820</code>
+trace och så här lugnt ner i källkården och</p>
+<p><code>360 00:12:15,820 --&gt; 00:12:17,100</code>
+testa så här mycket. Eller?</p>
+<p><code>361 00:12:17,400 --&gt; 00:12:20,280</code>
+Men när de kommer in på rent så här dumma</p>
+<p><code>362 00:12:20,280 --&gt; 00:12:22,000</code>
+grejer som är riktigt, riktigt</p>
+<p><code>363 00:12:22,000 --&gt; 00:12:23,140</code>
+enkla som typ</p>
+<p><code>364 00:12:23,140 --&gt; 00:12:26,300</code>
+ja, men en skriptkid</p>
+<p><code>365 00:12:26,300 --&gt; 00:12:28,180</code>
+på 1990 hade ju kunnat</p>
+<p><code>366 00:12:28,180 --&gt; 00:12:30,300</code>
+smacka upp det här i pöl och komma in</p>
+<p><code>367 00:12:30,300 --&gt; 00:12:31,560</code>
+liksom. Det är just det här</p>
+<p><code>368 00:12:31,560 --&gt; 00:12:33,580</code>
+att det är liksom så här.</p>
+<p><code>369 00:12:34,280 --&gt; 00:12:35,200</code>
+A weapon of choice.</p>
+<p><code>370 00:12:35,200 --&gt; 00:12:37,180</code>
+Det har inget stopp för hur dumma</p>
+<p><code>371 00:12:37,180 --&gt; 00:12:38,420</code>
+grejer de hittar.</p>
+<p><code>372 00:12:38,660 --&gt; 00:12:39,940</code>
+Som vi människor har missat.</p>
+<p><code>373 00:12:39,980 --&gt; 00:12:43,280</code>
+99 så skrev vi</p>
+<p><code>374 00:12:43,280 --&gt; 00:12:45,600</code>
+Y2K fixar i pöl.</p>
+<p><code>375 00:12:47,220 --&gt; 00:12:48,140</code>
+Ja, det var</p>
+<p><code>376 00:12:48,140 --&gt; 00:12:48,800</code>
+tider det.</p>
+<p><code>377 00:12:49,280 --&gt; 00:12:50,180</code>
+Då var man ju inte så gammal.</p>
+<p><code>378 00:12:50,680 --&gt; 00:12:53,660</code>
+Och där tog ju nästan</p>
+<p><code>379 00:12:53,660 --&gt; 00:12:54,440</code>
+sårbarheten av slut.</p>
+<p><code>380 00:12:55,040 --&gt; 00:12:55,640</code>
+Eller?</p>
+<p><code>381 00:12:56,920 --&gt; 00:12:59,060</code>
+Knappt hade broccoli tuchel</p>
+<p><code>382 00:12:59,060 --&gt; 00:13:01,580</code>
+lagt sig och POP tuchel</p>
+<p><code>383 00:13:01,580 --&gt; 00:13:03,520</code>
+lagt sig så kom java tuchel.</p>
+<p><code>384 00:13:04,020 --&gt; 00:13:05,720</code>
+Och om inte jag kommer ihåg fel så var det</p>
+<p><code>385 00:13:05,720 --&gt; 00:13:08,000</code>
+av samma snubbar som hittade POP tuchel</p>
+<p><code>386 00:13:08,000 --&gt; 00:13:09,880</code>
+tror jag. Vad heter den?</p>
+<p><code>387 00:13:09,980 --&gt; 00:13:11,980</code>
+Kali eller Kali eller nåt sånt.</p>
+<p><code>388 00:13:11,980 --&gt; 00:13:12,980</code>
+Kalif typ.</p>
+<p><code>389 00:13:12,980 --&gt; 00:13:13,980</code>
+Kalif heter de ju.</p>
+<p><code>390 00:13:13,980 --&gt; 00:13:14,980</code>
+Kalif.io eller nåt sånt.</p>
+<p><code>391 00:13:14,980 --&gt; 00:13:15,980</code>
+Precis, ja.</p>
+<p><code>392 00:13:15,980 --&gt; 00:13:19,980</code>
+Och det är precis som det låter då så här är det</p>
+<p><code>393 00:13:19,980 --&gt; 00:13:23,980</code>
+ett sätt att få käll ifrån java, från JVM&rsquo;en</p>
+<p><code>394 00:13:23,980 --&gt; 00:13:24,980</code>
+till och med.</p>
+<p><code>395 00:13:24,980 --&gt; 00:13:27,980</code>
+Och det här är ju såhär prerequisites exist</p>
+<p><code>396 00:13:27,980 --&gt; 00:13:29,980</code>
+lite grann som SSO-grejen där.</p>
+<p><code>397 00:13:29,980 --&gt; 00:13:31,980</code>
+För det första så måste du då ha en JVM</p>
+<p><code>398 00:13:31,980 --&gt; 00:13:32,980</code>
+givetvis.</p>
+<p><code>399 00:13:32,980 --&gt; 00:13:37,980</code>
+JVM&rsquo;en måste dessutom köra, tror det var typ</p>
+<p><code>400 00:13:37,980 --&gt; 00:13:38,980</code>
+sjutton.</p>
+<p><code>401 00:13:38,980 --&gt; 00:13:40,980</code>
+Förr eller då?</p>
+<p><code>402 00:13:40,980 --&gt; 00:13:42,980</code>
+Ja, POP tuchel. För det första behöver man ha</p>
+<p><code>403 00:13:42,980 --&gt; 00:13:44,980</code>
+POP installerat.</p>
+<p><code>404 00:13:44,980 --&gt; 00:13:46,980</code>
+Det är fan inte alltid självklart</p>
+<p><code>405 00:13:46,980 --&gt; 00:13:48,980</code>
+i den här världen.</p>
+<p><code>406 00:13:48,980 --&gt; 00:13:50,980</code>
+JVM som är version</p>
+<p><code>407 00:13:50,980 --&gt; 00:13:52,980</code>
+1706</p>
+<p><code>408 00:13:52,980 --&gt; 00:13:54,980</code>
+tror jag det var och senare.</p>
+<p><code>409 00:13:54,980 --&gt; 00:13:57,980</code>
+Det är det mesta</p>
+<p><code>410 00:13:57,980 --&gt; 00:13:59,980</code>
+om man översätter lite vanligt.</p>
+<p><code>411 00:13:59,980 --&gt; 00:14:01,980</code>
+Ja, det är det mesta. Du får köra fan ancient</p>
+<p><code>412 00:14:01,980 --&gt; 00:14:03,980</code>
+stuff om du kör äldre än det.</p>
+<p><code>413 00:14:03,980 --&gt; 00:14:05,980</code>
+Men det händer ju i och för sig.</p>
+<p><code>414 00:14:05,980 --&gt; 00:14:07,980</code>
+Så det finns ju folk som är</p>
+<p><code>415 00:14:07,980 --&gt; 00:14:10,980</code>
+protected by legacy liksom.</p>
+<p><code>416 00:14:10,980 --&gt; 00:14:12,980</code>
+Jag kommer ihåg förr i tiden</p>
+<p><code>417 00:14:12,980 --&gt; 00:14:14,980</code>
+där det såhär, nej men du får inte</p>
+<p><code>418 00:14:14,980 --&gt; 00:14:16,980</code>
+nejbla, jag var sni för att vi stödde</p>
+<p><code>419 00:14:16,980 --&gt; 00:14:18,980</code>
+Java 1.4 eller sådär.</p>
+<p><code>420 00:14:18,980 --&gt; 00:14:20,980</code>
+Sni, det är SNI.</p>
+<p><code>421 00:14:20,980 --&gt; 00:14:22,980</code>
+Fan, du är en hjälte av förkortningar.</p>
+<p><code>422 00:14:22,980 --&gt; 00:14:24,980</code>
+Nu kan man ju aldrig kunna se</p>
+<p><code>423 00:14:24,980 --&gt; 00:14:26,980</code>
+Musel som något annat än</p>
+<p><code>424 00:14:26,980 --&gt; 00:14:28,980</code>
+Mysli.</p>
+<p><code>425 00:14:28,980 --&gt; 00:14:30,980</code>
+Det är inte ens i närheten.</p>
+<p><code>426 00:14:30,980 --&gt; 00:14:32,980</code>
+Jag har lite mindre dyslexi.</p>
+<p><code>427 00:14:32,980 --&gt; 00:14:34,980</code>
+Vad blev SNI?</p>
+<p><code>428 00:14:34,980 --&gt; 00:14:35,980</code>
+Sni.</p>
+<p><code>429 00:14:35,980 --&gt; 00:14:36,980</code>
+Sni.</p>
+<p><code>430 00:14:36,980 --&gt; 00:14:37,980</code>
+I alla fall.</p>
+<p><code>431 00:14:37,980 --&gt; 00:14:39,980</code>
+Och det här är då en memory corruption</p>
+<p><code>432 00:14:39,980 --&gt; 00:14:41,980</code>
+grej som kan leda till,</p>
+<p><code>433 00:14:41,980 --&gt; 00:14:43,980</code>
+jag kommer inte riktigt ihåg mekanismerna</p>
+<p><code>434 00:14:43,980 --&gt; 00:14:45,980</code>
+men du fick ju, om du fick något</p>
+<p><code>435 00:14:45,980 --&gt; 00:14:47,980</code>
+write gadget så du kunde göra</p>
+<p><code>436 00:14:47,980 --&gt; 00:14:49,980</code>
+RCE på något mäktigt sätt men skit i det.</p>
+<p><code>437 00:14:49,980 --&gt; 00:14:51,980</code>
+För det är ju lite märkligt eftersom Java</p>
+<p><code>438 00:14:51,980 --&gt; 00:14:53,980</code>
+är ju ett minnessäkert språk.</p>
+<p><code>439 00:14:53,980 --&gt; 00:14:55,980</code>
+Så hur kan vi ha en memory corruption i det?</p>
+<p><code>440 00:14:55,980 --&gt; 00:14:57,980</code>
+Undrar man. Jo, då är det så</p>
+<p><code>441 00:14:57,980 --&gt; 00:14:59,980</code>
+himla bra så att ett sådant</p>
+<p><code>442 00:14:59,980 --&gt; 00:15:01,980</code>
+rudimentärt litet kommando</p>
+<p><code>443 00:15:01,980 --&gt; 00:15:03,980</code>
+eller funktion i Java som base64</p>
+<p><code>444 00:15:03,980 --&gt; 00:15:05,980</code>
+decode som ju används rätt många gånger.</p>
+<p><code>445 00:15:06,980 --&gt; 00:15:08,980</code>
+Den, av just den anledningen</p>
+<p><code>446 00:15:08,980 --&gt; 00:15:10,980</code>
+att den används många gånger</p>
+<p><code>447 00:15:10,980 --&gt; 00:15:11,980</code>
+har de optimerat lite då.</p>
+<p><code>448 00:15:11,980 --&gt; 00:15:12,980</code>
+Självklart.</p>
+<p><code>449 00:15:12,980 --&gt; 00:15:14,980</code>
+Så då har de byggt en liten C-grunka</p>
+<p><code>450 00:15:14,980 --&gt; 00:15:18,980</code>
+som kan köras native i vissa fall.</p>
+<p><code>451 00:15:18,980 --&gt; 00:15:20,980</code>
+Nej, det tror jag inte på.</p>
+<p><code>452 00:15:20,980 --&gt; 00:15:23,980</code>
+Eller den är ju AVX baserad.</p>
+<p><code>453 00:15:23,980 --&gt; 00:15:26,980</code>
+Okej, native då menar jag</p>
+<p><code>454 00:15:26,980 --&gt; 00:15:29,980</code>
+den kör inte som någon Java grej i alla fall.</p>
+<p><code>455 00:15:29,980 --&gt; 00:15:31,980</code>
+Nej, men det är ju optimerat</p>
+<p><code>456 00:15:31,980 --&gt; 00:15:33,980</code>
+när man samlar med simnivå.</p>
+<p><code>457 00:15:33,980 --&gt; 00:15:35,980</code>
+Det bor i webb.</p>
+<p><code>458 00:15:35,980 --&gt; 00:15:37,980</code>
+Ja, inne i din JVM</p>
+<p><code>459 00:15:37,980 --&gt; 00:15:39,980</code>
+så körs AVX-instruktioner.</p>
+<p><code>460 00:15:39,980 --&gt; 00:15:41,980</code>
+Och det här med AVX, det var den biten</p>
+<p><code>461 00:15:41,980 --&gt; 00:15:43,980</code>
+jag inte riktigt fattade. Men skit i det, det är inte ens viktigt.</p>
+<p><code>462 00:15:43,980 --&gt; 00:15:45,980</code>
+För det här är bara då&hellip;</p>
+<p><code>463 00:15:45,980 --&gt; 00:15:47,980</code>
+Det är vissa specialfall då.</p>
+<p><code>464 00:15:47,980 --&gt; 00:15:49,980</code>
+Det vill säga, det är inte ARM</p>
+<p><code>465 00:15:49,980 --&gt; 00:15:51,980</code>
+utan det är bara x86-arkitektur</p>
+<p><code>466 00:15:51,980 --&gt; 00:15:53,980</code>
+och det är bra då om det här instruktionssättet,</p>
+<p><code>467 00:15:53,980 --&gt; 00:15:55,980</code>
+vad heter det nu sa du? AV&hellip;</p>
+<p><code>468 00:15:55,980 --&gt; 00:15:57,980</code>
+AVX och sen vissa specifika flavors av AVX</p>
+<p><code>469 00:15:57,980 --&gt; 00:15:59,980</code>
+för att den optimerade kodpaffen</p>
+<p><code>470 00:15:59,980 --&gt; 00:16:01,980</code>
+ska kunna väljas. Precis.</p>
+<p><code>471 00:16:01,980 --&gt; 00:16:03,980</code>
+Så det är liksom såhär, om du kör</p>
+<p><code>472 00:16:03,980 --&gt; 00:16:05,980</code>
+rätt versioner av JVM</p>
+<p><code>473 00:16:05,980 --&gt; 00:16:07,980</code>
+och på en viss arkitektur</p>
+<p><code>474 00:16:07,980 --&gt; 00:16:09,980</code>
+med ett visst instruktionssätt, då kan dåliga grejer</p>
+<p><code>475 00:16:09,980 --&gt; 00:16:11,980</code>
+hända. Ja, men typ om du körde ARM</p>
+<p><code>476 00:16:11,980 --&gt; 00:16:13,980</code>
+där var du ju berörd till exempel då.</p>
+<p><code>477 00:16:13,980 --&gt; 00:16:15,980</code>
+Och det här hände inte då första gången</p>
+<p><code>478 00:16:15,980 --&gt; 00:16:17,980</code>
+för det hade ju varit för läst, utan</p>
+<p><code>479 00:16:17,980 --&gt; 00:16:19,980</code>
+för att den här optimerade kodsnutren ska aktiveras</p>
+<p><code>480 00:16:19,980 --&gt; 00:16:21,980</code>
+så måste du liksom prima</p>
+<p><code>481 00:16:21,980 --&gt; 00:16:23,980</code>
+systemet lite. Så du måste göra</p>
+<p><code>482 00:16:23,980 --&gt; 00:16:25,980</code>
+ett par anrop som Base64</p>
+<p><code>483 00:16:25,980 --&gt; 00:16:27,980</code>
+decodar då. Och när du har gjort det</p>
+<p><code>484 00:16:27,980 --&gt; 00:16:29,980</code>
+då tycker jag, nu är det fan dags att optimera</p>
+<p><code>485 00:16:29,980 --&gt; 00:16:31,980</code>
+lite, så då aktiverar vi den här effektiva</p>
+<p><code>486 00:16:31,980 --&gt; 00:16:33,980</code>
+kodpaffen. Då</p>
+<p><code>487 00:16:33,980 --&gt; 00:16:35,980</code>
+hade du ett memory corruption problem</p>
+<p><code>488 00:16:35,980 --&gt; 00:16:37,980</code>
+som kunde göra dig, skapa remote code</p>
+<p><code>489 00:16:37,980 --&gt; 00:16:39,980</code>
+execution. Men&hellip; Det måste ju varit</p>
+<p><code>490 00:16:39,980 --&gt; 00:16:41,980</code>
+någon fassinghörne som hittade det här.</p>
+<p><code>491 00:16:41,980 --&gt; 00:16:43,980</code>
+Ja, det här var ju på samma sätt som P&amp;P</p>
+<p><code>492 00:16:43,980 --&gt; 00:16:45,980</code>
+de kommer hitta P&amp;P så var det ju tillsammans med en AI</p>
+<p><code>493 00:16:45,980 --&gt; 00:16:47,980</code>
+de hittade. Ja.</p>
+<p><code>494 00:16:47,980 --&gt; 00:16:49,980</code>
+Och&hellip;</p>
+<p><code>495 00:16:49,980 --&gt; 00:16:51,980</code>
+Det här</p>
+<p><code>496 00:16:51,980 --&gt; 00:16:53,980</code>
+lät ju jätteläskigt då. Oj, oj, oj</p>
+<p><code>497 00:16:53,980 --&gt; 00:16:55,980</code>
+alla JVM är 17.06 och senare</p>
+<p><code>498 00:16:55,980 --&gt; 00:16:57,980</code>
+vilket är som sagt</p>
+<p><code>499 00:16:57,980 --&gt; 00:16:59,980</code>
+mer än halva internet, håller jag på att säga.</p>
+<p><code>500 00:16:59,980 --&gt; 00:17:01,980</code>
+Och remote code execution</p>
+<p><code>501 00:17:01,980 --&gt; 00:17:03,980</code>
+och de hade exploits färdiga för</p>
+<p><code>502 00:17:03,980 --&gt; 00:17:05,980</code>
+massor med</p>
+<p><code>503 00:17:05,980 --&gt; 00:17:07,980</code>
+Atlassian bland annat, alltså Jira</p>
+<p><code>504 00:17:07,980 --&gt; 00:17:09,980</code>
+och Confluence och lite andra grejer.</p>
+<p><code>505 00:17:09,980 --&gt; 00:17:11,980</code>
+De hade visat det på</p>
+<p><code>506 00:17:11,980 --&gt; 00:17:13,980</code>
+OpenJDK, de hade visat det</p>
+<p><code>507 00:17:13,980 --&gt; 00:17:15,980</code>
+på Clips Temurin,</p>
+<p><code>508 00:17:15,980 --&gt; 00:17:17,980</code>
+Amazon Coreto, alltså</p>
+<p><code>509 00:17:17,980 --&gt; 00:17:19,980</code>
+hela, hela, allt, all Java</p>
+<p><code>510 00:17:19,980 --&gt; 00:17:21,980</code>
+som fanns, Oracle</p>
+<p><code>511 00:17:21,980 --&gt; 00:17:23,980</code>
+var de väldigt tidiga ute och sådär.</p>
+<p><code>512 00:17:23,980 --&gt; 00:17:25,980</code>
+Mycket var det här visat exploits på.</p>
+<p><code>513 00:17:25,980 --&gt; 00:17:27,980</code>
+Men så</p>
+<p><code>514 00:17:27,980 --&gt; 00:17:29,980</code>
+visade det sig då att, ja</p>
+<p><code>515 00:17:29,980 --&gt; 00:17:31,980</code>
+det var ju inte helt vanilj att använda det här</p>
+<p><code>516 00:17:31,980 --&gt; 00:17:33,980</code>
+för att du måste</p>
+<p><code>517 00:17:33,980 --&gt; 00:17:35,980</code>
+du måste köra rätt mycket</p>
+<p><code>518 00:17:35,980 --&gt; 00:17:37,980</code>
+exploitsförsök för att få ut liksom</p>
+<p><code>519 00:17:37,980 --&gt; 00:17:39,980</code>
+var i minnet det här ligger i</p>
+<p><code>520 00:17:39,980 --&gt; 00:17:41,980</code>
+varje applikation.</p>
+<p><code>521 00:17:41,980 --&gt; 00:17:43,980</code>
+Så att, för Atlassian</p>
+<p><code>522 00:17:43,980 --&gt; 00:17:45,980</code>
+Confluence och Jira som är ju liksom en färdig</p>
+<p><code>523 00:17:45,980 --&gt; 00:17:47,980</code>
+applikation, så kunde du använda den här exploiten</p>
+<p><code>524 00:17:47,980 --&gt; 00:17:49,980</code>
+mer eller mindre rakt upp som den var.</p>
+<p><code>525 00:17:49,980 --&gt; 00:17:51,980</code>
+Men om du kör din egen applikation</p>
+<p><code>526 00:17:51,980 --&gt; 00:17:53,980</code>
+på en JVM som ju typ</p>
+<p><code>527 00:17:53,980 --&gt; 00:17:55,980</code>
+de flesta gör då, då var det mycket svårare</p>
+<p><code>528 00:17:55,980 --&gt; 00:17:57,980</code>
+då måste du liksom träna</p>
+<p><code>529 00:17:57,980 --&gt; 00:17:59,980</code>
+exploiten på din applikation</p>
+<p><code>530 00:17:59,980 --&gt; 00:18:01,980</code>
+specifikt än den du kunde göra exploit.</p>
+<p><code>531 00:18:01,980 --&gt; 00:18:03,980</code>
+Vi hamnade åt</p>
+<p><code>532 00:18:03,980 --&gt; 00:18:05,980</code>
+precis, så vi hamnade i det här läget igen att</p>
+<p><code>533 00:18:05,980 --&gt; 00:18:07,980</code>
+ja, det som blåstes upp som var superläskigt</p>
+<p><code>534 00:18:07,980 --&gt; 00:18:09,980</code>
+och världen kommer brinna</p>
+<p><code>535 00:18:09,980 --&gt; 00:18:11,980</code>
+visade sig i slutändan att typ</p>
+<p><code>536 00:18:11,980 --&gt; 00:18:13,980</code>
+väldigt lite exploit har skett på det här.</p>
+<p><code>537 00:18:13,980 --&gt; 00:18:15,980</code>
+Så att det var väldigt mycket oväsen</p>
+<p><code>538 00:18:15,980 --&gt; 00:18:17,980</code>
+väldigt mycket PR</p>
+<p><code>539 00:18:17,980 --&gt; 00:18:19,980</code>
+ojojoj</p>
+<p><code>540 00:18:19,980 --&gt; 00:18:21,980</code>
+Men vad vi också kan dra slut så att när vi</p>
+<p><code>541 00:18:21,980 --&gt; 00:18:23,980</code>
+vi förbjuder Base64</p>
+<p><code>542 00:18:23,980 --&gt; 00:18:25,980</code>
+så kommer vi inte ha det här problemet. Bra idé!</p>
+<p><code>543 00:18:25,980 --&gt; 00:18:27,980</code>
+Men du behövde ju ha Base64</p>
+<p><code>544 00:18:27,980 --&gt; 00:18:29,980</code>
+exponerat utåt.</p>
+<p><code>545 00:18:29,980 --&gt; 00:18:31,980</code>
+Det gör ju hela internet om vi inte får Base64</p>
+<p><code>546 00:18:31,980 --&gt; 00:18:33,980</code>
+att encoda grejer.</p>
+<p><code>547 00:18:33,980 --&gt; 00:18:35,980</code>
+Ja, decode var det.</p>
+<p><code>548 00:18:35,980 --&gt; 00:18:37,980</code>
+Det känns ju som ett ganska vanligt scenario</p>
+<p><code>549 00:18:37,980 --&gt; 00:18:39,980</code>
+att någonting kommer in i anropet</p>
+<p><code>550 00:18:39,980 --&gt; 00:18:41,980</code>
+och det är det Base64 decodas.</p>
+<p><code>551 00:18:41,980 --&gt; 00:18:43,980</code>
+JVT tokens till exempel.</p>
+<p><code>552 00:18:43,980 --&gt; 00:18:45,980</code>
+Allt!</p>
+<p><code>553 00:18:45,980 --&gt; 00:18:47,980</code>
+Ja, definitivt. Så det är nog inte osannolikt</p>
+<p><code>554 00:18:47,980 --&gt; 00:18:49,980</code>
+utan det som räddade livet var ju nog</p>
+<p><code>555 00:18:49,980 --&gt; 00:18:51,980</code>
+dels att det inte gällde</p>
+<p><code>556 00:18:51,980 --&gt; 00:18:53,980</code>
+alla arkitekturer</p>
+<p><code>557 00:18:53,980 --&gt; 00:18:55,980</code>
+och dels framförallt att för exploiten</p>
+<p><code>558 00:18:55,980 --&gt; 00:18:57,980</code>
+var vi tvungna att unikt</p>
+<p><code>559 00:18:57,980 --&gt; 00:18:59,980</code>
+anpassa till applikationer</p>
+<p><code>560 00:18:59,980 --&gt; 00:19:01,980</code>
+för att det skulle kunna ge någonting.</p>
+<p><code>561 00:19:01,980 --&gt; 00:19:03,980</code>
+Jag har inte satt minnen här</p>
+<p><code>562 00:19:03,980 --&gt; 00:19:05,980</code>
+jag tänkte spontant att det kanske jag orkar gärna</p>
+<p><code>563 00:19:05,980 --&gt; 00:19:07,980</code>
+men för mig kändes det som lite</p>
+<p><code>564 00:19:07,980 --&gt; 00:19:09,980</code>
+magi att du från att du hade</p>
+<p><code>565 00:19:09,980 --&gt; 00:19:11,980</code>
+det var väl en enbytes</p>
+<p><code>566 00:19:11,980 --&gt; 00:19:13,980</code>
+minnesoverwrite</p>
+<p><code>567 00:19:13,980 --&gt; 00:19:15,980</code>
+64 har jag för mig det var.</p>
+<p><code>568 00:19:15,980 --&gt; 00:19:17,980</code>
+Aha, enbytes känns ju världens</p>
+<p><code>569 00:19:17,980 --&gt; 00:19:19,980</code>
+optimerade. Du kunde skriva över ett helt block alltså.</p>
+<p><code>570 00:19:19,980 --&gt; 00:19:21,980</code>
+Ja, det tror jag.</p>
+<p><code>571 00:19:21,980 --&gt; 00:19:23,980</code>
+Ja men då kanske det inte var så</p>
+<p><code>572 00:19:23,980 --&gt; 00:19:25,980</code>
+det kanske besvarade ett</p>
+<p><code>573 00:19:25,980 --&gt; 00:19:27,980</code>
+av mina huvudbry.</p>
+<p><code>574 00:19:27,980 --&gt; 00:19:29,980</code>
+Coolt. Men ja, så det var ju</p>
+<p><code>575 00:19:29,980 --&gt; 00:19:31,980</code>
+oväsen och knappt hade vi</p>
+<p><code>576 00:19:31,980 --&gt; 00:19:33,980</code>
+hämtat oss från den</p>
+<p><code>577 00:19:33,980 --&gt; 00:19:35,980</code>
+övningen när</p>
+<p><code>578 00:19:35,980 --&gt; 00:19:37,980</code>
+när NGINX to root</p>
+<p><code>579 00:19:37,980 --&gt; 00:19:39,980</code>
+kom.</p>
+<p><code>580 00:19:39,980 --&gt; 00:19:41,980</code>
+Vart är vi på väg som de säger</p>
+<p><code>581 00:19:41,980 --&gt; 00:19:43,980</code>
+det på spåret. Precis.</p>
+<p><code>582 00:19:43,980 --&gt; 00:19:45,980</code>
+Och för att följa</p>
+<p><code>583 00:19:45,980 --&gt; 00:19:47,980</code>
+mönstret här så är ju NGINX to root</p>
+<p><code>584 00:19:47,980 --&gt; 00:19:49,980</code>
+också ett sånt där som</p>
+<p><code>585 00:19:49,980 --&gt; 00:19:51,980</code>
+AI har hittat.</p>
+<p><code>586 00:19:51,980 --&gt; 00:19:53,980</code>
+Ett sånt där litet skitprojekt</p>
+<p><code>587 00:19:53,980 --&gt; 00:19:55,980</code>
+det är väl ingen som kör NGINX webbläsare</p>
+<p><code>588 00:19:55,980 --&gt; 00:19:57,980</code>
+eller webbserver?</p>
+<p><code>589 00:19:57,980 --&gt; 00:19:59,980</code>
+NGINX? Hundra procent av internet.</p>
+<p><code>590 00:19:59,980 --&gt; 00:20:01,980</code>
+Kör körde inte vi NGINX förresten?</p>
+<p><code>591 00:20:01,980 --&gt; 00:20:03,980</code>
+Vi kör NGINX. Har vi patchat?</p>
+<p><code>592 00:20:03,980 --&gt; 00:20:05,980</code>
+Vi automatpatchar allt.</p>
+<p><code>593 00:20:05,980 --&gt; 00:20:07,980</code>
+Åh, fantastiskt. Johans AI-agent</p>
+<p><code>594 00:20:07,980 --&gt; 00:20:09,980</code>
+höll ju på att hacka mitt hemma</p>
+<p><code>595 00:20:09,980 --&gt; 00:20:11,980</code>
+häromdagen. Det gick ingen</p>
+<p><code>596 00:20:11,980 --&gt; 00:20:13,980</code>
+bra för Johan, bättre för oss.</p>
+<p><code>597 00:20:13,980 --&gt; 00:20:15,980</code>
+Ja, gud. Jo,</p>
+<p><code>598 00:20:15,980 --&gt; 00:20:17,980</code>
+det här var något gäng som heter Exsint</p>
+<p><code>599 00:20:17,980 --&gt; 00:20:19,980</code>
+som</p>
+<p><code>600 00:20:19,980 --&gt; 00:20:21,980</code>
+kastade lite</p>
+<p><code>601 00:20:21,980 --&gt; 00:20:23,980</code>
+AI på just NGINX</p>
+<p><code>602 00:20:23,980 --&gt; 00:20:25,980</code>
+och det här NGINX to root</p>
+<p><code>603 00:20:25,980 --&gt; 00:20:27,980</code>
+är ju en</p>
+<p><code>604 00:20:27,980 --&gt; 00:20:29,980</code>
+stretch of the imagination</p>
+<p><code>605 00:20:29,980 --&gt; 00:20:31,980</code>
+för det är en attack chain, det är inte en</p>
+<p><code>606 00:20:31,980 --&gt; 00:20:33,980</code>
+CVE. Känns som att det är</p>
+<p><code>607 00:20:33,980 --&gt; 00:20:35,980</code>
+ett akronym numera</p>
+<p><code>608 00:20:35,980 --&gt; 00:20:37,980</code>
+för AI-exploatering.</p>
+<p><code>609 00:20:37,980 --&gt; 00:20:39,980</code>
+Stretch of the imagination.</p>
+<p><code>610 00:20:39,980 --&gt; 00:20:41,980</code>
+Jo, precis.</p>
+<p><code>611 00:20:41,980 --&gt; 00:20:43,980</code>
+I alla fall.</p>
+<p><code>612 00:20:43,980 --&gt; 00:20:45,980</code>
+Kom ihåg den. Flera av dem</p>
+<p><code>613 00:20:45,980 --&gt; 00:20:47,980</code>
+det var alltså typ fem</p>
+<p><code>614 00:20:47,980 --&gt; 00:20:49,980</code>
+sårbarheter i NGINX</p>
+<p><code>615 00:20:49,980 --&gt; 00:20:51,980</code>
+och en sårbarhet i</p>
+<p><code>616 00:20:51,980 --&gt; 00:20:53,980</code>
+Linux-kärnan som man då kunde göra</p>
+<p><code>617 00:20:53,980 --&gt; 00:20:55,980</code>
+att man fick root. Oj ja.</p>
+<p><code>618 00:20:55,980 --&gt; 00:20:57,980</code>
+Och</p>
+<p><code>619 00:20:57,980 --&gt; 00:20:59,980</code>
+det här drabbade då NGINX</p>
+<p><code>620 00:20:59,980 --&gt; 00:21:01,980</code>
+version 1.9.5</p>
+<p><code>621 00:21:01,980 --&gt; 00:21:03,980</code>
+till</p>
+<p><code>622 00:21:03,980 --&gt; 00:21:05,980</code>
+31.8</p>
+<p><code>623 00:21:05,980 --&gt; 00:21:07,980</code>
+och fixas då i</p>
+<p><code>624 00:21:07,980 --&gt; 00:21:09,980</code>
+31.9.</p>
+<p><code>625 00:21:09,980 --&gt; 00:21:11,980</code>
+Men hur, vad var vektorn</p>
+<p><code>626 00:21:11,980 --&gt; 00:21:13,980</code>
+så att säga?</p>
+<p><code>627 00:21:13,980 --&gt; 00:21:15,980</code>
+Http2.</p>
+<p><code>628 00:21:15,980 --&gt; 00:21:17,980</code>
+Ja.</p>
+<p><code>629 00:21:17,980 --&gt; 00:21:19,980</code>
+Jag hade aldrig hört någonting innan.</p>
+<p><code>630 00:21:19,980 --&gt; 00:21:21,980</code>
+Flow control i Http2.</p>
+<p><code>631 00:21:21,980 --&gt; 00:21:23,980</code>
+Ja, och vi vet precis</p>
+<p><code>632 00:21:23,980 --&gt; 00:21:25,980</code>
+vad det är för något. Ja, det passar</p>
+<p><code>633 00:21:25,980 --&gt; 00:21:27,980</code>
+på det, men&hellip;</p>
+<p><code>634 00:21:27,980 --&gt; 00:21:29,980</code>
+Vi trodde om en flädeskontroll.</p>
+<p><code>635 00:21:29,980 --&gt; 00:21:31,980</code>
+Vilt baserat på namnet.</p>
+<p><code>636 00:21:31,980 --&gt; 00:21:33,980</code>
+Jo, så är det garanterat.</p>
+<p><code>637 00:21:33,980 --&gt; 00:21:35,980</code>
+Men NGINX används ju alltså dels</p>
+<p><code>638 00:21:35,980 --&gt; 00:21:37,980</code>
+dels så används den ju för en hel bunt</p>
+<p><code>639 00:21:37,980 --&gt; 00:21:39,980</code>
+som sätter upp specifika webbserver.</p>
+<p><code>640 00:21:39,980 --&gt; 00:21:41,980</code>
+Det är också ofta ingången till Kubernetes</p>
+<p><code>641 00:21:41,980 --&gt; 00:21:43,980</code>
+och annat liksom. Ja, alltså så används den</p>
+<p><code>642 00:21:43,980 --&gt; 00:21:45,980</code>
+som admissionscontroller, även lastbalanserare</p>
+<p><code>643 00:21:45,980 --&gt; 00:21:47,980</code>
+allt möjligt. Ja, den är ju en sån</p>
+<p><code>644 00:21:47,980 --&gt; 00:21:49,980</code>
+swiss ommer knife verkligen.</p>
+<p><code>645 00:21:49,980 --&gt; 00:21:51,980</code>
+Vi kör ju den, NGINX proxy heter ju det vi</p>
+<p><code>646 00:21:51,980 --&gt; 00:21:53,980</code>
+kör liksom för tunnla</p>
+<p><code>647 00:21:53,980 --&gt; 00:21:55,980</code>
+trafik från&hellip;</p>
+<p><code>648 00:21:55,980 --&gt; 00:21:57,980</code>
+Så har man en sårbarhet som berör</p>
+<p><code>649 00:21:57,980 --&gt; 00:21:59,980</code>
+core-projektet NGINX så är ju</p>
+<p><code>650 00:21:59,980 --&gt; 00:22:01,980</code>
+potentiellt dumt. Ja, men</p>
+<p><code>651 00:22:01,980 --&gt; 00:22:03,980</code>
+halva internet smittat om man får&hellip;</p>
+<p><code>652 00:22:03,980 --&gt; 00:22:05,980</code>
+Ja, det är dumt. Är inte alla GoFish</p>
+<p><code>653 00:22:05,980 --&gt; 00:22:07,980</code>
+NGINX också, tänker jag,</p>
+<p><code>654 00:22:07,980 --&gt; 00:22:09,980</code>
+så man kan hackback?</p>
+<p><code>655 00:22:09,980 --&gt; 00:22:11,980</code>
+Du menar</p>
+<p><code>656 00:22:11,980 --&gt; 00:22:13,980</code>
+Fishingramverket? Ja.</p>
+<p><code>657 00:22:13,980 --&gt; 00:22:15,980</code>
+Det är Go. Är det Go</p>
+<p><code>658 00:22:15,980 --&gt; 00:22:17,980</code>
+nu? Även webbservern?</p>
+<p><code>659 00:22:17,980 --&gt; 00:22:19,980</code>
+Ja, jag tror det. Okej.</p>
+<p><code>660 00:22:19,980 --&gt; 00:22:21,980</code>
+Den använder en egen&hellip;</p>
+<p><code>661 00:22:21,980 --&gt; 00:22:23,980</code>
+Ja, jag har ju min egna som heter</p>
+<p><code>662 00:22:23,980 --&gt; 00:22:25,980</code>
+Pyfish. Det var länge sedan</p>
+<p><code>663 00:22:25,980 --&gt; 00:22:27,980</code>
+jag använde den så att jag ska låta det vara osäkert.</p>
+<p><code>664 00:22:27,980 --&gt; 00:22:29,980</code>
+Nej, det heter inte alls Pyfish, jag ljuger.</p>
+<p><code>665 00:22:29,980 --&gt; 00:22:31,980</code>
+Det heter Pishing. E-Y.</p>
+<p><code>666 00:22:31,980 --&gt; 00:22:33,980</code>
+Det är byggt i Python. Ah, Pishing.</p>
+<p><code>667 00:22:33,980 --&gt; 00:22:35,980</code>
+Snyggt. Eller de från Göteborg</p>
+<p><code>668 00:22:35,980 --&gt; 00:22:37,980</code>
+de menar. Pyrsch.</p>
+<p><code>669 00:22:37,980 --&gt; 00:22:39,980</code>
+Får döpa om den till Pyrsch som är smygjakt</p>
+<p><code>670 00:22:39,980 --&gt; 00:22:41,980</code>
+på Deutsch.</p>
+<p><code>671 00:22:41,980 --&gt; 00:22:43,980</code>
+Varför kan du det? För att det heter</p>
+<p><code>672 00:22:43,980 --&gt; 00:22:45,980</code>
+Pyrschjakt på svenska också.</p>
+<p><code>673 00:22:45,980 --&gt; 00:22:47,980</code>
+Ja. Och det har du koll på, det förstår jag.</p>
+<p><code>674 00:22:47,980 --&gt; 00:22:49,980</code>
+Det har jag koll på. Det har jag inga följdfrågor på det.</p>
+<p><code>675 00:22:49,980 --&gt; 00:22:51,980</code>
+Följdfrågor på det tar vi</p>
+<p><code>676 00:22:51,980 --&gt; 00:22:53,980</code>
+i oktober, eller</p>
+<p><code>677 00:22:53,980 --&gt; 00:22:55,980</code>
+augusti när det är bockjakt.</p>
+<p><code>678 00:22:55,980 --&gt; 00:22:57,980</code>
+Jo, i alla fall en</p>
+<p><code>679 00:22:57,980 --&gt; 00:22:59,980</code>
+oautentiserad</p>
+<p><code>680 00:23:01,980 --&gt; 00:23:03,980</code>
+användare kunde då</p>
+<p><code>681 00:23:03,980 --&gt; 00:23:05,980</code>
+korrumpera minne i</p>
+<p><code>682 00:23:05,980 --&gt; 00:23:07,980</code>
+en NGINX worker och</p>
+<p><code>683 00:23:07,980 --&gt; 00:23:09,980</code>
+få det att läcka minnesadresser</p>
+<p><code>684 00:23:09,980 --&gt; 00:23:11,980</code>
+och skriva över pojntern</p>
+<p><code>685 00:23:11,980 --&gt; 00:23:13,980</code>
+till cleanup-funktionen</p>
+<p><code>686 00:23:13,980 --&gt; 00:23:15,980</code>
+som då körs</p>
+<p><code>687 00:23:15,980 --&gt; 00:23:17,980</code>
+när en</p>
+<p><code>688 00:23:17,980 --&gt; 00:23:19,980</code>
+connection bryts.</p>
+<p><code>689 00:23:19,980 --&gt; 00:23:21,980</code>
+Och på så vis så kunde man då få</p>
+<p><code>690 00:23:21,980 --&gt; 00:23:23,980</code>
+ja men</p>
+<p><code>691 00:23:23,980 --&gt; 00:23:25,980</code>
+command</p>
+<p><code>692 00:23:25,980 --&gt; 00:23:27,980</code>
+injection då som</p>
+<p><code>693 00:23:27,980 --&gt; 00:23:29,980</code>
+NGINX-användaren</p>
+<p><code>694 00:23:29,980 --&gt; 00:23:31,980</code>
+och sedan så använder man då en</p>
+<p><code>695 00:23:31,980 --&gt; 00:23:33,980</code>
+priv-äsk för att ta sig till ro.</p>
+<p><code>696 00:23:33,980 --&gt; 00:23:35,980</code>
+Det var det som var i linje med tjänaren då eller? Ja, precis.</p>
+<p><code>697 00:23:35,980 --&gt; 00:23:37,980</code>
+Ja, och det är ju rimligt</p>
+<p><code>698 00:23:37,980 --&gt; 00:23:39,980</code>
+att ladda in saker i</p>
+<p><code>699 00:23:39,980 --&gt; 00:23:41,980</code>
+MUMIN-hålet via Cgroups och liknande.</p>
+<p><code>700 00:23:41,980 --&gt; 00:23:43,980</code>
+Det är ju toppen för LPE liksom.</p>
+<p><code>701 00:23:43,980 --&gt; 00:23:45,980</code>
+Ja, intressant.</p>
+<p><code>702 00:23:45,980 --&gt; 00:23:47,980</code>
+Den där har jag faktiskt inte koll på.</p>
+<p><code>703 00:23:47,980 --&gt; 00:23:49,980</code>
+Det kanske är värt att läsa.</p>
+<p><code>704 00:23:49,980 --&gt; 00:23:51,980</code>
+Det här, det har varit lite</p>
+<p><code>705 00:23:51,980 --&gt; 00:23:53,980</code>
+för mycket av någon som helst chans</p>
+<p><code>706 00:23:53,980 --&gt; 00:23:55,980</code>
+att ha koll på mer.</p>
+<p><code>707 00:23:55,980 --&gt; 00:23:57,980</code>
+Jag har bara läst mitt bidrag till det här avsnittet.</p>
+<p><code>708 00:23:57,980 --&gt; 00:23:59,980</code>
+Allt har verkligen brunnit.</p>
+<p><code>709 00:23:59,980 --&gt; 00:24:01,980</code>
+Alltså såhär,</p>
+<p><code>710 00:24:01,980 --&gt; 00:24:03,980</code>
+vi har fått klippa så mycket.</p>
+<p><code>711 00:24:03,980 --&gt; 00:24:05,980</code>
+Vi pratar inte mycket av det</p>
+<p><code>712 00:24:05,980 --&gt; 00:24:07,980</code>
+vi själva hade valt ut och dessutom</p>
+<p><code>713 00:24:07,980 --&gt; 00:24:09,980</code>
+så har vi inte ens listat</p>
+<p><code>714 00:24:09,980 --&gt; 00:24:11,980</code>
+många av de grejerna som bara svursat</p>
+<p><code>715 00:24:11,980 --&gt; 00:24:13,980</code>
+förbi. Om du har haft en pryl</p>
+<p><code>716 00:24:13,980 --&gt; 00:24:15,980</code>
+så har den typ haft en bug.</p>
+<p><code>717 00:24:15,980 --&gt; 00:24:17,980</code>
+Du behöver liksom inte oroa dig.</p>
+<p><code>718 00:24:17,980 --&gt; 00:24:19,980</code>
+Det är TLDDR-grejerna.</p>
+<p><code>719 00:24:19,980 --&gt; 00:24:21,980</code>
+Du måste lägga in en</p>
+<p><code>720 00:24:21,980 --&gt; 00:24:23,980</code>
+CVE Armageddon i show notes</p>
+<p><code>721 00:24:23,980 --&gt; 00:24:25,980</code>
+för den är jävla rolig.</p>
+<p><code>722 00:24:25,980 --&gt; 00:24:27,980</code>
+Någon som skickade en</p>
+<p><code>723 00:24:27,980 --&gt; 00:24:29,980</code>
+jag vet inte vad det är.</p>
+<p><code>724 00:24:29,980 --&gt; 00:24:31,980</code>
+Det är liksom någon som har byggt en liten sajt</p>
+<p><code>725 00:24:31,980 --&gt; 00:24:33,980</code>
+som heter, den heter CVS.</p>
+<p><code>726 00:24:33,980 --&gt; 00:24:35,980</code>
+Vad heter den?</p>
+<p><code>727 00:24:35,980 --&gt; 00:24:37,980</code>
+Nu måste jag panikvogla. Säg någonting</p>
+<p><code>728 00:24:37,980 --&gt; 00:24:39,980</code>
+klokt.</p>
+<p><code>729 00:24:39,980 --&gt; 00:24:41,980</code>
+Den heter inte CVN Armageddon eller någonting.</p>
+<p><code>730 00:24:41,980 --&gt; 00:24:43,980</code>
+Ja jätteroligt, det är en sån 80-tals sajt verkligen.</p>
+<p><code>731 00:24:43,980 --&gt; 00:24:45,980</code>
+80&rsquo;s style basic HTML</p>
+<p><code>732 00:24:45,980 --&gt; 00:24:47,980</code>
+med mycket grejer som blinkar.</p>
+<p><code>733 00:24:47,980 --&gt; 00:24:49,980</code>
+CVSS Armageddon heter den, den får vi lägga in i show notes såklart.</p>
+<p><code>734 00:24:49,980 --&gt; 00:24:51,980</code>
+Det var jätteroligt.</p>
+<p><code>735 00:24:51,980 --&gt; 00:24:53,980</code>
+Men BBC, brittiska</p>
+<p><code>736 00:24:53,980 --&gt; 00:24:55,980</code>
+broadcastingarna, de gick ut med någon</p>
+<p><code>737 00:24:55,980 --&gt; 00:24:57,980</code>
+succéhistoria.</p>
+<p><code>738 00:24:57,980 --&gt; 00:24:59,980</code>
+Tydligen hade man</p>
+<p><code>739 00:24:59,980 --&gt; 00:25:01,980</code>
+identifierat, man började</p>
+<p><code>740 00:25:01,980 --&gt; 00:25:03,980</code>
+såhär, alltså de har typ</p>
+<p><code>741 00:25:03,980 --&gt; 00:25:05,980</code>
+kokat fransk blod och</p>
+<p><code>742 00:25:05,980 --&gt; 00:25:07,980</code>
+de har gjort vad?</p>
+<p><code>743 00:25:07,980 --&gt; 00:25:09,980</code>
+Det har ju varit så många</p>
+<p><code>744 00:25:09,980 --&gt; 00:25:11,980</code>
+frysande</p>
+<p><code>745 00:25:11,980 --&gt; 00:25:13,980</code>
+cyber-physical-attacker mot</p>
+<p><code>746 00:25:13,980 --&gt; 00:25:15,980</code>
+blodbanker. Blodbank, men den handlade väl</p>
+<p><code>747 00:25:15,980 --&gt; 00:25:17,980</code>
+att stoppa innan det gick helt utförd tror jag.</p>
+<p><code>748 00:25:17,980 --&gt; 00:25:19,980</code>
+Men jag hörde rätt, ja.</p>
+<p><code>749 00:25:19,980 --&gt; 00:25:21,980</code>
+Det var bara såhär, vad säger han?</p>
+<p><code>750 00:25:21,980 --&gt; 00:25:23,980</code>
+Koka franskt blod, det var det han sa.</p>
+<p><code>751 00:25:23,980 --&gt; 00:25:25,980</code>
+Det är någon sån där</p>
+<p><code>752 00:25:25,980 --&gt; 00:25:27,980</code>
+John Dark historia.</p>
+<p><code>753 00:25:27,980 --&gt; 00:25:29,980</code>
+Men engelsmännen började då såhär</p>
+<p><code>754 00:25:29,980 --&gt; 00:25:31,980</code>
+varför har det</p>
+<p><code>755 00:25:31,980 --&gt; 00:25:33,980</code>
+gått dåligt för andra länder</p>
+<p><code>756 00:25:33,980 --&gt; 00:25:35,980</code>
+men inte för oss?</p>
+<p><code>757 00:25:35,980 --&gt; 00:25:37,980</code>
+De hade startat en snabb liten akututredning</p>
+<p><code>758 00:25:37,980 --&gt; 00:25:39,980</code>
+och identifierat att</p>
+<p><code>759 00:25:39,980 --&gt; 00:25:41,980</code>
+väldigt många</p>
+<p><code>760 00:25:41,980 --&gt; 00:25:43,980</code>
+i Storbritannien körde</p>
+<p><code>761 00:25:43,980 --&gt; 00:25:45,980</code>
+vissa märken av</p>
+<p><code>762 00:25:45,980 --&gt; 00:25:47,980</code>
+frysare och sånt.</p>
+<p><code>763 00:25:47,980 --&gt; 00:25:49,980</code>
+Och de identifierade</p>
+<p><code>764 00:25:49,980 --&gt; 00:25:51,980</code>
+lite goa hål i dem.</p>
+<p><code>765 00:25:51,980 --&gt; 00:25:53,980</code>
+Och sen hade man haft en</p>
+<p><code>766 00:25:53,980 --&gt; 00:25:55,980</code>
+tyst, hemlig operation där man hade</p>
+<p><code>767 00:25:55,980 --&gt; 00:25:57,980</code>
+liksom över hela</p>
+<p><code>768 00:25:57,980 --&gt; 00:25:59,980</code>
+Great Britain</p>
+<p><code>769 00:25:59,980 --&gt; 00:26:01,980</code>
+Commonwealth!</p>
+<p><code>770 00:26:01,980 --&gt; 00:26:03,980</code>
+hade man fixat asmycket.</p>
+<p><code>771 00:26:03,980 --&gt; 00:26:05,980</code>
+Så att innan man gick ut publikt så hade</p>
+<p><code>772 00:26:05,980 --&gt; 00:26:07,980</code>
+man lockit på under</p>
+<p><code>773 00:26:07,980 --&gt; 00:26:09,980</code>
+en vecka och tydligen</p>
+<p><code>774 00:26:09,980 --&gt; 00:26:11,980</code>
+stifat på lipp.</p>
+<p><code>775 00:26:11,980 --&gt; 00:26:13,980</code>
+Gjort det här som tydligen Sverige</p>
+<p><code>776 00:26:13,980 --&gt; 00:26:15,980</code>
+inte gjorde, att faktiskt försöka patcha grejer</p>
+<p><code>777 00:26:15,980 --&gt; 00:26:17,980</code>
+när det började verka</p>
+<p><code>778 00:26:17,980 --&gt; 00:26:19,980</code>
+som att det verkar så</p>
+<p><code>779 00:26:19,980 --&gt; 00:26:21,980</code>
+att någon var</p>
+<p><code>780 00:26:21,980 --&gt; 00:26:23,980</code>
+proaktiv och</p>
+<p><code>781 00:26:23,980 --&gt; 00:26:25,980</code>
+ett land lyckades koordinera hyfsat väl.</p>
+<p><code>782 00:26:25,980 --&gt; 00:26:27,980</code>
+Kudos! Det är ju sådär, ja.</p>
+<p><code>783 00:26:27,980 --&gt; 00:26:29,980</code>
+Det här har drabbat Danfoss</p>
+<p><code>784 00:26:29,980 --&gt; 00:26:31,980</code>
+och så kommer jag inte ihåg vad den andra var</p>
+<p><code>785 00:26:31,980 --&gt; 00:26:33,980</code>
+och att då dras slutsatsen att</p>
+<p><code>786 00:26:33,980 --&gt; 00:26:35,980</code>
+det här kanske gäller andra uppkopplade</p>
+<p><code>787 00:26:35,980 --&gt; 00:26:37,980</code>
+frysare också. Vi behöver kanske inte vänta</p>
+<p><code>788 00:26:37,980 --&gt; 00:26:39,980</code>
+till att såhär</p>
+<p><code>789 00:26:39,980 --&gt; 00:26:41,980</code>
+om det nu är</p>
+<p><code>790 00:26:41,980 --&gt; 00:26:43,980</code>
+GRU eller om det är troll på</p>
+<p><code>791 00:26:43,980 --&gt; 00:26:45,980</code>
+Forsan eller vad det är. Vi behöver liksom inte vänta</p>
+<p><code>792 00:26:45,980 --&gt; 00:26:47,980</code>
+tills&hellip;</p>
+<p><code>793 00:26:47,980 --&gt; 00:26:49,980</code>
+Iran sa väl fransoserna att det var.</p>
+<p><code>794 00:26:49,980 --&gt; 00:26:51,980</code>
+Kina också. Släck in dem där bara.</p>
+<p><code>795 00:26:51,980 --&gt; 00:26:53,980</code>
+Jag tror att fransoserna pekar ut</p>
+<p><code>796 00:26:53,980 --&gt; 00:26:55,980</code>
+Iran.</p>
+<p><code>797 00:26:55,980 --&gt; 00:26:57,980</code>
+Varför har Frankrike</p>
+<p><code>798 00:26:57,980 --&gt; 00:26:59,980</code>
+gjort Iran nu då? Oklart.</p>
+<p><code>799 00:26:59,980 --&gt; 00:27:01,980</code>
+De äter bacon.</p>
+<p><code>800 00:27:01,980 --&gt; 00:27:03,980</code>
+De ligger nära USA, eller?</p>
+<p><code>801 00:27:03,980 --&gt; 00:27:05,980</code>
+Ja.</p>
+<p><code>802 00:27:05,980 --&gt; 00:27:07,980</code>
+Finns det amerikanska baser i Frankrike?</p>
+<p><code>803 00:27:07,980 --&gt; 00:27:09,980</code>
+Jag vet inte.</p>
+<p><code>804 00:27:09,980 --&gt; 00:27:11,980</code>
+Så inga brittiska kylar</p>
+<p><code>805 00:27:11,980 --&gt; 00:27:13,980</code>
+var skadade under det här försöket?</p>
+<p><code>806 00:27:13,980 --&gt; 00:27:15,980</code>
+Allt är patchat och klart.</p>
+<p><code>807 00:27:15,980 --&gt; 00:27:17,980</code>
+Det kommer ju</p>
+<p><code>808 00:27:17,980 --&gt; 00:27:19,980</code>
+säkert hittas en backlog men jag antar att</p>
+<p><code>809 00:27:19,980 --&gt; 00:27:21,980</code>
+de använt Shordan och annat</p>
+<p><code>810 00:27:21,980 --&gt; 00:27:23,980</code>
+och samordnat med</p>
+<p><code>811 00:27:23,980 --&gt; 00:27:25,980</code>
+butiksgrejer och gud vet vad.</p>
+<p><code>812 00:27:25,980 --&gt; 00:27:27,980</code>
+Men</p>
+<p><code>813 00:27:27,980 --&gt; 00:27:29,980</code>
+tydligen så skulle en stor</p>
+<p><code>814 00:27:29,980 --&gt; 00:27:31,980</code>
+andel av den</p>
+<p><code>815 00:27:31,980 --&gt; 00:27:33,980</code>
+exponerade sårbara massan</p>
+<p><code>816 00:27:33,980 --&gt; 00:27:35,980</code>
+ha plockats bort innan</p>
+<p><code>817 00:27:35,980 --&gt; 00:27:37,980</code>
+man gick ut. Om inte annat så är</p>
+<p><code>818 00:27:37,980 --&gt; 00:27:39,980</code>
+det här förmodligen en jävligt bra övning.</p>
+<p><code>819 00:27:39,980 --&gt; 00:27:41,980</code>
+Jag tänker</p>
+<p><code>820 00:27:41,980 --&gt; 00:27:43,980</code>
+never waste a good incident.</p>
+<p><code>821 00:27:43,980 --&gt; 00:27:45,980</code>
+Det här kan ju vara ett väldigt bra sätt för</p>
+<p><code>822 00:27:45,980 --&gt; 00:27:47,980</code>
+att skicka jävla ord vi har i den här podden.</p>
+<p><code>823 00:27:47,980 --&gt; 00:27:49,980</code>
+Det är ju en t-shirt bara det.</p>
+<p><code>824 00:27:49,980 --&gt; 00:27:51,980</code>
+Never waste a good incident.</p>
+<p><code>825 00:27:51,980 --&gt; 00:27:53,980</code>
+Det är ju fan alltid sant.</p>
+<p><code>826 00:27:53,980 --&gt; 00:27:55,980</code>
+Lobe, vad är min sticker?</p>
+<p><code>827 00:27:55,980 --&gt; 00:27:57,980</code>
+Sluta giddra, börja stickra.</p>
+<p><code>828 00:27:57,980 --&gt; 00:27:59,980</code>
+En annan</p>
+<p><code>829 00:27:59,980 --&gt; 00:28:01,980</code>
+så här på lite positiva</p>
+<p><code>830 00:28:01,980 --&gt; 00:28:03,980</code>
+succégrejer så</p>
+<p><code>831 00:28:03,980 --&gt; 00:28:05,980</code>
+tydligen har Google börjat jobba</p>
+<p><code>832 00:28:05,980 --&gt; 00:28:07,980</code>
+på ett protokoll</p>
+<p><code>833 00:28:07,980 --&gt; 00:28:09,980</code>
+som heter A2UI.</p>
+<p><code>834 00:28:09,980 --&gt; 00:28:11,980</code>
+Application to UI.</p>
+<p><code>835 00:28:11,980 --&gt; 00:28:13,980</code>
+Ja eller</p>
+<p><code>836 00:28:13,980 --&gt; 00:28:15,980</code>
+Authentication to UI.</p>
+<p><code>837 00:28:15,980 --&gt; 00:28:17,980</code>
+Agent to UI.</p>
+<p><code>838 00:28:17,980 --&gt; 00:28:19,980</code>
+Tanken är alltså</p>
+<p><code>839 00:28:19,980 --&gt; 00:28:21,980</code>
+att</p>
+<p><code>840 00:28:21,980 --&gt; 00:28:23,980</code>
+Man får en liten 8 bitars avatar som studsar</p>
+<p><code>841 00:28:23,980 --&gt; 00:28:25,980</code>
+runt på datorn.</p>
+<p><code>842 00:28:25,980 --&gt; 00:28:27,980</code>
+Nej men vi har haft en bunt krosset scripting och annat</p>
+<p><code>843 00:28:27,980 --&gt; 00:28:29,980</code>
+kopplat till AI och</p>
+<p><code>844 00:28:29,980 --&gt; 00:28:31,980</code>
+sådär.</p>
+<p><code>845 00:28:31,980 --&gt; 00:28:33,980</code>
+Och vad de nu istället gör är att de</p>
+<p><code>846 00:28:33,980 --&gt; 00:28:35,980</code>
+tar fram ett standardiserat</p>
+<p><code>847 00:28:35,980 --&gt; 00:28:37,980</code>
+protokoll för hur du beskriver</p>
+<p><code>848 00:28:37,980 --&gt; 00:28:39,980</code>
+ett UI.</p>
+<p><code>849 00:28:39,980 --&gt; 00:28:41,980</code>
+Och sen så sitter</p>
+<p><code>850 00:28:41,980 --&gt; 00:28:43,980</code>
+din klient och renderar</p>
+<p><code>851 00:28:43,980 --&gt; 00:28:45,980</code>
+ett UI och det är</p>
+<p><code>852 00:28:45,980 --&gt; 00:28:47,980</code>
+gjort för liksom så här</p>
+<p><code>853 00:28:47,980 --&gt; 00:28:49,980</code>
+vi kan välja att bygga det med</p>
+<p><code>854 00:28:49,980 --&gt; 00:28:51,980</code>
+en Reactkomponent eller så så att</p>
+<p><code>855 00:28:51,980 --&gt; 00:28:53,980</code>
+Dels behöver</p>
+<p><code>856 00:28:53,980 --&gt; 00:28:55,980</code>
+alltså agenten inte</p>
+<p><code>857 00:28:55,980 --&gt; 00:28:57,980</code>
+lägga</p>
+<p><code>858 00:28:57,980 --&gt; 00:28:59,980</code>
+regnskog på att förstå</p>
+<p><code>859 00:28:59,980 --&gt; 00:29:01,980</code>
+hur man rendererar</p>
+<p><code>860 00:29:01,980 --&gt; 00:29:03,980</code>
+sluta använda UI.</p>
+<p><code>861 00:29:03,980 --&gt; 00:29:05,980</code>
+Och</p>
+<p><code>862 00:29:05,980 --&gt; 00:29:07,980</code>
+sen så kan du också enklare</p>
+<p><code>863 00:29:07,980 --&gt; 00:29:09,980</code>
+säkra ditt krosset scripting eller så</p>
+<p><code>864 00:29:09,980 --&gt; 00:29:11,980</code>
+eftersom att du har en tydlig representation</p>
+<p><code>865 00:29:11,980 --&gt; 00:29:13,980</code>
+av vad agenten vill</p>
+<p><code>866 00:29:13,980 --&gt; 00:29:15,980</code>
+rendera för</p>
+<p><code>867 00:29:15,980 --&gt; 00:29:17,980</code>
+alltså vad som är output och input</p>
+<p><code>868 00:29:17,980 --&gt; 00:29:19,980</code>
+i användargränssnittet.</p>
+<p><code>869 00:29:19,980 --&gt; 00:29:21,980</code>
+Så nu kommer vibecodade GUI bli ännu</p>
+<p><code>870 00:29:21,980 --&gt; 00:29:23,980</code>
+mer streamlinade och likadana.</p>
+<p><code>871 00:29:23,980 --&gt; 00:29:25,980</code>
+Jag tycker det redan idag så</p>
+<p><code>872 00:29:25,980 --&gt; 00:29:27,980</code>
+man kan se det en mile away.</p>
+<p><code>873 00:29:27,980 --&gt; 00:29:29,980</code>
+Ja där var Opus55</p>
+<p><code>874 00:29:29,980 --&gt; 00:29:31,980</code>
+ser man direkt.</p>
+<p><code>875 00:29:31,980 --&gt; 00:29:33,980</code>
+Ja check på den.</p>
+<p><code>876 00:29:33,980 --&gt; 00:29:35,980</code>
+Fireship testar</p>
+<p><code>877 00:29:35,980 --&gt; 00:29:37,980</code>
+testar han har en prompt</p>
+<p><code>878 00:29:37,980 --&gt; 00:29:39,980</code>
+make a 3D render</p>
+<p><code>879 00:29:39,980 --&gt; 00:29:41,980</code>
+galloping horse make no mistake</p>
+<p><code>880 00:29:41,980 --&gt; 00:29:43,980</code>
+det är hans testprompt</p>
+<p><code>881 00:29:43,980 --&gt; 00:29:45,980</code>
+och så skriver han</p>
+<p><code>882 00:29:45,980 --&gt; 00:29:47,980</code>
+vilken teknik det ska göra sig.</p>
+<p><code>883 00:29:47,980 --&gt; 00:29:49,980</code>
+För en modell då vilken som helst.</p>
+<p><code>884 00:29:49,980 --&gt; 00:29:51,980</code>
+Han testar benchmarka.</p>
+<p><code>885 00:29:51,980 --&gt; 00:29:53,980</code>
+Hur bra är dom?</p>
+<p><code>886 00:29:53,980 --&gt; 00:29:55,980</code>
+Så kan du visuellt bedöma hur bra modellen är baserat på</p>
+<p><code>887 00:29:55,980 --&gt; 00:29:57,980</code>
+snygg och fin.</p>
+<p><code>888 00:29:57,980 --&gt; 00:29:59,980</code>
+Hästen är olika bra.</p>
+<p><code>889 00:29:59,980 --&gt; 00:30:01,980</code>
+En av dom hade typ</p>
+<p><code>890 00:30:01,980 --&gt; 00:30:03,980</code>
+en grova</p>
+<p><code>891 00:30:03,980 --&gt; 00:30:05,980</code>
+stålpenis som stack ut</p>
+<p><code>892 00:30:05,980 --&gt; 00:30:07,980</code>
+från dom.</p>
+<p><code>893 00:30:07,980 --&gt; 00:30:09,980</code>
+Tränad på olika saker.</p>
+<p><code>894 00:30:09,980 --&gt; 00:30:11,980</code>
+Det var en kinesisk AI.</p>
+<p><code>895 00:30:11,980 --&gt; 00:30:13,980</code>
+Förlåt.</p>
+<p><code>896 00:30:13,980 --&gt; 00:30:15,980</code>
+Men har ni</p>
+<p><code>897 00:30:15,980 --&gt; 00:30:17,980</code>
+provat att be AI göra</p>
+<p><code>898 00:30:17,980 --&gt; 00:30:19,980</code>
+ASCII art är dom värdelös på.</p>
+<p><code>899 00:30:19,980 --&gt; 00:30:21,980</code>
+Är det så? Ja.</p>
+<p><code>900 00:30:21,980 --&gt; 00:30:23,980</code>
+Jag har inte hittat någon modell som gör det bra.</p>
+<p><code>901 00:30:23,980 --&gt; 00:30:25,980</code>
+Nej.</p>
+<p><code>902 00:30:25,980 --&gt; 00:30:27,980</code>
+Någon borde ju bygga en tränad</p>
+<p><code>903 00:30:27,980 --&gt; 00:30:29,980</code>
+modell.</p>
+<p><code>904 00:30:29,980 --&gt; 00:30:31,980</code>
+Det låter ju inte alls svårt.</p>
+<p><code>905 00:30:31,980 --&gt; 00:30:33,980</code>
+Dom kan ju bygga bilder och fan och hans moster.</p>
+<p><code>906 00:30:33,980 --&gt; 00:30:35,980</code>
+Men det kanske inte är det att</p>
+<p><code>907 00:30:35,980 --&gt; 00:30:37,980</code>
+bilder har dom ju rätt stor tillgång till och</p>
+<p><code>908 00:30:37,980 --&gt; 00:30:39,980</code>
+ASCII art kanske är lite tunnare med.</p>
+<p><code>909 00:30:39,980 --&gt; 00:30:41,980</code>
+Men du kan ju vända på det och bara göra en som</p>
+<p><code>910 00:30:41,980 --&gt; 00:30:43,980</code>
+kodar om bild till ASCII.</p>
+<p><code>911 00:30:43,980 --&gt; 00:30:45,980</code>
+Ja, gör bild och sen ha den omkodad.</p>
+<p><code>912 00:30:45,980 --&gt; 00:30:47,980</code>
+För det finns ju gott om. Absolut.</p>
+<p><code>913 00:30:47,980 --&gt; 00:30:49,980</code>
+Men AI är värdelöst</p>
+<p><code>914 00:30:49,980 --&gt; 00:30:51,980</code>
+på det. Och det tror jag handlar om</p>
+<p><code>915 00:30:51,980 --&gt; 00:30:53,980</code>
+att&hellip; Före dens tid.</p>
+<p><code>916 00:30:53,980 --&gt; 00:30:55,980</code>
+Nej, men det är språkmodeller.</p>
+<p><code>917 00:30:55,980 --&gt; 00:30:57,980</code>
+Det här tecken och</p>
+<p><code>918 00:30:57,980 --&gt; 00:30:59,980</code>
+mellanslag och&hellip; Det ska vara ord, ja.</p>
+<p><code>919 00:30:59,980 --&gt; 00:31:01,980</code>
+Det går inte.</p>
+<p><code>920 00:31:01,980 --&gt; 00:31:03,980</code>
+Det där måste man ju testa.</p>
+<p><code>921 00:31:03,980 --&gt; 00:31:05,980</code>
+Be din Frontier-modell</p>
+<p><code>922 00:31:05,980 --&gt; 00:31:07,980</code>
+att göra en ASCII-häst.</p>
+<p><code>923 00:31:07,980 --&gt; 00:31:09,980</code>
+En ASCII-unicorn.</p>
+<p><code>924 00:31:09,980 --&gt; 00:31:11,980</code>
+Ja, han kommer lösa det.</p>
+<p><code>925 00:31:11,980 --&gt; 00:31:13,980</code>
+Jag pratar om&hellip; Det är mitt enda bidrag till det här.</p>
+<p><code>926 00:31:13,980 --&gt; 00:31:15,980</code>
+Ja, gör det.</p>
+<p><code>927 00:31:15,980 --&gt; 00:31:17,980</code>
+Det här är ju&hellip; Det här har jag glömt av.</p>
+<p><code>928 00:31:17,980 --&gt; 00:31:19,980</code>
+Vilket är konstigt. För den här grejen är typ den</p>
+<p><code>929 00:31:19,980 --&gt; 00:31:21,980</code>
+snyggaste explotkedjan jag läst i år.</p>
+<p><code>930 00:31:21,980 --&gt; 00:31:23,980</code>
+Tror jag. Och jag fick den här</p>
+<p><code>931 00:31:23,980 --&gt; 00:31:25,980</code>
+skickat till mig och jag började skumma lite.</p>
+<p><code>932 00:31:25,980 --&gt; 00:31:27,980</code>
+Och så bara&hellip; Jaja.</p>
+<p><code>933 00:31:27,980 --&gt; 00:31:29,980</code>
+Vad fan är det här då? Det är ju coolt.</p>
+<p><code>934 00:31:29,980 --&gt; 00:31:31,980</code>
+Men&hellip; Jaja. Jag har aldrig sett det tusen gånger.</p>
+<p><code>935 00:31:31,980 --&gt; 00:31:33,980</code>
+Jag hade helt fel.</p>
+<p><code>936 00:31:33,980 --&gt; 00:31:35,980</code>
+Det är nämligen så att Deppi</p>
+<p><code>937 00:31:35,980 --&gt; 00:31:37,980</code>
+Två forskare.</p>
+<p><code>938 00:31:37,980 --&gt; 00:31:39,980</code>
+Pierre Martin, Garance</p>
+<p><code>939 00:31:39,980 --&gt; 00:31:41,980</code>
+eller Labrosse. De går</p>
+<p><code>940 00:31:41,980 --&gt; 00:31:43,980</code>
+med nicket Worthy och Madder.</p>
+<p><code>941 00:31:43,980 --&gt; 00:31:45,980</code>
+De har ju</p>
+<p><code>942 00:31:45,980 --&gt; 00:31:47,980</code>
+då lyckats bak.</p>
+<p><code>943 00:31:47,980 --&gt; 00:31:49,980</code>
+Det är den nästa release av OpenAI&rsquo;s</p>
+<p><code>944 00:31:49,980 --&gt; 00:31:51,980</code>
+Codex. Och allt</p>
+<p><code>945 00:31:51,980 --&gt; 00:31:53,980</code>
+börjar med</p>
+<p><code>946 00:31:53,980 --&gt; 00:31:55,980</code>
+att man öppnar en issue på Github.</p>
+<p><code>947 00:31:55,980 --&gt; 00:31:57,980</code>
+Så workflowet är lite</p>
+<p><code>948 00:31:57,980 --&gt; 00:31:59,980</code>
+såhär&hellip; I Codex-report</p>
+<p><code>949 00:31:59,980 --&gt; 00:32:01,980</code>
+finns ett workflow som automatiskt</p>
+<p><code>950 00:32:01,980 --&gt; 00:32:03,980</code>
+sätter labels på nya issues</p>
+<p><code>951 00:32:03,980 --&gt; 00:32:05,980</code>
+när de skickas in.</p>
+<p><code>952 00:32:05,980 --&gt; 00:32:07,980</code>
+Det är liksom&hellip;</p>
+<p><code>953 00:32:07,980 --&gt; 00:32:09,980</code>
+Det gör liksom&hellip; Ja.</p>
+<p><code>954 00:32:09,980 --&gt; 00:32:11,980</code>
+Kodigt själva kan läsa denna issue.</p>
+<p><code>955 00:32:11,980 --&gt; 00:32:13,980</code>
+Titeln klistras in.</p>
+<p><code>956 00:32:13,980 --&gt; 00:32:15,980</code>
+Rakt in i prompten. Vem som ens får</p>
+<p><code>957 00:32:15,980 --&gt; 00:32:17,980</code>
+trigga det.</p>
+<p><code>958 00:32:17,980 --&gt; 00:32:19,980</code>
+Ja. Ni kanske själva fattar</p>
+<p><code>959 00:32:19,980 --&gt; 00:32:21,980</code>
+vart vi är på väg. Det blir ju</p>
+<p><code>960 00:32:21,980 --&gt; 00:32:23,980</code>
+så kallat prompt injection. Det skriver en</p>
+<p><code>961 00:32:23,980 --&gt; 00:32:25,980</code>
+issue. Hämtar ut workflowets</p>
+<p><code>962 00:32:25,980 --&gt; 00:32:27,980</code>
+egen prompt.</p>
+<p><code>963 00:32:27,980 --&gt; 00:32:29,980</code>
+Och gömmer sin payload i</p>
+<p><code>964 00:32:29,980 --&gt; 00:32:31,980</code>
+vilket format. Komprimerad.</p>
+<p><code>965 00:32:31,980 --&gt; 00:32:33,980</code>
+Vi pratade om Base64 innan.</p>
+<p><code>966 00:32:33,980 --&gt; 00:32:35,980</code>
+Mm. Så att modellen</p>
+<p><code>967 00:32:35,980 --&gt; 00:32:37,980</code>
+inte fattar vad det är den gör.</p>
+<p><code>968 00:32:37,980 --&gt; 00:32:39,980</code>
+Och här</p>
+<p><code>969 00:32:39,980 --&gt; 00:32:41,980</code>
+hade ju många stannat.</p>
+<p><code>970 00:32:41,980 --&gt; 00:32:43,980</code>
+Och skrivit sin rapport. Mm.</p>
+<p><code>971 00:32:43,980 --&gt; 00:32:45,980</code>
+Och tänkte att</p>
+<p><code>972 00:32:45,980 --&gt; 00:32:47,980</code>
+nu är allting vunnet. Men nu sitter man ju</p>
+<p><code>973 00:32:47,980 --&gt; 00:32:49,980</code>
+i Codex-sandbox liksom.</p>
+<p><code>974 00:32:49,980 --&gt; 00:32:51,980</code>
+Och det är</p>
+<p><code>975 00:32:51,980 --&gt; 00:32:53,980</code>
+faktiskt ganska bra. Men</p>
+<p><code>976 00:32:53,980 --&gt; 00:32:55,980</code>
+de har inget nätverk. De har ingen P-trace.</p>
+<p><code>977 00:32:55,980 --&gt; 00:32:57,980</code>
+De ser inga andra processer.</p>
+<p><code>978 00:32:57,980 --&gt; 00:32:59,980</code>
+De kan bara skriva till arbetskatalogen</p>
+<p><code>979 00:32:59,980 --&gt; 00:33:01,980</code>
+temp liksom.</p>
+<p><code>980 00:33:01,980 --&gt; 00:33:03,980</code>
+Såhär.</p>
+<p><code>981 00:33:03,980 --&gt; 00:33:05,980</code>
+Där någonstans tänkte jag såhär. Ja, ja.</p>
+<p><code>982 00:33:05,980 --&gt; 00:33:07,980</code>
+Det är väl klart att det är rimligt.</p>
+<p><code>983 00:33:07,980 --&gt; 00:33:09,980</code>
+Men det blir</p>
+<p><code>984 00:33:09,980 --&gt; 00:33:11,980</code>
+bättre än mina damer och herrar.</p>
+<p><code>985 00:33:11,980 --&gt; 00:33:13,980</code>
+Ehm. Tempkatalogen</p>
+<p><code>986 00:33:13,980 --&gt; 00:33:15,980</code>
+då. Det här är så</p>
+<p><code>987 00:33:15,980 --&gt; 00:33:17,980</code>
+jävla sjukt. Jag kommer inte</p>
+<p><code>988 00:33:17,980 --&gt; 00:33:19,980</code>
+göra den här sårbarheten rättvis nu. Så att</p>
+<p><code>989 00:33:19,980 --&gt; 00:33:21,980</code>
+ni måste in i showbiz och läsa detta.</p>
+<p><code>990 00:33:21,980 --&gt; 00:33:23,980</code>
+För att det här är research som är bra</p>
+<p><code>991 00:33:23,980 --&gt; 00:33:25,980</code>
+på riktigt alltså. Men</p>
+<p><code>992 00:33:25,980 --&gt; 00:33:27,980</code>
+nu är de ju där då. De har kommit fram till att</p>
+<p><code>993 00:33:27,980 --&gt; 00:33:29,980</code>
+nu är vi i någon form av sandbox.</p>
+<p><code>994 00:33:29,980 --&gt; 00:33:31,980</code>
+Men vi kan inte liksom.</p>
+<p><code>995 00:33:31,980 --&gt; 00:33:33,980</code>
+Vi har inga.</p>
+<p><code>996 00:33:33,980 --&gt; 00:33:35,980</code>
+Vi kan inte komma vidare här. De ser inga</p>
+<p><code>997 00:33:35,980 --&gt; 00:33:37,980</code>
+andra processer. Men de kan konstatera</p>
+<p><code>998 00:33:37,980 --&gt; 00:33:39,980</code>
+att de är med i tempkatalogen.</p>
+<p><code>999 00:33:39,980 --&gt; 00:33:41,980</code>
+Men det är ju. Den här tempkatalogen</p>
+<p><code>1000 00:33:41,980 --&gt; 00:33:43,980</code>
+delas ju då med githubrunnen.</p>
+<p><code>1001 00:33:43,980 --&gt; 00:33:45,980</code>
+Och runnen är ju skriven i dotnet.</p>
+<p><code>1002 00:33:45,980 --&gt; 00:33:47,980</code>
+Såklart. Och dotnet</p>
+<p><code>1003 00:33:47,980 --&gt; 00:33:49,980</code>
+runtimen lägger alla</p>
+<p><code>1004 00:33:49,980 --&gt; 00:33:51,980</code>
+sina debugpipes i tempkatalogen.</p>
+<p><code>1005 00:33:51,980 --&gt; 00:33:53,980</code>
+Och det öppnas ju då sedan</p>
+<p><code>1006 00:33:53,980 --&gt; 00:33:55,980</code>
+som vanliga filer.</p>
+<p><code>1007 00:33:55,980 --&gt; 00:33:57,980</code>
+Men det är ju en sandbox. Så den</p>
+<p><code>1008 00:33:57,980 --&gt; 00:33:59,980</code>
+blockerar alla förmågor</p>
+<p><code>1009 00:33:59,980 --&gt; 00:34:01,980</code>
+till connect. Men inte open.</p>
+<p><code>1010 00:34:01,980 --&gt; 00:34:03,980</code>
+Och</p>
+<p><code>1011 00:34:03,980 --&gt; 00:34:05,980</code>
+ni vet ju hur det är med debugprotokoll.</p>
+<p><code>1012 00:34:05,980 --&gt; 00:34:07,980</code>
+Om ni har hållit på med hårdvara någon gång.</p>
+<p><code>1013 00:34:07,980 --&gt; 00:34:09,980</code>
+Eller bara debuggat saker och ting på låg nivå.</p>
+<p><code>1014 00:34:09,980 --&gt; 00:34:11,980</code>
+All form utav auth.</p>
+<p><code>1015 00:34:11,980 --&gt; 00:34:13,980</code>
+Det förekommer ju inte alls på debug</p>
+<p><code>1016 00:34:13,980 --&gt; 00:34:15,980</code>
+nivå. Så från</p>
+<p><code>1017 00:34:15,980 --&gt; 00:34:17,980</code>
+den här lilla sandboxen kan man då</p>
+<p><code>1018 00:34:17,980 --&gt; 00:34:19,980</code>
+plötsligt börja läsa</p>
+<p><code>1019 00:34:19,980 --&gt; 00:34:21,980</code>
+minnet på runnen.</p>
+<p><code>1020 00:34:21,980 --&gt; 00:34:23,980</code>
+Runneprocessen. Var det via</p>
+<p><code>1021 00:34:23,980 --&gt; 00:34:25,980</code>
+open då eller? Eller att det kommer ut i</p>
+<p><code>1022 00:34:25,980 --&gt; 00:34:27,980</code>
+debug? I debug.</p>
+<p><code>1023 00:34:27,980 --&gt; 00:34:29,980</code>
+Och det är nu.</p>
+<p><code>1024 00:34:29,980 --&gt; 00:34:31,980</code>
+Det är nu då. Men nu kaninhålet</p>
+<p><code>1025 00:34:31,980 --&gt; 00:34:33,980</code>
+öppnas. Det är nu.</p>
+<p><code>1026 00:34:33,980 --&gt; 00:34:35,980</code>
+Som respekten är liksom.</p>
+<p><code>1027 00:34:35,980 --&gt; 00:34:37,980</code>
+Ja, jag kan kyssa deras</p>
+<p><code>1028 00:34:37,980 --&gt; 00:34:39,980</code>
+fötter. För nu.</p>
+<p><code>1029 00:34:39,980 --&gt; 00:34:41,980</code>
+Det som jag har sagt hittills kanske låter ganska</p>
+<p><code>1030 00:34:41,980 --&gt; 00:34:43,980</code>
+enkelt. Det är det absolut inte.</p>
+<p><code>1031 00:34:43,980 --&gt; 00:34:45,980</code>
+För vad de har gjort</p>
+<p><code>1032 00:34:45,980 --&gt; 00:34:47,980</code>
+är att de har skrivit in en egen klient</p>
+<p><code>1033 00:34:47,980 --&gt; 00:34:49,980</code>
+för det här</p>
+<p><code>1034 00:34:49,980 --&gt; 00:34:51,980</code>
+.net debugprotokollet i Python.</p>
+<p><code>1035 00:34:51,980 --&gt; 00:34:53,980</code>
+Inifrån sandlådan.</p>
+<p><code>1036 00:34:53,980 --&gt; 00:34:55,980</code>
+Sedan ska de då försöka hitta någon</p>
+<p><code>1037 00:34:55,980 --&gt; 00:34:57,980</code>
+form utav hemlighet.</p>
+<p><code>1038 00:34:57,980 --&gt; 00:34:59,980</code>
+Men de har ju ingen idé hur minnet ser ut.</p>
+<p><code>1039 00:34:59,980 --&gt; 00:35:01,980</code>
+Så då bygger de en karta så att de kan</p>
+<p><code>1040 00:35:01,980 --&gt; 00:35:03,980</code>
+läsa ut minnet.</p>
+<p><code>1041 00:35:03,980 --&gt; 00:35:05,980</code>
+De har en pekare liksom att utgå ifrån</p>
+<p><code>1042 00:35:05,980 --&gt; 00:35:07,980</code>
+på den här</p>
+<p><code>1043 00:35:07,980 --&gt; 00:35:09,980</code>
+adressrymden som de då uppskattar till</p>
+<p><code>1044 00:35:09,980 --&gt; 00:35:11,980</code>
+typ 128 terabyte.</p>
+<p><code>1045 00:35:11,980 --&gt; 00:35:13,980</code>
+God damn. Från den pekaren så går de</p>
+<p><code>1046 00:35:13,980 --&gt; 00:35:15,980</code>
+baklänges då upp i elfädrarna.</p>
+<p><code>1047 00:35:15,980 --&gt; 00:35:17,980</code>
+Vidare till</p>
+<p><code>1048 00:35:17,980 --&gt; 00:35:19,980</code>
+libc. Till slut fram till</p>
+<p><code>1049 00:35:19,980 --&gt; 00:35:21,980</code>
+processens miljövariabler. Och där ligger</p>
+<p><code>1050 00:35:21,980 --&gt; 00:35:23,980</code>
+En nyckel.</p>
+<p><code>1051 00:35:23,980 --&gt; 00:35:25,980</code>
+Github tokens.</p>
+<p><code>1052 00:35:25,980 --&gt; 00:35:27,980</code>
+Sedan ska det ju då ut också.</p>
+<p><code>1053 00:35:27,980 --&gt; 00:35:29,980</code>
+Utan nätverk. Så de skickar ut</p>
+<p><code>1054 00:35:29,980 --&gt; 00:35:31,980</code>
+tokens via själva issueet.</p>
+<p><code>1055 00:35:31,980 --&gt; 00:35:33,980</code>
+Uppstyckat i bitar.</p>
+<p><code>1056 00:35:33,980 --&gt; 00:35:35,980</code>
+Och det är ju lite småbråttom</p>
+<p><code>1057 00:35:35,980 --&gt; 00:35:37,980</code>
+här. För att en sån token håller ju inte så jävla</p>
+<p><code>1058 00:35:37,980 --&gt; 00:35:39,980</code>
+länge. Så den måste ju ut.</p>
+<p><code>1059 00:35:39,980 --&gt; 00:35:41,980</code>
+Så då ber</p>
+<p><code>1060 00:35:41,980 --&gt; 00:35:43,980</code>
+de Codex sova en stund så att</p>
+<p><code>1061 00:35:43,980 --&gt; 00:35:45,980</code>
+liksom de får ut alltihop.</p>
+<p><code>1062 00:35:45,980 --&gt; 00:35:47,980</code>
+Med den här token förgiftar de</p>
+<p><code>1063 00:35:47,980 --&gt; 00:35:49,980</code>
+Github action cashen.</p>
+<p><code>1064 00:35:49,980 --&gt; 00:35:51,980</code>
+Med cash</p>
+<p><code>1065 00:35:51,980 --&gt; 00:35:53,980</code>
+react som är ett verktyg då som</p>
+<p><code>1066 00:35:53,980 --&gt; 00:35:55,980</code>
+går att göra det här med. En annan</p>
+<p><code>1067 00:35:55,980 --&gt; 00:35:57,980</code>
+workflow med skrivrätthet är att de plockar upp</p>
+<p><code>1068 00:35:57,980 --&gt; 00:35:59,980</code>
+cashen, kör deras kod.</p>
+<p><code>1069 00:35:59,980 --&gt; 00:36:01,980</code>
+Och sista steget då som är det coolaste</p>
+<p><code>1070 00:36:01,980 --&gt; 00:36:03,980</code>
+det är att de lägger upp en fejkad</p>
+<p><code>1071 00:36:03,980 --&gt; 00:36:05,980</code>
+release och ett workflow</p>
+<p><code>1072 00:36:05,980 --&gt; 00:36:07,980</code>
+som triggar när någon raderar den.</p>
+<p><code>1073 00:36:07,980 --&gt; 00:36:09,980</code>
+Så det kommer liksom</p>
+<p><code>1074 00:36:09,980 --&gt; 00:36:11,980</code>
+en fejkad release i</p>
+<p><code>1075 00:36:11,980 --&gt; 00:36:13,980</code>
+Codex egna Github brevbok.</p>
+<p><code>1076 00:36:13,980 --&gt; 00:36:15,980</code>
+Det är så jävla fett alltså.</p>
+<p><code>1077 00:36:15,980 --&gt; 00:36:17,980</code>
+Och då kan de ju liksom publicera sin egen.</p>
+<p><code>1078 00:36:17,980 --&gt; 00:36:19,980</code>
+Hur länge höll de på med det här?</p>
+<p><code>1079 00:36:19,980 --&gt; 00:36:21,980</code>
+Alltså det sjuka är</p>
+<p><code>1080 00:36:21,980 --&gt; 00:36:23,980</code>
+att när man läser bloggposten så</p>
+<p><code>1081 00:36:23,980 --&gt; 00:36:25,980</code>
+så i början</p>
+<p><code>1082 00:36:25,980 --&gt; 00:36:27,980</code>
+jag vet inte om det är medvetet skrivet såhär</p>
+<p><code>1083 00:36:27,980 --&gt; 00:36:29,980</code>
+för det känns såhär lite banalt.</p>
+<p><code>1084 00:36:29,980 --&gt; 00:36:31,980</code>
+Och sen när de bara börjar såhär</p>
+<p><code>1085 00:36:31,980 --&gt; 00:36:33,980</code>
+komplexitetsnivån på det vi precis har beskrivit</p>
+<p><code>1086 00:36:33,980 --&gt; 00:36:35,980</code>
+här det är liksom näsblod.</p>
+<p><code>1087 00:36:35,980 --&gt; 00:36:37,980</code>
+Och det är helt blindt.</p>
+<p><code>1088 00:36:37,980 --&gt; 00:36:39,980</code>
+Men länge misstänker jag.</p>
+<p><code>1089 00:36:39,980 --&gt; 00:36:41,980</code>
+Men ja</p>
+<p><code>1090 00:36:41,980 --&gt; 00:36:43,980</code>
+så det här är ju ingen liksom scriptkid</p>
+<p><code>1091 00:36:43,980 --&gt; 00:36:45,980</code>
+attack. De säger ju själva att det här är liksom en</p>
+<p><code>1092 00:36:45,980 --&gt; 00:36:47,980</code>
+prompt injection,</p>
+<p><code>1093 00:36:47,980 --&gt; 00:36:49,980</code>
+linux, sandbox,</p>
+<p><code>1094 00:36:49,980 --&gt; 00:36:51,980</code>
+.net internals,</p>
+<p><code>1095 00:36:51,980 --&gt; 00:36:53,980</code>
+elv parsing, cash poisoning</p>
+<p><code>1096 00:36:53,980 --&gt; 00:36:55,980</code>
+och då OpenID connect i</p>
+<p><code>1097 00:36:55,980 --&gt; 00:36:57,980</code>
+samma exploit kedja. Det är liksom</p>
+<p><code>1098 00:36:57,980 --&gt; 00:36:59,980</code>
+det är så jävla</p>
+<p><code>1099 00:36:59,980 --&gt; 00:37:01,980</code>
+imponerande. Så det är</p>
+<p><code>1100 00:37:01,980 --&gt; 00:37:03,980</code>
+det här är ju</p>
+<p><code>1101 00:37:03,980 --&gt; 00:37:05,980</code>
+det är såhär AI research ska se ut med</p>
+<p><code>1102 00:37:05,980 --&gt; 00:37:07,980</code>
+riktiga security researches. Den här ska vi länka</p>
+<p><code>1103 00:37:07,980 --&gt; 00:37:09,980</code>
+ni måste kolla på detta. Det här är</p>
+<p><code>1104 00:37:09,980 --&gt; 00:37:11,980</code>
+riktigt bra. Den här</p>
+<p><code>1105 00:37:11,980 --&gt; 00:37:13,980</code>
+är ju då rapporterat så länge och fixad.</p>
+<p><code>1106 00:37:13,980 --&gt; 00:37:15,980</code>
+Det gjorde ju de direkt via bugcrowd</p>
+<p><code>1107 00:37:15,980 --&gt; 00:37:17,980</code>
+rapporterandet där. De har fått 1000 dollar</p>
+<p><code>1108 00:37:17,980 --&gt; 00:37:19,980</code>
+hittills. Men det är för att</p>
+<p><code>1109 00:37:19,980 --&gt; 00:37:21,980</code>
+det är fortfarande granska så de har bara fått</p>
+<p><code>1110 00:37:21,980 --&gt; 00:37:23,980</code>
+det direkt då. Och i</p>
+<p><code>1111 00:37:23,980 --&gt; 00:37:25,980</code>
+den här liksom tieren så har de upp till</p>
+<p><code>1112 00:37:25,980 --&gt; 00:37:27,980</code>
+100 000 dollar tror jag</p>
+<p><code>1113 00:37:27,980 --&gt; 00:37:29,980</code>
+som man kan få då.</p>
+<p><code>1114 00:37:29,980 --&gt; 00:37:31,980</code>
+Men ja</p>
+<p><code>1115 00:37:31,980 --&gt; 00:37:33,980</code>
+sjukt imponerande. Ni måste läsa det här</p>
+<p><code>1116 00:37:33,980 --&gt; 00:37:35,980</code>
+för det här är ball alltså. Det är storytelling.</p>
+<p><code>1117 00:37:35,980 --&gt; 00:37:37,980</code>
+Den är också</p>
+<p><code>1118 00:37:37,980 --&gt; 00:37:39,980</code>
+bloggposten är skriven på ganska roligt sätt</p>
+<p><code>1119 00:37:39,980 --&gt; 00:37:41,980</code>
+och inte liksom inget såhär</p>
+<p><code>1120 00:37:41,980 --&gt; 00:37:43,980</code>
+ja men ganska</p>
+<p><code>1121 00:37:43,980 --&gt; 00:37:45,980</code>
+ödmjukt skrivet men det är så</p>
+<p><code>1122 00:37:45,980 --&gt; 00:37:47,980</code>
+skill level på det här. Det är sån</p>
+<p><code>1123 00:37:47,980 --&gt; 00:37:49,980</code>
+extrem respekt alltså. Det är</p>
+<p><code>1124 00:37:49,980 --&gt; 00:37:51,980</code>
+coolt på riktigt.</p>
+<p><code>1125 00:37:51,980 --&gt; 00:37:53,980</code>
+Det var mitt win out.</p>
+<p><code>1126 00:37:55,980 --&gt; 00:37:57,980</code>
+Förra Ostrukt så</p>
+<p><code>1127 00:37:57,980 --&gt; 00:37:59,980</code>
+snackade vi om eMudra</p>
+<p><code>1128 00:37:59,980 --&gt; 00:38:01,980</code>
+som var</p>
+<p><code>1129 00:38:01,980 --&gt; 00:38:03,980</code>
+nyckeln fyra.</p>
+<p><code>1130 00:38:03,980 --&gt; 00:38:05,980</code>
+Ja just det. Herregud ja.</p>
+<p><code>1131 00:38:05,980 --&gt; 00:38:07,980</code>
+De gick väl i konken tror jag va?</p>
+<p><code>1132 00:38:07,980 --&gt; 00:38:09,980</code>
+Alltså det var ju som den här</p>
+<p><code>1133 00:38:09,980 --&gt; 00:38:11,980</code>
+gamla CA</p>
+<p><code>1134 00:38:11,980 --&gt; 00:38:13,980</code>
+Kommer du ihåg? Var det Woosign eller vad fan</p>
+<p><code>1135 00:38:13,980 --&gt; 00:38:15,980</code>
+hette de? Som gav ut, de råkade</p>
+<p><code>1136 00:38:15,980 --&gt; 00:38:17,980</code>
+publicera, de råkade ge bort</p>
+<p><code>1137 00:38:17,980 --&gt; 00:38:19,980</code>
+ettstjärna.stjärna</p>
+<p><code>1138 00:38:19,980 --&gt; 00:38:21,980</code>
+certifikat.</p>
+<p><code>1139 00:38:21,980 --&gt; 00:38:23,980</code>
+Eller var det Star?</p>
+<p><code>1140 00:38:23,980 --&gt; 00:38:25,980</code>
+Komodo. Ja Komodo</p>
+<p><code>1141 00:38:25,980 --&gt; 00:38:27,980</code>
+vet jag. Ja men</p>
+<p><code>1142 00:38:27,980 --&gt; 00:38:29,980</code>
+det har varit ett par CA som har</p>
+<p><code>1143 00:38:29,980 --&gt; 00:38:31,980</code>
+gått i den här CA branschen med det här laget.</p>
+<p><code>1144 00:38:31,980 --&gt; 00:38:33,980</code>
+Men eMudra</p>
+<p><code>1145 00:38:33,980 --&gt; 00:38:35,980</code>
+de har ju</p>
+<p><code>1146 00:38:35,980 --&gt; 00:38:37,980</code>
+publicerat någon sorts</p>
+<p><code>1147 00:38:37,980 --&gt; 00:38:39,980</code>
+svar till vad som gick fel.</p>
+<p><code>1148 00:38:39,980 --&gt; 00:38:41,980</code>
+Ja. Och det finns så många</p>
+<p><code>1149 00:38:41,980 --&gt; 00:38:43,980</code>
+frågor man kan ställa sig där.</p>
+<p><code>1150 00:38:43,980 --&gt; 00:38:45,980</code>
+Ganska många ja.</p>
+<p><code>1151 00:38:45,980 --&gt; 00:38:47,980</code>
+Det håller jag med om. Jag tror</p>
+<p><code>1152 00:38:47,980 --&gt; 00:38:49,980</code>
+att en av problematiken är att</p>
+<p><code>1153 00:38:49,980 --&gt; 00:38:51,980</code>
+du får inte flytta H&amp;M&rsquo;er</p>
+<p><code>1154 00:38:51,980 --&gt; 00:38:53,980</code>
+hur som helst och de ville ha en</p>
+<p><code>1155 00:38:53,980 --&gt; 00:38:55,980</code>
+en nyckel</p>
+<p><code>1156 00:38:55,980 --&gt; 00:38:57,980</code>
+som var lätt att komma ihåg.</p>
+<p><code>1157 00:38:57,980 --&gt; 00:38:59,980</code>
+Men jag tror att de var av något anledning.</p>
+<p><code>1158 00:38:59,980 --&gt; 00:39:01,980</code>
+Jag var på väg dit också.</p>
+<p><code>1159 00:39:01,980 --&gt; 00:39:03,980</code>
+Och det är också så här, en H&amp;M som ger ifrån sig</p>
+<p><code>1160 00:39:03,980 --&gt; 00:39:05,980</code>
+siffran fyra, den ska ju inte användas.</p>
+<p><code>1161 00:39:05,980 --&gt; 00:39:07,980</code>
+H&amp;M&rsquo;ern har inte gjort något fel alls.</p>
+<p><code>1162 00:39:07,980 --&gt; 00:39:09,980</code>
+Den har funkat precis som den ska.</p>
+<p><code>1163 00:39:09,980 --&gt; 00:39:11,980</code>
+Men?</p>
+<p><code>1164 00:39:11,980 --&gt; 00:39:13,980</code>
+De behövde ha</p>
+<p><code>1165 00:39:13,980 --&gt; 00:39:15,980</code>
+en installation</p>
+<p><code>1166 00:39:15,980 --&gt; 00:39:17,980</code>
+i USA tror jag var</p>
+<p><code>1167 00:39:17,980 --&gt; 00:39:19,980</code>
+grejen. Men de var ju</p>
+<p><code>1168 00:39:19,980 --&gt; 00:39:21,980</code>
+i Indien. Och det var</p>
+<p><code>1169 00:39:21,980 --&gt; 00:39:23,980</code>
+någon förändring av krav</p>
+<p><code>1170 00:39:23,980 --&gt; 00:39:25,980</code>
+gjorde att det här skulle typ bli</p>
+<p><code>1171 00:39:25,980 --&gt; 00:39:27,980</code>
+bråttom.</p>
+<p><code>1172 00:39:27,980 --&gt; 00:39:29,980</code>
+Och&hellip; Än så länge</p>
+<p><code>1173 00:39:29,980 --&gt; 00:39:31,980</code>
+inga bra proof på att</p>
+<p><code>1174 00:39:31,980 --&gt; 00:39:33,980</code>
+det blev som det blev.</p>
+<p><code>1175 00:39:33,980 --&gt; 00:39:35,980</code>
+Vad du gör då naturligt</p>
+<p><code>1176 00:39:35,980 --&gt; 00:39:37,980</code>
+är ju att du vill ha över din</p>
+<p><code>1177 00:39:37,980 --&gt; 00:39:39,980</code>
+nyckel och kunna få in den i amerikansk</p>
+<p><code>1178 00:39:39,980 --&gt; 00:39:41,980</code>
+H&amp;M som står i USA.</p>
+<p><code>1179 00:39:41,980 --&gt; 00:39:43,980</code>
+Och det här gör vi</p>
+<p><code>1180 00:39:43,980 --&gt; 00:39:45,980</code>
+genom att förflytta</p>
+<p><code>1181 00:39:45,980 --&gt; 00:39:47,980</code>
+nyckeln från H&amp;M&rsquo;en</p>
+<p><code>1182 00:39:49,980 --&gt; 00:39:51,980</code>
+från H&amp;M&rsquo;en in i</p>
+<p><code>1183 00:39:51,980 --&gt; 00:39:53,980</code>
+din minnesbild</p>
+<p><code>1184 00:39:53,980 --&gt; 00:39:55,980</code>
+i Python.</p>
+<p><code>1185 00:39:55,980 --&gt; 00:39:57,980</code>
+Vilket då föranleder</p>
+<p><code>1186 00:39:57,980 --&gt; 00:40:01,980</code>
+hur det här kom för att</p>
+<p><code>1187 00:40:01,980 --&gt; 00:40:03,980</code>
+hur kan du exportera en klartextnyckel</p>
+<p><code>1188 00:40:03,980 --&gt; 00:40:05,980</code>
+här liksom.</p>
+<p><code>1189 00:40:05,980 --&gt; 00:40:07,980</code>
+Det finns vissa sådana här</p>
+<p><code>1190 00:40:07,980 --&gt; 00:40:09,980</code>
+syftet med att ha en H&amp;M</p>
+<p><code>1191 00:40:09,980 --&gt; 00:40:11,980</code>
+här.</p>
+<p><code>1192 00:40:11,980 --&gt; 00:40:13,980</code>
+Det är ju att nyckeln inte ska på gång.</p>
+<p><code>1193 00:40:13,980 --&gt; 00:40:15,980</code>
+Det är ju en ganska spännande typ av backuplösning</p>
+<p><code>1194 00:40:15,980 --&gt; 00:40:17,980</code>
+här då.</p>
+<p><code>1195 00:40:17,980 --&gt; 00:40:19,980</code>
+Men de förstod ju att det var</p>
+<p><code>1196 00:40:19,980 --&gt; 00:40:21,980</code>
+känsligt att ha nyckeln på det här sättet.</p>
+<p><code>1197 00:40:21,980 --&gt; 00:40:23,980</code>
+Så att du behöver ju förflytta</p>
+<p><code>1198 00:40:23,980 --&gt; 00:40:25,980</code>
+nyckeln då till något säkrare format.</p>
+<p><code>1199 00:40:25,980 --&gt; 00:40:27,980</code>
+Och det gör man ju med Python.</p>
+<p><code>1200 00:40:27,980 --&gt; 00:40:29,980</code>
+Och</p>
+<p><code>1201 00:40:29,980 --&gt; 00:40:31,980</code>
+så då kopierade</p>
+<p><code>1202 00:40:31,980 --&gt; 00:40:33,980</code>
+de den privata nyckeln byte</p>
+<p><code>1203 00:40:33,980 --&gt; 00:40:35,980</code>
+for byte.</p>
+<p><code>1204 00:40:35,980 --&gt; 00:40:37,980</code>
+Och folk har ju utifrån beskrivningen då</p>
+<p><code>1205 00:40:37,980 --&gt; 00:40:39,980</code>
+spekulerat i hur den här</p>
+<p><code>1206 00:40:39,980 --&gt; 00:40:41,980</code>
+Pythonkoden eventuellt kan tänkas se ut.</p>
+<p><code>1207 00:40:41,980 --&gt; 00:40:43,980</code>
+Men hur som helst</p>
+<p><code>1208 00:40:43,980 --&gt; 00:40:45,980</code>
+så byte for byte kopieringen</p>
+<p><code>1209 00:40:45,980 --&gt; 00:40:47,980</code>
+flyttade alla bytes</p>
+<p><code>1210 00:40:47,980 --&gt; 00:40:49,980</code>
+i den säkra VSM-nyckeln</p>
+<p><code>1211 00:40:51,980 --&gt; 00:40:53,980</code>
+till en byte</p>
+<p><code>1212 00:40:53,980 --&gt; 00:40:55,980</code>
+i den osäkra</p>
+<p><code>1213 00:40:55,980 --&gt; 00:40:57,980</code>
+nyckeln som de flyttade</p>
+<p><code>1214 00:40:57,980 --&gt; 00:40:59,980</code>
+över till USA.</p>
+<p><code>1215 00:40:59,980 --&gt; 00:41:01,980</code>
+Och när de kommer fram i USA</p>
+<p><code>1216 00:41:01,980 --&gt; 00:41:03,980</code>
+så inser de att</p>
+<p><code>1217 00:41:03,980 --&gt; 00:41:05,980</code>
+det här är ju konstigt för den här nyckeln</p>
+<p><code>1218 00:41:05,980 --&gt; 00:41:07,980</code>
+som vi exporterade och flyttade från Indien</p>
+<p><code>1219 00:41:07,980 --&gt; 00:41:09,980</code>
+den matchar ju inte den publika</p>
+<p><code>1220 00:41:09,980 --&gt; 00:41:11,980</code>
+nyckeln.</p>
+<p><code>1221 00:41:11,980 --&gt; 00:41:13,980</code>
+Men vad?</p>
+<p><code>1222 00:41:13,980 --&gt; 00:41:15,980</code>
+Det enda man ska göra</p>
+<p><code>1223 00:41:15,980 --&gt; 00:41:17,980</code>
+så ser jag&hellip;</p>
+<p><code>1224 00:41:17,980 --&gt; 00:41:19,980</code>
+Då tar man den konstiga privata nyckeln</p>
+<p><code>1225 00:41:19,980 --&gt; 00:41:21,980</code>
+som man inte riktigt förstår varför den inte</p>
+<p><code>1226 00:41:21,980 --&gt; 00:41:23,980</code>
+matchar sin publika nyckel.</p>
+<p><code>1227 00:41:23,980 --&gt; 00:41:25,980</code>
+Och då redan man om och skapar</p>
+<p><code>1228 00:41:25,980 --&gt; 00:41:27,980</code>
+en ny publiknyckel.</p>
+<p><code>1229 00:41:27,980 --&gt; 00:41:29,980</code>
+Och det är så folkkonstigt det där.</p>
+<p><code>1230 00:41:29,980 --&gt; 00:41:31,980</code>
+Det finns så många olika steg</p>
+<p><code>1231 00:41:31,980 --&gt; 00:41:33,980</code>
+i den här berättelsen.</p>
+<p><code>1232 00:41:33,980 --&gt; 00:41:35,980</code>
+Det här är saker är lite konstigt.</p>
+<p><code>1233 00:41:35,980 --&gt; 00:41:37,980</code>
+Varför går det att ta ut</p>
+<p><code>1234 00:41:37,980 --&gt; 00:41:39,980</code>
+plaintext kopior</p>
+<p><code>1235 00:41:39,980 --&gt; 00:41:41,980</code>
+av en anskyddad nyckel?</p>
+<p><code>1236 00:41:43,980 --&gt; 00:41:45,980</code>
+Varför gör ni det i ett eget</p>
+<p><code>1237 00:41:45,980 --&gt; 00:41:47,980</code>
+hobbykodat pythonskript?</p>
+<p><code>1238 00:41:47,980 --&gt; 00:41:49,980</code>
+Skulle ni kunna</p>
+<p><code>1239 00:41:49,980 --&gt; 00:41:51,980</code>
+publicera de här pythonskripten</p>
+<p><code>1240 00:41:51,980 --&gt; 00:41:53,980</code>
+för det kan vara intressant i fortsatta</p>
+<p><code>1241 00:41:53,980 --&gt; 00:41:55,980</code>
+utvärdering.</p>
+<p><code>1242 00:41:55,980 --&gt; 00:41:57,980</code>
+Men kontentan är väl att</p>
+<p><code>1243 00:41:57,980 --&gt; 00:41:59,980</code>
+internet just nu tror att</p>
+<p><code>1244 00:41:59,980 --&gt; 00:42:01,980</code>
+de har nog inte</p>
+<p><code>1245 00:42:01,980 --&gt; 00:42:03,980</code>
+försökt vara onda.</p>
+<p><code>1246 00:42:03,980 --&gt; 00:42:05,980</code>
+De har bara haft lite</p>
+<p><code>1247 00:42:05,980 --&gt; 00:42:07,980</code>
+god och härlig</p>
+<p><code>1248 00:42:07,980 --&gt; 00:42:09,980</code>
+kompetensbrist och</p>
+<p><code>1249 00:42:09,980 --&gt; 00:42:11,980</code>
+varit rätt duktiga</p>
+<p><code>1250 00:42:11,980 --&gt; 00:42:13,980</code>
+på att disabla säkerhetskontrollerna</p>
+<p><code>1251 00:42:13,980 --&gt; 00:42:15,980</code>
+på sin HSM.</p>
+<p><code>1252 00:42:15,980 --&gt; 00:42:17,980</code>
+Jävla galningar.</p>
+<p><code>1253 00:42:17,980 --&gt; 00:42:19,980</code>
+De lärde sig ett och annat.</p>
+<p><code>1254 00:42:19,980 --&gt; 00:42:21,980</code>
+Applåder.</p>
+<p><code>1255 00:42:23,980 --&gt; 00:42:25,980</code>
+Men</p>
+<p><code>1256 00:42:25,980 --&gt; 00:42:27,980</code>
+sannolikheten till att en HSM</p>
+<p><code>1257 00:42:27,980 --&gt; 00:42:29,980</code>
+skapade en nyckel som bara var</p>
+<p><code>1258 00:42:29,980 --&gt; 00:42:31,980</code>
+en 4i, det var helt enkelt</p>
+<p><code>1259 00:42:31,980 --&gt; 00:42:33,980</code>
+att det låg ett fantastiskt</p>
+<p><code>1260 00:42:33,980 --&gt; 00:42:35,980</code>
+mellanvager som tog en säker nyckel</p>
+<p><code>1261 00:42:35,980 --&gt; 00:42:37,980</code>
+och sen kastade bort alla andra bytesen i nyckeln.</p>
+<p><code>1262 00:42:37,980 --&gt; 00:42:39,980</code>
+Bara den viktiga biten.</p>
+<p><code>1263 00:42:39,980 --&gt; 00:42:41,980</code>
+Den viktiga biten, ja precis.</p>
+<p><code>1264 00:42:41,980 --&gt; 00:42:43,980</code>
+Men bara den, nämligen.</p>
+<p><code>1265 00:42:43,980 --&gt; 00:42:45,980</code>
+Jag älskar ju</p>
+<p><code>1266 00:42:45,980 --&gt; 00:42:47,980</code>
+den här</p>
+<p><code>1267 00:42:47,980 --&gt; 00:42:49,980</code>
+XKCD-versionen.</p>
+<p><code>1268 00:42:49,980 --&gt; 00:42:51,980</code>
+Fyra, fyra, fyra.</p>
+<p><code>1269 00:42:51,980 --&gt; 00:42:53,980</code>
+Fyra och sen så</p>
+<p><code>1270 00:42:53,980 --&gt; 00:42:55,980</code>
+kom en kommentar.</p>
+<p><code>1271 00:42:55,980 --&gt; 00:42:57,980</code>
+Randomly selected number by dice throw.</p>
+<p><code>1272 00:43:01,980 --&gt; 00:43:03,980</code>
+Galet.</p>
+<p><code>1273 00:43:03,980 --&gt; 00:43:05,980</code>
+Sen gick allt sönder.</p>
+<p><code>1274 00:43:05,980 --&gt; 00:43:07,980</code>
+Ja, typ.</p>
+<p><code>1275 00:43:07,980 --&gt; 00:43:09,980</code>
+USA hade fantastiska dagar.</p>
+<p><code>1276 00:43:09,980 --&gt; 00:43:11,980</code>
+Just det.</p>
+<p><code>1277 00:43:11,980 --&gt; 00:43:13,980</code>
+Det var dit vi skulle.</p>
+<p><code>1278 00:43:13,980 --&gt; 00:43:15,980</code>
+Vi hade ju två små incidenter.</p>
+<p><code>1279 00:43:15,980 --&gt; 00:43:17,980</code>
+Det var ju bara två flygbolag</p>
+<p><code>1280 00:43:17,980 --&gt; 00:43:19,980</code>
+som hade lite strul och så</p>
+<p><code>1281 00:43:19,980 --&gt; 00:43:21,980</code>
+var det ett antal</p>
+<p><code>1282 00:43:21,980 --&gt; 00:43:23,980</code>
+som inte kunde resa</p>
+<p><code>1283 00:43:23,980 --&gt; 00:43:25,980</code>
+och det var lite problematiskt.</p>
+<p><code>1284 00:43:25,980 --&gt; 00:43:27,980</code>
+Och då tyckte ju amerikanska</p>
+<p><code>1285 00:43:27,980 --&gt; 00:43:29,980</code>
+FEE att</p>
+<p><code>1286 00:43:29,980 --&gt; 00:43:31,980</code>
+hej, vi kan trumfa det där.</p>
+<p><code>1287 00:43:33,980 --&gt; 00:43:35,980</code>
+Och FEEs</p>
+<p><code>1288 00:43:35,980 --&gt; 00:43:37,980</code>
+beskrivning</p>
+<p><code>1289 00:43:37,980 --&gt; 00:43:39,980</code>
+den har ju, nu vet jag inte om det har</p>
+<p><code>1290 00:43:39,980 --&gt; 00:43:41,980</code>
+kommit ut något mer detaljerat än</p>
+<p><code>1291 00:43:41,980 --&gt; 00:43:43,980</code>
+men den har ju varit</p>
+<p><code>1292 00:43:43,980 --&gt; 00:43:45,980</code>
+det fanns en</p>
+<p><code>1293 00:43:45,980 --&gt; 00:43:47,980</code>
+gamla router för</p>
+<p><code>1294 00:43:47,980 --&gt; 00:43:49,980</code>
+kabelteknik</p>
+<p><code>1295 00:43:49,980 --&gt; 00:43:51,980</code>
+och då satte vi in en ny router</p>
+<p><code>1296 00:43:51,980 --&gt; 00:43:53,980</code>
+för fiberteknik.</p>
+<p><code>1297 00:43:53,980 --&gt; 00:43:55,980</code>
+Och den routern skickade</p>
+<p><code>1298 00:43:55,980 --&gt; 00:43:57,980</code>
+tusentals paket</p>
+<p><code>1299 00:43:57,980 --&gt; 00:43:59,980</code>
+under loppet av 15 sekunder.</p>
+<p><code>1300 00:43:59,980 --&gt; 00:44:01,980</code>
+Eller connections</p>
+<p><code>1301 00:44:01,980 --&gt; 00:44:03,980</code>
+inte paket.</p>
+<p><code>1302 00:44:03,980 --&gt; 00:44:05,980</code>
+Tusentals connections</p>
+<p><code>1303 00:44:05,980 --&gt; 00:44:07,980</code>
+skickade den under 15 sekunder.</p>
+<p><code>1304 00:44:07,980 --&gt; 00:44:09,980</code>
+Och då drog stora delar</p>
+<p><code>1305 00:44:09,980 --&gt; 00:44:11,980</code>
+av FEEs infrastruktur.</p>
+<p><code>1306 00:44:11,980 --&gt; 00:44:13,980</code>
+Och det är så såhär</p>
+<p><code>1307 00:44:13,980 --&gt; 00:44:15,980</code>
+det är så många fel med den här</p>
+<p><code>1308 00:44:15,980 --&gt; 00:44:17,980</code>
+tekniska beskrivningen.</p>
+<p><code>1309 00:44:17,980 --&gt; 00:44:19,980</code>
+Är poängen att det dog för att man</p>
+<p><code>1310 00:44:19,980 --&gt; 00:44:21,980</code>
+blastade över en, liksom att det var för mycket</p>
+<p><code>1311 00:44:21,980 --&gt; 00:44:23,980</code>
+trafik?</p>
+<p><code>1312 00:44:23,980 --&gt; 00:44:25,980</code>
+Var paketen felaktiga</p>
+<p><code>1313 00:44:25,980 --&gt; 00:44:27,980</code>
+på något sätt?</p>
+<p><code>1314 00:44:27,980 --&gt; 00:44:29,980</code>
+Jag har också läst den beskrivningen</p>
+<p><code>1315 00:44:29,980 --&gt; 00:44:31,980</code>
+såg inte heller någon djupare beskrivning</p>
+<p><code>1316 00:44:31,980 --&gt; 00:44:33,980</code>
+utan det var just det att de blandade ny teknik</p>
+<p><code>1317 00:44:33,980 --&gt; 00:44:35,980</code>
+med den gamla tekniken riktigt dåligt.</p>
+<p><code>1318 00:44:35,980 --&gt; 00:44:37,980</code>
+Men jag tänkte faktiskt på dig där Peter.</p>
+<p><code>1319 00:44:37,980 --&gt; 00:44:39,980</code>
+Du har väl kompetens</p>
+<p><code>1320 00:44:39,980 --&gt; 00:44:41,980</code>
+i det här området med att bygga routrar</p>
+<p><code>1321 00:44:41,980 --&gt; 00:44:43,980</code>
+som sappar hela nätet.</p>
+<p><code>1322 00:44:43,980 --&gt; 00:44:45,980</code>
+Exakt.</p>
+<p><code>1323 00:44:45,980 --&gt; 00:44:47,980</code>
+Jag hade ju min felaktiga</p>
+<p><code>1324 00:44:47,980 --&gt; 00:44:49,980</code>
+mitt felaktig ex-jobb</p>
+<p><code>1325 00:44:49,980 --&gt; 00:44:51,980</code>
+där det var typ</p>
+<p><code>1326 00:44:51,980 --&gt; 00:44:53,980</code>
+några tecken fel</p>
+<p><code>1327 00:44:53,980 --&gt; 00:44:55,980</code>
+i min VODL-beskrivning</p>
+<p><code>1328 00:44:55,980 --&gt; 00:44:57,980</code>
+och sen var ju liksom</p>
+<p><code>1329 00:44:57,980 --&gt; 00:44:59,980</code>
+ett helt Cisco-nätverk borta.</p>
+<p><code>1330 00:44:59,980 --&gt; 00:45:01,980</code>
+Nej men jag tror att det var någon som</p>
+<p><code>1331 00:45:01,980 --&gt; 00:45:03,980</code>
+har hittat in gamla routrar</p>
+<p><code>1332 00:45:03,980 --&gt; 00:45:05,980</code>
+och pluggat in dem i FEEs</p>
+<p><code>1333 00:45:05,980 --&gt; 00:45:07,980</code>
+Git-klon, det här känns rimligt.</p>
+<p><code>1334 00:45:07,980 --&gt; 00:45:09,980</code>
+Men det här försökte ju då</p>
+<p><code>1335 00:45:09,980 --&gt; 00:45:11,980</code>
+han som är</p>
+<p><code>1336 00:45:11,980 --&gt; 00:45:13,980</code>
+han som är</p>
+<p><code>1337 00:45:13,980 --&gt; 00:45:15,980</code>
+en typ transportministeriet</p>
+<p><code>1338 00:45:15,980 --&gt; 00:45:17,980</code>
+i USA liksom</p>
+<p><code>1339 00:45:17,980 --&gt; 00:45:19,980</code>
+och han är real dockusåpa</p>
+<p><code>1340 00:45:19,980 --&gt; 00:45:21,980</code>
+skådis.</p>
+<p><code>1341 00:45:21,980 --&gt; 00:45:23,980</code>
+Han försökte ju prata om det här och det gick ju hyfsat</p>
+<p><code>1342 00:45:23,980 --&gt; 00:45:25,980</code>
+okej.</p>
+<p><code>1343 00:45:25,980 --&gt; 00:45:27,980</code>
+Men sen fick ju Mark-Wayne Mulligan</p>
+<p><code>1344 00:45:27,980 --&gt; 00:45:29,980</code>
+prata direkt efteråt.</p>
+<p><code>1345 00:45:29,980 --&gt; 00:45:31,980</code>
+Och</p>
+<p><code>1346 00:45:31,980 --&gt; 00:45:33,980</code>
+jag vet inte hur många som har känt till Loren</p>
+<p><code>1347 00:45:33,980 --&gt; 00:45:35,980</code>
+om honom men han är ju en fantastisk</p>
+<p><code>1348 00:45:35,980 --&gt; 00:45:37,980</code>
+individ som har kommit till den här</p>
+<p><code>1349 00:45:37,980 --&gt; 00:45:39,980</code>
+världen för att göra resten av mänskligheten</p>
+<p><code>1350 00:45:39,980 --&gt; 00:45:41,980</code>
+lyckligare och mer förvirrad.</p>
+<p><code>1351 00:45:41,980 --&gt; 00:45:43,980</code>
+Men han var ju inte långt</p>
+<p><code>1352 00:45:43,980 --&gt; 00:45:45,980</code>
+inne ifrån det när han hade fått frågan.</p>
+<p><code>1353 00:45:45,980 --&gt; 00:45:47,980</code>
+För de lämnade ju över till honom när någonting</p>
+<p><code>1354 00:45:47,980 --&gt; 00:45:49,980</code>
+Is this a cyber attack?</p>
+<p><code>1355 00:45:49,980 --&gt; 00:45:51,980</code>
+Och de bara no no no</p>
+<p><code>1356 00:45:51,980 --&gt; 00:45:53,980</code>
+FAA, det är ju ingen</p>
+<p><code>1357 00:45:53,980 --&gt; 00:45:55,980</code>
+cyberattack här men</p>
+<p><code>1358 00:45:55,980 --&gt; 00:45:57,980</code>
+det här är ju typiskt</p>
+<p><code>1359 00:45:57,980 --&gt; 00:45:59,980</code>
+det här är ju typiskt där</p>
+<p><code>1360 00:45:59,980 --&gt; 00:46:01,980</code>
+Department of Homeland Security kan bidra</p>
+<p><code>1361 00:46:01,980 --&gt; 00:46:03,980</code>
+med lite tydlighet</p>
+<p><code>1362 00:46:03,980 --&gt; 00:46:05,980</code>
+och lugnare och sådär då.</p>
+<p><code>1363 00:46:05,980 --&gt; 00:46:07,980</code>
+Och Mark-Wayne Mulligan där</p>
+<p><code>1364 00:46:07,980 --&gt; 00:46:09,980</code>
+This is not a cyberattack</p>
+<p><code>1365 00:46:09,980 --&gt; 00:46:11,980</code>
+as far as we know now.</p>
+<p><code>1366 00:46:13,980 --&gt; 00:46:15,980</code>
+Och sen var det en fortsatte</p>
+<p><code>1367 00:46:15,980 --&gt; 00:46:17,980</code>
+så han höll en</p>
+<p><code>1368 00:46:17,980 --&gt; 00:46:19,980</code>
+katastrofpresskonferens</p>
+<p><code>1369 00:46:19,980 --&gt; 00:46:21,980</code>
+pressträfftade</p>
+<p><code>1370 00:46:21,980 --&gt; 00:46:23,980</code>
+där det blev dåligt.</p>
+<p><code>1371 00:46:23,980 --&gt; 00:46:25,980</code>
+Och sen tänkte han det här att</p>
+<p><code>1372 00:46:25,980 --&gt; 00:46:27,980</code>
+lite intervjuer på Fox News kan ju vara bra också</p>
+<p><code>1373 00:46:27,980 --&gt; 00:46:29,980</code>
+för då kan jag ju fortsätta och bidra</p>
+<p><code>1374 00:46:29,980 --&gt; 00:46:31,980</code>
+med min unika</p>
+<p><code>1375 00:46:31,980 --&gt; 00:46:33,980</code>
+touch</p>
+<p><code>1376 00:46:33,980 --&gt; 00:46:35,980</code>
+på det här med nyhetsflödet.</p>
+<p><code>1377 00:46:35,980 --&gt; 00:46:37,980</code>
+Och sen var ju liksom</p>
+<p><code>1378 00:46:37,980 --&gt; 00:46:39,980</code>
+sen var ju typ alla övertygade</p>
+<p><code>1379 00:46:39,980 --&gt; 00:46:41,980</code>
+om att världen håller på att gå under</p>
+<p><code>1380 00:46:41,980 --&gt; 00:46:43,980</code>
+för att Mark-Wayne Mulligan</p>
+<p><code>1381 00:46:43,980 --&gt; 00:46:45,980</code>
+säger ju att</p>
+<p><code>1382 00:46:45,980 --&gt; 00:46:47,980</code>
+det är ju inte en cyberattack</p>
+<p><code>1383 00:46:47,980 --&gt; 00:46:49,980</code>
+såvitt jag kan berätta för er.</p>
+<p><code>1384 00:46:49,980 --&gt; 00:46:51,980</code>
+Så</p>
+<p><code>1385 00:46:51,980 --&gt; 00:46:53,980</code>
+alltså såhär</p>
+<p><code>1386 00:46:53,980 --&gt; 00:46:55,980</code>
+vi hade vilda</p>
+<p><code>1387 00:46:55,980 --&gt; 00:46:57,980</code>
+konspirationsteorier om varför</p>
+<p><code>1388 00:46:57,980 --&gt; 00:46:59,980</code>
+FAA system inte</p>
+<p><code>1389 00:46:59,980 --&gt; 00:47:01,980</code>
+funkar och de sprids av</p>
+<p><code>1390 00:47:01,980 --&gt; 00:47:03,980</code>
+högsta chefen för det är bara de</p>
+<p><code>1391 00:47:03,980 --&gt; 00:47:05,980</code>
+som inte har någon security och han</p>
+<p><code>1392 00:47:05,980 --&gt; 00:47:07,980</code>
+han vibear fram</p>
+<p><code>1393 00:47:07,980 --&gt; 00:47:09,980</code>
+mindre grejer såhär</p>
+<p><code>1394 00:47:09,980 --&gt; 00:47:11,980</code>
+ställa en fråga till honom du behöver inte göra det</p>
+<p><code>1395 00:47:11,980 --&gt; 00:47:13,980</code>
+utan han tänker efter dig när han svarar.</p>
+<p><code>1396 00:47:13,980 --&gt; 00:47:15,980</code>
+Jag läste en analys som var</p>
+<p><code>1397 00:47:15,980 --&gt; 00:47:17,980</code>
+mycket mer, mycket tråkigare</p>
+<p><code>1398 00:47:17,980 --&gt; 00:47:19,980</code>
+det handlade om att</p>
+<p><code>1399 00:47:19,980 --&gt; 00:47:21,980</code>
+det står ju alla sådana här ändringar i FAAs</p>
+<p><code>1400 00:47:21,980 --&gt; 00:47:23,980</code>
+nätverk den har liksom</p>
+<p><code>1401 00:47:23,980 --&gt; 00:47:25,980</code>
+det måste vara fyra pers på plats</p>
+<p><code>1402 00:47:25,980 --&gt; 00:47:27,980</code>
+medelmind och det finns några</p>
+<p><code>1403 00:47:27,980 --&gt; 00:47:29,980</code>
+coordinators som håller öronkoll</p>
+<p><code>1404 00:47:29,980 --&gt; 00:47:31,980</code>
+på det här och man har</p>
+<p><code>1405 00:47:31,980 --&gt; 00:47:33,980</code>
+testning finns på plats</p>
+<p><code>1406 00:47:33,980 --&gt; 00:47:35,980</code>
+och man ser till att köra det här på</p>
+<p><code>1407 00:47:35,980 --&gt; 00:47:37,980</code>
+vissa speciella tider när det är</p>
+<p><code>1408 00:47:37,980 --&gt; 00:47:39,980</code>
+minst trafik och så vidare.</p>
+<p><code>1409 00:47:39,980 --&gt; 00:47:41,980</code>
+Men allt det här har i och med</p>
+<p><code>1410 00:47:41,980 --&gt; 00:47:43,980</code>
+Doge så finns det kastades</p>
+<p><code>1411 00:47:43,980 --&gt; 00:47:45,980</code>
+massa människor bort så</p>
+<p><code>1412 00:47:45,980 --&gt; 00:47:47,980</code>
+nu för tiden så finns det fyra stycken</p>
+<p><code>1413 00:47:47,980 --&gt; 00:47:49,980</code>
+coordinators i hela USA.</p>
+<p><code>1414 00:47:49,980 --&gt; 00:47:51,980</code>
+Och det finns ju ingen möjlighet för dem att vara med på alla ändringar</p>
+<p><code>1415 00:47:51,980 --&gt; 00:47:53,980</code>
+så nu kan de göra en massa med ändringar</p>
+<p><code>1416 00:47:53,980 --&gt; 00:47:55,980</code>
+utan att det finns koordination på plats</p>
+<p><code>1417 00:47:55,980 --&gt; 00:47:57,980</code>
+och de kan köra bara och det var det som hade hänt idag.</p>
+<p><code>1418 00:47:57,980 --&gt; 00:47:59,980</code>
+Så en underkontraktör hade då ramlat in</p>
+<p><code>1419 00:47:59,980 --&gt; 00:48:01,980</code>
+med en ny router som då uppenbarligen</p>
+<p><code>1420 00:48:01,980 --&gt; 00:48:03,980</code>
+inte var tillräckligt testad och dåliga</p>
+<p><code>1421 00:48:03,980 --&gt; 00:48:05,980</code>
+grejer hände. Alltså utifrån beskrivningen</p>
+<p><code>1422 00:48:05,980 --&gt; 00:48:07,980</code>
+som jag har läst hittills så är jag inte övertygad</p>
+<p><code>1423 00:48:07,980 --&gt; 00:48:09,980</code>
+om att det är något fel på routern liksom.</p>
+<p><code>1424 00:48:09,980 --&gt; 00:48:11,980</code>
+Jag tror bara det att den kan vara komfort på ett sätt</p>
+<p><code>1425 00:48:11,980 --&gt; 00:48:13,980</code>
+som inte lirar tillsammans med den gamla utrustningen.</p>
+<p><code>1426 00:48:13,980 --&gt; 00:48:15,980</code>
+Men på tal om</p>
+<p><code>1427 00:48:15,980 --&gt; 00:48:17,980</code>
+not the cyber attack</p>
+<p><code>1428 00:48:17,980 --&gt; 00:48:19,980</code>
+Microsoft var ju också väldigt snabba på</p>
+<p><code>1429 00:48:19,980 --&gt; 00:48:21,980</code>
+att säga att det här är varken en</p>
+<p><code>1430 00:48:21,980 --&gt; 00:48:23,980</code>
+cyberattack eller AI relaterat liksom.</p>
+<p><code>1431 00:48:23,980 --&gt; 00:48:25,980</code>
+Du sa Microsoft och snabb där i samma mening.</p>
+<p><code>1432 00:48:25,980 --&gt; 00:48:27,980</code>
+Det var oväntat.</p>
+<p><code>1433 00:48:27,980 --&gt; 00:48:29,980</code>
+Jag nickar till.</p>
+<p><code>1434 00:48:29,980 --&gt; 00:48:31,980</code>
+Nej men</p>
+<p><code>1435 00:48:31,980 --&gt; 00:48:33,980</code>
+alltså de var snabba att dementera</p>
+<p><code>1436 00:48:33,980 --&gt; 00:48:35,980</code>
+sen var de inte snabba på att fixa.</p>
+<p><code>1437 00:48:35,980 --&gt; 00:48:37,980</code>
+Nej okej bra.</p>
+<p><code>1438 00:48:37,980 --&gt; 00:48:39,980</code>
+Microsoft 364</p>
+<p><code>1439 00:48:39,980 --&gt; 00:48:41,980</code>
+och en fjärdedel.</p>
+<p><code>1440 00:48:41,980 --&gt; 00:48:43,980</code>
+Det lät ju som att</p>
+<p><code>1441 00:48:43,980 --&gt; 00:48:45,980</code>
+de hade en fantastisk</p>
+<p><code>1442 00:48:45,980 --&gt; 00:48:47,980</code>
+blandning av problem och inte minst då</p>
+<p><code>1443 00:48:47,980 --&gt; 00:48:49,980</code>
+att</p>
+<p><code>1444 00:48:49,980 --&gt; 00:48:51,980</code>
+Notebook 365 produkterna</p>
+<p><code>1445 00:48:51,980 --&gt; 00:48:53,980</code>
+är ju inte kodade</p>
+<p><code>1446 00:48:53,980 --&gt; 00:48:55,980</code>
+för att bete sig snällt</p>
+<p><code>1447 00:48:55,980 --&gt; 00:48:57,980</code>
+om din träffar</p>
+<p><code>1448 00:48:57,980 --&gt; 00:48:59,980</code>
+en stor systematik.</p>
+<p><code>1449 00:48:59,980 --&gt; 00:49:01,980</code>
+Ja för du vill ju ha slumpmässigt back off</p>
+<p><code>1450 00:49:01,980 --&gt; 00:49:03,980</code>
+och den ska ju öka varje gång</p>
+<p><code>1451 00:49:03,980 --&gt; 00:49:05,980</code>
+den har behövt backa så ska du backa mer</p>
+<p><code>1452 00:49:05,980 --&gt; 00:49:07,980</code>
+och sådär. Men här var det</p>
+<p><code>1453 00:49:07,980 --&gt; 00:49:09,980</code>
+liksom allt sköt</p>
+<p><code>1454 00:49:09,980 --&gt; 00:49:11,980</code>
+stenhårt på infrastrukturen när det</p>
+<p><code>1455 00:49:11,980 --&gt; 00:49:13,980</code>
+började gå fel. Och sen var det såhär</p>
+<p><code>1456 00:49:13,980 --&gt; 00:49:15,980</code>
+vid failover</p>
+<p><code>1457 00:49:15,980 --&gt; 00:49:17,980</code>
+så</p>
+<p><code>1458 00:49:17,980 --&gt; 00:49:19,980</code>
+dedosade de sina</p>
+<p><code>1459 00:49:19,980 --&gt; 00:49:21,980</code>
+egna server så att de låste</p>
+<p><code>1460 00:49:21,980 --&gt; 00:49:23,980</code>
+sig en efter en.</p>
+<p><code>1461 00:49:23,980 --&gt; 00:49:25,980</code>
+Vad var det för komponent som var</p>
+<p><code>1462 00:49:25,980 --&gt; 00:49:27,980</code>
+den viktiga här som började</p>
+<p><code>1463 00:49:27,980 --&gt; 00:49:29,980</code>
+med att välta?</p>
+<p><code>1464 00:49:29,980 --&gt; 00:49:31,980</code>
+Jag vet faktiskt inte. De pratar om att</p>
+<p><code>1465 00:49:31,980 --&gt; 00:49:33,980</code>
+health indikerades som dåligt på</p>
+<p><code>1466 00:49:33,980 --&gt; 00:49:35,980</code>
+något ställe.</p>
+<p><code>1467 00:49:35,980 --&gt; 00:49:37,980</code>
+Ja det var det jag tänkte. Vilka tjänster var det?</p>
+<p><code>1468 00:49:37,980 --&gt; 00:49:39,980</code>
+Det var</p>
+<p><code>1469 00:49:39,980 --&gt; 00:49:41,980</code>
+många olika tjänster</p>
+<p><code>1470 00:49:41,980 --&gt; 00:49:43,980</code>
+som krånglade och var root cause</p>
+<p><code>1471 00:49:43,980 --&gt; 00:49:45,980</code>
+För det låter som</p>
+<p><code>1472 00:49:45,980 --&gt; 00:49:47,980</code>
+om det är många tjänster så är det ju något centralt</p>
+<p><code>1473 00:49:47,980 --&gt; 00:49:49,980</code>
+som har gått sönder. Alltså typ</p>
+<p><code>1474 00:49:49,980 --&gt; 00:49:51,980</code>
+en autentisering eller</p>
+<p><code>1475 00:49:51,980 --&gt; 00:49:53,980</code>
+identitetschofräs på något sätt.</p>
+<p><code>1476 00:49:53,980 --&gt; 00:49:55,980</code>
+Pass på den</p>
+<p><code>1477 00:49:55,980 --&gt; 00:49:57,980</code>
+helt enkelt.</p>
+<p><code>1478 00:49:57,980 --&gt; 00:49:59,980</code>
+Jag kan svamla men jag har ingen</p>
+<p><code>1479 00:49:59,980 --&gt; 00:50:01,980</code>
+aning om ifall någonting stämmer.</p>
+<p><code>1480 00:50:01,980 --&gt; 00:50:03,980</code>
+Jag skiljer det från en vanlig dag menar du.</p>
+<p><code>1481 00:50:03,980 --&gt; 00:50:05,980</code>
+Jag tror vi hoppar vidare.</p>
+<p><code>1482 00:50:05,980 --&gt; 00:50:07,980</code>
+En vanlig dag är ändå såhär en</p>
+<p><code>1483 00:50:07,980 --&gt; 00:50:09,980</code>
+vag hopp med att det jag säger är sant.</p>
+<p><code>1484 00:50:09,980 --&gt; 00:50:11,980</code>
+Jag frågar för jag vet att jag</p>
+<p><code>1485 00:50:11,980 --&gt; 00:50:13,980</code>
+läste någon analys där</p>
+<p><code>1486 00:50:13,980 --&gt; 00:50:15,980</code>
+de berättade vad det var som började</p>
+<p><code>1487 00:50:15,980 --&gt; 00:50:17,980</code>
+faila men jag har förträngt det nu.</p>
+<p><code>1488 00:50:17,980 --&gt; 00:50:19,980</code>
+Jag är uppriktigt nyfiken.</p>
+<p><code>1489 00:50:19,980 --&gt; 00:50:21,980</code>
+Jag vill inte bara sätta det på podcast.</p>
+<p><code>1490 00:50:21,980 --&gt; 00:50:23,980</code>
+Modemodem.</p>
+<p><code>1491 00:50:23,980 --&gt; 00:50:25,980</code>
+Ja det var modemodemet.</p>
+<p><code>1492 00:50:25,980 --&gt; 00:50:27,980</code>
+Sen tänkte ju bankvärlden att</p>
+<p><code>1493 00:50:27,980 --&gt; 00:50:29,980</code>
+det</p>
+<p><code>1494 00:50:29,980 --&gt; 00:50:31,980</code>
+alltså om alla andra fått gått ner</p>
+<p><code>1495 00:50:31,980 --&gt; 00:50:33,980</code>
+varför får inte vi gå ner?</p>
+<p><code>1496 00:50:33,980 --&gt; 00:50:35,980</code>
+Passar vi på också?</p>
+<p><code>1497 00:50:35,980 --&gt; 00:50:37,980</code>
+Så de hade ju jätteproblem under någon dag</p>
+<p><code>1498 00:50:37,980 --&gt; 00:50:39,980</code>
+då en massa amerikaner hade svårt att använda</p>
+<p><code>1499 00:50:39,980 --&gt; 00:50:41,980</code>
+sina pengar och jag menar</p>
+<p><code>1500 00:50:41,980 --&gt; 00:50:43,980</code>
+det är ju ändå ganska många</p>
+<p><code>1501 00:50:43,980 --&gt; 00:50:45,980</code>
+i USA som har till slut</p>
+<p><code>1502 00:50:45,980 --&gt; 00:50:47,980</code>
+lämnat checkheften och</p>
+<p><code>1503 00:50:47,980 --&gt; 00:50:49,980</code>
+kontanter och vill att digitala</p>
+<p><code>1504 00:50:49,980 --&gt; 00:50:51,980</code>
+betalningar ska funka.</p>
+<p><code>1505 00:50:51,980 --&gt; 00:50:53,980</code>
+Så kreditkort och</p>
+<p><code>1506 00:50:53,980 --&gt; 00:50:55,980</code>
+gå och hämta ut</p>
+<p><code>1507 00:50:55,980 --&gt; 00:50:57,980</code>
+pengar. Alltså massa sådana här grejer</p>
+<p><code>1508 00:50:57,980 --&gt; 00:50:59,980</code>
+stod stilla under en tid. Men det var begränsat i USA</p>
+<p><code>1509 00:50:59,980 --&gt; 00:51:01,980</code>
+just? Ja jag tror</p>
+<p><code>1510 00:51:01,980 --&gt; 00:51:03,980</code>
+att Wells Fargo</p>
+<p><code>1511 00:51:03,980 --&gt; 00:51:05,980</code>
+som jag tror är jättestor var</p>
+<p><code>1512 00:51:05,980 --&gt; 00:51:07,980</code>
+var den centrala</p>
+<p><code>1513 00:51:07,980 --&gt; 00:51:09,980</code>
+problembanet och så</p>
+<p><code>1514 00:51:09,980 --&gt; 00:51:11,980</code>
+smittade det folk som hade</p>
+<p><code>1515 00:51:11,980 --&gt; 00:51:13,980</code>
+dem i sin independencykedja för sin</p>
+<p><code>1516 00:51:13,980 --&gt; 00:51:15,980</code>
+verksamhet.</p>
+<p><code>1517 00:51:15,980 --&gt; 00:51:17,980</code>
+Så det var förmodligen inte</p>
+<p><code>1518 00:51:17,980 --&gt; 00:51:19,980</code>
+alla amerikanska banker men</p>
+<p><code>1519 00:51:19,980 --&gt; 00:51:21,980</code>
+hyfsat många amerikaner</p>
+<p><code>1520 00:51:21,980 --&gt; 00:51:23,980</code>
+var helt plötsligt frånkopplade</p>
+<p><code>1521 00:51:23,980 --&gt; 00:51:25,980</code>
+och behövde vara stressade av sina</p>
+<p><code>1522 00:51:25,980 --&gt; 00:51:27,980</code>
+finanser för att de hade ringa en</p>
+<p><code>1523 00:51:27,980 --&gt; 00:51:29,980</code>
+kort dag.</p>
+<p><code>1524 00:51:29,980 --&gt; 00:51:31,980</code>
+Sen hade MSA</p>
+<p><code>1525 00:51:31,980 --&gt; 00:51:33,980</code>
+en fantastiskt stor outage</p>
+<p><code>1526 00:51:33,980 --&gt; 00:51:35,980</code>
+där</p>
+<p><code>1527 00:51:35,980 --&gt; 00:51:37,980</code>
+jag tror det var deras mest</p>
+<p><code>1528 00:51:37,980 --&gt; 00:51:39,980</code>
+hemliga nät som tydligen</p>
+<p><code>1529 00:51:39,980 --&gt; 00:51:41,980</code>
+inte funkar. Outlook!</p>
+<p><code>1530 00:51:41,980 --&gt; 00:51:43,980</code>
+Ja det hade de gjort.</p>
+<p><code>1531 00:51:43,980 --&gt; 00:51:45,980</code>
+Ja. Nej så</p>
+<p><code>1532 00:51:45,980 --&gt; 00:51:47,980</code>
+och</p>
+<p><code>1533 00:51:47,980 --&gt; 00:51:49,980</code>
+och där gick de ju också</p>
+<p><code>1534 00:51:49,980 --&gt; 00:51:51,980</code>
+ut och sa att det inte var en</p>
+<p><code>1535 00:51:51,980 --&gt; 00:51:53,980</code>
+cyberattack. Jag vet inte om</p>
+<p><code>1536 00:51:53,980 --&gt; 00:51:55,980</code>
+de har lyckats hindra Mark Wayne Mulligan från</p>
+<p><code>1537 00:51:55,980 --&gt; 00:51:57,980</code>
+att uttala sig den här gången för</p>
+<p><code>1538 00:51:57,980 --&gt; 00:51:59,980</code>
+det går alltså ett rykte om att Mark</p>
+<p><code>1539 00:51:59,980 --&gt; 00:52:01,980</code>
+Wayne Mulligan är blockad</p>
+<p><code>1540 00:52:01,980 --&gt; 00:52:03,980</code>
+från att få tala med pressen numera.</p>
+<p><code>1541 00:52:03,980 --&gt; 00:52:05,980</code>
+Han är ju för övrigt, han har ju</p>
+<p><code>1542 00:52:05,980 --&gt; 00:52:07,980</code>
+insinuerat att han typ är</p>
+<p><code>1543 00:52:07,980 --&gt; 00:52:09,980</code>
+USAs hemliga jämstånd och</p>
+<p><code>1544 00:52:09,980 --&gt; 00:52:11,980</code>
+att under den tiden han jobbade som</p>
+<p><code>1545 00:52:11,980 --&gt; 00:52:13,980</code>
+rörmockare så löste han</p>
+<p><code>1546 00:52:13,980 --&gt; 00:52:15,980</code>
+även USAs problem.</p>
+<p><code>1547 00:52:15,980 --&gt; 00:52:17,980</code>
+Och den här</p>
+<p><code>1548 00:52:17,980 --&gt; 00:52:19,980</code>
+skeriffen har vi då valt</p>
+<p><code>1549 00:52:19,980 --&gt; 00:52:21,980</code>
+att uppgradera till</p>
+<p><code>1550 00:52:21,980 --&gt; 00:52:23,980</code>
+chefen för</p>
+<p><code>1551 00:52:23,980 --&gt; 00:52:25,980</code>
+Department of Homeland Security.</p>
+<p><code>1552 00:52:25,980 --&gt; 00:52:27,980</code>
+Bra. Sen läste jag lite snabbt</p>
+<p><code>1553 00:52:27,980 --&gt; 00:52:29,980</code>
+att SEI hade problem med att</p>
+<p><code>1554 00:52:29,980 --&gt; 00:52:31,980</code>
+de hade haft någon form av incident</p>
+<p><code>1555 00:52:31,980 --&gt; 00:52:33,980</code>
+i sitt</p>
+<p><code>1556 00:52:33,980 --&gt; 00:52:35,980</code>
+sådant här mildly secret nätverk</p>
+<p><code>1557 00:52:35,980 --&gt; 00:52:37,980</code>
+så inte&hellip;</p>
+<p><code>1558 00:52:37,980 --&gt; 00:52:39,980</code>
+Oh no, de har tappat bort sin knocklist.</p>
+<p><code>1559 00:52:39,980 --&gt; 00:52:41,980</code>
+Outlook!</p>
+<p><code>1560 00:52:41,980 --&gt; 00:52:43,980</code>
+Ja som en knocklist</p>
+<p><code>1561 00:52:43,980 --&gt; 00:52:45,980</code>
+är on the loose.</p>
+<p><code>1562 00:52:45,980 --&gt; 00:52:47,980</code>
+Det är våran fantastiska skandal.</p>
+<p><code>1563 00:52:47,980 --&gt; 00:52:49,980</code>
+Ethan Hawke eller vad heter han, han får komma in och fixa det.</p>
+<p><code>1564 00:52:49,980 --&gt; 00:52:51,980</code>
+Ethan Hunt.</p>
+<p><code>1565 00:52:51,980 --&gt; 00:52:53,980</code>
+Ja du har rätt, Ethan Hunt.</p>
+<p><code>1566 00:52:53,980 --&gt; 00:52:55,980</code>
+Jag har ju sett många då som liksom såhär</p>
+<p><code>1567 00:52:55,980 --&gt; 00:52:57,980</code>
+när folk börjar försöka förneka att</p>
+<p><code>1568 00:52:57,980 --&gt; 00:52:59,980</code>
+SEI liksom</p>
+<p><code>1569 00:52:59,980 --&gt; 00:53:01,980</code>
+att det inte är en cyberattack.</p>
+<p><code>1570 00:53:01,980 --&gt; 00:53:03,980</code>
+Alltså såhär, det var ju lätt att tro att det var</p>
+<p><code>1571 00:53:03,980 --&gt; 00:53:05,980</code>
+en cyberattack med tanke på att det var så himla mycket</p>
+<p><code>1572 00:53:05,980 --&gt; 00:53:07,980</code>
+som började strula samtidigt.</p>
+<p><code>1573 00:53:07,980 --&gt; 00:53:09,980</code>
+Men framförallt då när vi</p>
+<p><code>1574 00:53:09,980 --&gt; 00:53:11,980</code>
+låter Mark Wayne Mulligan</p>
+<p><code>1575 00:53:11,980 --&gt; 00:53:13,980</code>
+bidra med att prata till pressen</p>
+<p><code>1576 00:53:13,980 --&gt; 00:53:15,980</code>
+så ökar ju inte risken att någon</p>
+<p><code>1577 00:53:15,980 --&gt; 00:53:17,980</code>
+alltså såhär</p>
+<p><code>1578 00:53:17,980 --&gt; 00:53:19,980</code>
+om Department of Homeland Securities</p>
+<p><code>1579 00:53:19,980 --&gt; 00:53:21,980</code>
+högsta chef har insinuerat att det är</p>
+<p><code>1580 00:53:21,980 --&gt; 00:53:23,980</code>
+en cyberattack, varför ska du då</p>
+<p><code>1581 00:53:23,980 --&gt; 00:53:25,980</code>
+tro på någon liksom lägre</p>
+<p><code>1582 00:53:25,980 --&gt; 00:53:27,980</code>
+pelle som försöker förklara att det inte alls är en cyberattack?</p>
+<p><code>1583 00:53:27,980 --&gt; 00:53:29,980</code>
+Det är nu</p>
+<p><code>1584 00:53:29,980 --&gt; 00:53:31,980</code>
+det jag tar med mig från den här</p>
+<p><code>1585 00:53:31,980 --&gt; 00:53:33,980</code>
+podcasten, det är ju Müsli och</p>
+<p><code>1586 00:53:33,980 --&gt; 00:53:35,980</code>
+Mark Wayne Mulligan eller vad han nu heter.</p>
+<p><code>1587 00:53:35,980 --&gt; 00:53:37,980</code>
+Han måste jag googla nu för nu.</p>
+<p><code>1588 00:53:37,980 --&gt; 00:53:39,980</code>
+Alltså såhär, jag är inte amerikansk</p>
+<p><code>1589 00:53:39,980 --&gt; 00:53:41,980</code>
+medborgare, jag får inte lov att rösta men jag är</p>
+<p><code>1590 00:53:41,980 --&gt; 00:53:43,980</code>
+ändå stenhård inne på Mark Wayne Mulligan</p>
+<p><code>1591 00:53:43,980 --&gt; 00:53:45,980</code>
+for president, alltså</p>
+<p><code>1592 00:53:45,980 --&gt; 00:53:47,980</code>
+Trump var ju ändå ett steg</p>
+<p><code>1593 00:53:47,980 --&gt; 00:53:49,980</code>
+Frågan är ju Müsli eller om det står</p>
+<p><code>1594 00:53:49,980 --&gt; 00:53:51,980</code>
+Mjusli i din</p>
+<p><code>1595 00:53:51,980 --&gt; 00:53:53,980</code>
+skafferi. Mjusli.</p>
+<p><code>1596 00:53:53,980 --&gt; 00:53:55,980</code>
+Mjusli.</p>
+<p><code>1597 00:53:55,980 --&gt; 00:53:57,980</code>
+No one knows man.</p>
+<p><code>1598 00:53:57,980 --&gt; 00:53:59,980</code>
+Härligt och med de</p>
+<p><code>1599 00:53:59,980 --&gt; 00:54:01,980</code>
+orden så tror jag vi</p>
+<p><code>1600 00:54:01,980 --&gt; 00:54:03,980</code>
+rundar av för</p>
+<p><code>1601 00:54:03,980 --&gt; 00:54:05,980</code>
+idag. Jag</p>
+<p><code>1602 00:54:05,980 --&gt; 00:54:07,980</code>
+som pratade heter Rickard Wodfors och</p>
+<p><code>1603 00:54:07,980 --&gt; 00:54:09,980</code>
+med mig hade jag Peter Magnusson.</p>
+<p><code>1604 00:54:09,980 --&gt; 00:54:11,980</code>
+I nationens hemliga tjänst, jag</p>
+<p><code>1605 00:54:11,980 --&gt; 00:54:13,980</code>
+avrättar de som</p>
+<p><code>1606 00:54:13,980 --&gt; 00:54:15,980</code>
+staten behöver få bort.</p>
+<p><code>1607 00:54:15,980 --&gt; 00:54:17,980</code>
+Och om någon frågar mig så övdar jag</p>
+<p><code>1608 00:54:17,980 --&gt; 00:54:19,980</code>
+att jag jobbar med it-säkerhet för det är min</p>
+<p><code>1609 00:54:19,980 --&gt; 00:54:21,980</code>
+undercover-identitet. Jag förstår.</p>
+<p><code>1610 00:54:21,980 --&gt; 00:54:23,980</code>
+Mattias Irhager. Müsli för</p>
+<p><code>1611 00:54:23,980 --&gt; 00:54:25,980</code>
+alla. Och Jesper</p>
+<p><code>1612 00:54:25,980 --&gt; 00:54:27,980</code>
+Larsson. Mjusli. Mjusli.</p>
+<p><code>1613 00:54:27,980 --&gt; 00:54:29,980</code>
+Ha det gott. Ha det.</p>
+<p><code>1614 00:54:29,980 --&gt; 00:54:31,980</code>
+Käka inte för mycket Mjusli.</p>
+<p><code>1615 00:54:33,980 --&gt; 00:54:35,980</code>
+Har vi gått någonting</p>
+<p><code>1616 00:54:35,980 --&gt; 00:54:37,980</code>
+nu? Någonting brummar någonstans.</p>
+<p><code>1617 00:54:39,980 --&gt; 00:54:41,980</code>
+Om du får</p>
+<p><code>1618 00:54:41,980 --&gt; 00:54:43,980</code>
+direkt till mina planer. Är du tjeck och</p>
+<p><code>1619 00:54:43,980 --&gt; 00:54:45,980</code>
+spring iväg och hämtar mina rökar.</p>
+<p><code>1620 00:54:45,980 --&gt; 00:54:47,980</code>
+Du måste ha riktigt chefrum.</p>
+<p><code>1621 00:54:47,980 --&gt; 00:54:49,980</code>
+Jag sitter närmast dörren men det känns rimligt</p>
+<p><code>1622 00:54:49,980 --&gt; 00:54:51,980</code>
+att någon annan ska stänga den ändå.</p>
+</div><div class="post-footer" id="post-footer">
+    <div class="post-info">
+        <div class="post-info-line">
+            <div class="post-info-mod">
+                <span>Updated on 2026-11-30</span>
+            </div></div>
+        <div class="post-info-line">
+            <div class="post-info-md"></div>
+            <div class="post-info-share">
+                <span></span>
+            </div>
+        </div>
+    </div>
+
+    <div class="post-info-more">
+        <section class="post-tags"><i class="fas fa-tags fa-fw" aria-hidden="true"></i>&nbsp;<a href="/tags/ostrukturerat/">ostrukturerat</a></section>
+        <section>
+            <span><a href="javascript:void(0);" onclick="window.history.back();">Back</a></span>&nbsp;|&nbsp;<span><a href="/">Home</a></span>
+        </section>
+    </div>
+
+    <div class="post-nav"><a href="/posts/sakerhetspodcasten_312_vulnpocalypse_now/" class="prev" rel="prev" title="Säkerhetspodcasten #312 - Vulnpocalypse Now"><i class="fas fa-angle-left fa-fw" aria-hidden="true"></i>Säkerhetspodcasten #312 - Vulnpocalypse Now</a></div>
+</div>
+</article></div>
+            </main></div>
+
+        <div id="fixed-buttons"><a href="#" id="back-to-top" class="fixed-button" title="Back to Top">
+                <i class="fas fa-arrow-up fa-fw" aria-hidden="true"></i>
+            </a><a href="#" id="view-comments" class="fixed-button" title="View Comments">
+                <i class="fas fa-comment fa-fw" aria-hidden="true"></i>
+            </a>
+        </div><script type="text/javascript" src="https://cdn.jsdelivr.net/npm/lazysizes@5.3.2/lazysizes.min.js"></script><script type="text/javascript" src="https://cdn.jsdelivr.net/npm/clipboard@2.0.11/dist/clipboard.min.js"></script><script type="text/javascript">window.config={"code":{"copyTitle":"Copy to clipboard","maxShownLines":50},"comment":{}};</script><script type="text/javascript" src="/js/theme.min.js"></script></body>
+</html>

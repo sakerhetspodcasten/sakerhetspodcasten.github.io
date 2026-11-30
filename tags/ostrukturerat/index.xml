@@ -3,7 +3,18 @@
         <title>ostrukturerat - Tag - Säkerhetspodcasten</title>
         <link>https://sakerhetspodcasten.se/tags/ostrukturerat/</link>
         <description>ostrukturerat - Tag - Säkerhetspodcasten</description>
-        <generator>Hugo -- gohugo.io</generator><language>en-us</language><lastBuildDate>Sun, 08 Nov 2026 23:20:00 &#43;0000</lastBuildDate><atom:link href="https://sakerhetspodcasten.se/tags/ostrukturerat/" rel="self" type="application/rss+xml" /><item>
+        <generator>Hugo -- gohugo.io</generator><language>en-us</language><lastBuildDate>Mon, 30 Nov 2026 16:02:00 &#43;0000</lastBuildDate><atom:link href="https://sakerhetspodcasten.se/tags/ostrukturerat/" rel="self" type="application/rss+xml" /><item>
+    <title>Säkerhetspodcasten #313 - Ostrukturerat V.49</title>
+    <link>https://sakerhetspodcasten.se/posts/sakerhetspodcasten_313_ostrukturerat_v_49/</link>
+    <pubDate>Mon, 30 Nov 2026 16:02:00 &#43;0000</pubDate>
+    <author>Author</author>
+    <guid>https://sakerhetspodcasten.se/posts/sakerhetspodcasten_313_ostrukturerat_v_49/</guid>
+    <description><![CDATA[Hacka SSH genom att dunka huvudet i tangentbordet! Java4Shell, NGINX2Root - fler coola hack. England patchade sina frysar! A2UI - Agentiska UIs. Extremt cool CI/CD attack mot OpenAI Codex! Hur en CA råkade välja privata nyckeln fyra. Allt är sönder i USA!
+Lyssna mp3, längd: 54:54 SSHole: 257 tecken ftw! Dunka huvudet i tangentbordet några gånger, tryck sen på enter.
+Så kommer man in i sårbara konfigurationer av:
+OpenSSH musl libc (t.]]></description>
+</item>
+<item>
     <title>Säkerhetspodcasten #311 - Ostrukturerat V.45</title>
     <link>https://sakerhetspodcasten.se/posts/sakerhetspodcasten_311_ostrukturerat_v_45/</link>
     <pubDate>Sun, 08 Nov 2026 23:20:00 &#43;0000</pubDate>
@@ -89,18 +100,6 @@ wiz.io/ Yuval Avrahami, Nir Ohfeld: CodeBreach - Supply Chain Vuln &amp; AWS Cod
     <guid>https://sakerhetspodcasten.se/posts/sakerhetspodcasten_294_ostrukturerat_v_50/</guid>
     <description><![CDATA[Sha-Hulud 2.0 NPM/Github/PostHog hack, Glassworm gömmer sitt malware med Unicode Variation Selectors, ShadyPanda Browser Malware, CloudFlare/Rust krash, Ryska hackers trashar OT/ICS honypot, React2Shell, Pixelnapping spionerar på din OTP, Flock kameror usel säkerhet&hellip;
 Lyssna mp3, längd: 01:08:49 Sha-hulud 2.0: NPM och Github brinner igen Dune-masken reser sig ur sanden igen, och hackar NPM, github. Masken blir mer resilient och hittar mer stabil sätt att exfiltera secrets, genom att kollaborativt dela github tokens på github.]]></description>
-</item>
-<item>
-    <title>Säkerhetspodcasten #292 - Ostrukturerat V.46</title>
-    <link>https://sakerhetspodcasten.se/posts/sakerhetspodcasten_292_ostrukturerat_v_46/</link>
-    <pubDate>Mon, 10 Nov 2025 07:33:00 &#43;0000</pubDate>
-    <author>Author</author>
-    <guid>https://sakerhetspodcasten.se/posts/sakerhetspodcasten_292_ostrukturerat_v_46/</guid>
-    <description><![CDATA[Mössen lyssnar, Secret Service hittar SIM-kort, TPM-diskussion, Unity sårbarhet, Oracle SSRF RCE, Osignerade tokens till Azure Graph API, Signal PQC Ratchet, OSINT mot FSB, Malware i din jobbintervju.
-Lyssna mp3, längd: 01:13:21 Försnack Rickard pratar om varför han varit borta ett tag. Peter snackar om Whisper transkriberingar.
-Mus avlyssnar dig Möss med hög uppdateringsfrekvens kan avlyssna rum via sin fotosensor.
-Länkar:
-Mic-E-Mouse Invisible Ears at Your Fingertips: Acoustic Eavesdropping via Mouse Sensors pdf Mohamad Habib Fakih, Rahul Dharmaji, Youssef Mahmoud, Halima Bouzidi, Mohammad Abdullah Al Faruque, Dept.]]></description>
 </item>
 </channel>
 </rss>
